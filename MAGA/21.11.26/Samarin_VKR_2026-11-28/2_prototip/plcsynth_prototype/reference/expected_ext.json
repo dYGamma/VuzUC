@@ -1,0 +1,48 @@
+{
+  "_comment": "Эталоны для опыта «расширение библиотеки» (шаблоны 7–9 из plcsynth/patterns_ext.py). Составлены вручную по схемам до сравнения с результатом генератора. Задают только то, что добавляется к эталону reference/expected.json; unrecognized_channels — полный список каналов, которые и с расширенной библиотекой должны остаться нераспознанными.",
+  "reversing_motor": {
+    "instances": {"M1": "FB_MotorReversing"},
+    "io": [["%QX0.0", "M1", "QFwd", false], ["%QX0.1", "M1", "QRev", false], ["%IX0.0", "M1", "FbFwd", false],
+           ["%IX0.1", "M1", "FbRev", false], ["%IX0.2", "M1", "Overload", true]],
+    "params": {"M1.FbTime": "T#2000ms", "M1.PauseTime": "T#500ms"},
+    "unrecognized_channels": []
+  },
+  "star_delta": {
+    "instances": {"M1": "FB_StarDelta"},
+    "io": [["%QX0.0", "M1", "QLine", false], ["%QX0.1", "M1", "QStar", false], ["%QX0.2", "M1", "QDelta", false],
+           ["%IX0.0", "M1", "FbLine", false], ["%IX0.1", "M1", "FbStar", false], ["%IX0.2", "M1", "FbDelta", false],
+           ["%IX0.3", "M1", "Overload", true]],
+    "params": {"M1.StarTime": "T#5000ms", "M1.SwitchPause": "T#50ms", "M1.FbTime": "T#1000ms"},
+    "unrecognized_channels": []
+  },
+  "sewage_pump_station": {
+    "instances": {"HL1": "FB_Lamp", "HL2": "FB_Lamp"},
+    "io": [["%QX0.4", "HL1", "Q", false], ["%QX0.5", "HL2", "Q", false]],
+    "params": {"HL1.HalfPeriod": "T#500ms", "HL2.HalfPeriod": "T#500ms"},
+    "unrecognized_channels": []
+  },
+  "conveyor_line": {
+    "instances": {"M4": "FB_MotorReversing", "HL1": "FB_Lamp", "HL2": "FB_Lamp", "HL3": "FB_Lamp"},
+    "io": [["%QX0.3", "M4", "QFwd", false], ["%QX0.4", "M4", "QRev", false], ["%IX1.7", "M4", "FbFwd", false],
+           ["%IX2.0", "M4", "FbRev", false], ["%IX2.1", "M4", "Overload", true],
+           ["%QX1.0", "HL1", "Q", false], ["%QX1.1", "HL2", "Q", false], ["%QX1.2", "HL3", "Q", false]],
+    "params": {"M4.FbTime": "T#1000ms", "M4.PauseTime": "T#500ms",
+               "HL1.HalfPeriod": "T#500ms", "HL2.HalfPeriod": "T#500ms", "HL3.HalfPeriod": "T#500ms"},
+    "unrecognized_channels": ["%QX0.7", "%IX2.6"]
+  },
+  "heat_substation": {
+    "instances": {"HL1": "FB_Lamp"},
+    "io": [["%QX0.4", "HL1", "Q", false]],
+    "params": {"HL1.HalfPeriod": "T#500ms"},
+    "unrecognized_channels": []
+  },
+  "mixing_unit": {
+    "instances": {"M1": "FB_StarDelta", "HL1": "FB_Lamp", "HL2": "FB_Lamp"},
+    "io": [["%QX0.0", "M1", "QLine", false], ["%QX0.1", "M1", "QStar", false], ["%QX0.2", "M1", "QDelta", false],
+           ["%IX0.0", "M1", "FbLine", false], ["%IX0.1", "M1", "FbStar", false], ["%IX0.2", "M1", "FbDelta", false],
+           ["%IX0.3", "M1", "Overload", true], ["%QX1.1", "HL1", "Q", false], ["%QX1.2", "HL2", "Q", false]],
+    "params": {"M1.StarTime": "T#6000ms", "M1.SwitchPause": "T#50ms", "M1.FbTime": "T#1000ms",
+               "HL1.HalfPeriod": "T#500ms", "HL2.HalfPeriod": "T#500ms"},
+    "unrecognized_channels": ["%QX1.0", "%IX2.0"]
+  }
+}

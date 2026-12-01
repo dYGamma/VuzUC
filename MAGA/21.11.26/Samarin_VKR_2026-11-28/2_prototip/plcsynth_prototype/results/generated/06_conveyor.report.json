@@ -1,0 +1,204 @@
+{
+  "ok": true,
+  "scheme": "conveyor",
+  "title": "Ленточный конвейер с датчиками положения",
+  "stats": {
+    "devices": 8,
+    "terminals_contracted": 0,
+    "channels_occupied": 7,
+    "groups": 5,
+    "groups_recognized": 5,
+    "groups_unrecognized": 0,
+    "devices_recognized": 8,
+    "channels_recognized": 7,
+    "channel_coverage": 1.0,
+    "device_coverage": 1.0,
+    "channels_lost": [],
+    "variables_io": 7,
+    "variables_cmd": 3,
+    "check_errors": 0
+  },
+  "instances": [
+    {
+      "name": "M1",
+      "fb": "FB_MotorDirect",
+      "pattern": "motor_direct",
+      "pattern_no": 1,
+      "variant": "с промежуточным реле",
+      "group": 1,
+      "devices": [
+        "K1",
+        "KK1",
+        "KM1",
+        "M1"
+      ],
+      "channels": [
+        "DI1.0",
+        "DI1.1",
+        "DO1.0"
+      ],
+      "io": [
+        {
+          "address": "%QX0.0",
+          "port": "QRun",
+          "invert": false
+        },
+        {
+          "address": "%IX0.0",
+          "port": "RunFb",
+          "invert": false
+        },
+        {
+          "address": "%IX0.1",
+          "port": "Overload",
+          "invert": true
+        }
+      ],
+      "params": {
+        "FbTime": {
+          "literal": "T#1500ms",
+          "source": "контактор.feedback_timeout_ms, по умолчанию 2000 мс"
+        }
+      }
+    },
+    {
+      "name": "BG1",
+      "fb": "FB_DigitalInput",
+      "pattern": "digital_input",
+      "pattern_no": 6,
+      "variant": "датчик -> DI",
+      "group": 2,
+      "devices": [
+        "BG1"
+      ],
+      "channels": [
+        "DI1.2"
+      ],
+      "io": [
+        {
+          "address": "%IX0.2",
+          "port": "RawIn",
+          "invert": false
+        }
+      ],
+      "params": {
+        "Invert": {
+          "literal": "FALSE",
+          "source": "контакт NC -> инверсия"
+        },
+        "FilterTime": {
+          "literal": "T#20ms",
+          "source": "датчик.filter_ms, по умолчанию 20 мс"
+        }
+      }
+    },
+    {
+      "name": "BG2",
+      "fb": "FB_DigitalInput",
+      "pattern": "digital_input",
+      "pattern_no": 6,
+      "variant": "датчик -> DI",
+      "group": 3,
+      "devices": [
+        "BG2"
+      ],
+      "channels": [
+        "DI1.3"
+      ],
+      "io": [
+        {
+          "address": "%IX0.3",
+          "port": "RawIn",
+          "invert": false
+        }
+      ],
+      "params": {
+        "Invert": {
+          "literal": "FALSE",
+          "source": "контакт NC -> инверсия"
+        },
+        "FilterTime": {
+          "literal": "T#20ms",
+          "source": "датчик.filter_ms, по умолчанию 20 мс"
+        }
+      }
+    },
+    {
+      "name": "BG3",
+      "fb": "FB_DigitalInput",
+      "pattern": "digital_input",
+      "pattern_no": 6,
+      "variant": "датчик -> DI",
+      "group": 4,
+      "devices": [
+        "BG3"
+      ],
+      "channels": [
+        "DI1.4"
+      ],
+      "io": [
+        {
+          "address": "%IX0.4",
+          "port": "RawIn",
+          "invert": false
+        }
+      ],
+      "params": {
+        "Invert": {
+          "literal": "FALSE",
+          "source": "контакт NC -> инверсия"
+        },
+        "FilterTime": {
+          "literal": "T#5ms",
+          "source": "датчик.filter_ms, по умолчанию 20 мс"
+        }
+      }
+    },
+    {
+      "name": "BG4",
+      "fb": "FB_DigitalInput",
+      "pattern": "digital_input",
+      "pattern_no": 6,
+      "variant": "датчик -> DI",
+      "group": 5,
+      "devices": [
+        "BG4"
+      ],
+      "channels": [
+        "DI1.5"
+      ],
+      "io": [
+        {
+          "address": "%IX0.5",
+          "port": "RawIn",
+          "invert": false
+        }
+      ],
+      "params": {
+        "Invert": {
+          "literal": "TRUE",
+          "source": "контакт NC -> инверсия"
+        },
+        "FilterTime": {
+          "literal": "T#20ms",
+          "source": "датчик.filter_ms, по умолчанию 20 мс"
+        }
+      }
+    }
+  ],
+  "unrecognized": [],
+  "diagnostics": [],
+  "timings_ms": {
+    "load_validate": 0.644,
+    "build_graph": 0.105,
+    "normalize": 0.084,
+    "rules": 0.292,
+    "groups": 0.097,
+    "match": 0.732,
+    "ir": 0.294,
+    "codegen_st": 0.195,
+    "codegen_plcopen": 1.359,
+    "check": 1.196,
+    "total": 5.03
+  }
+}

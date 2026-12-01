@@ -1,0 +1,80 @@
+{
+  "ok": true,
+  "scheme": "motor_direct",
+  "title": "Двигатель прямого пуска",
+  "stats": {
+    "devices": 4,
+    "terminals_contracted": 3,
+    "channels_occupied": 3,
+    "groups": 1,
+    "groups_recognized": 1,
+    "groups_unrecognized": 0,
+    "devices_recognized": 4,
+    "channels_recognized": 3,
+    "channel_coverage": 1.0,
+    "device_coverage": 1.0,
+    "channels_lost": [],
+    "variables_io": 3,
+    "variables_cmd": 3,
+    "check_errors": 0
+  },
+  "instances": [
+    {
+      "name": "M1",
+      "fb": "FB_MotorDirect",
+      "pattern": "motor_direct",
+      "pattern_no": 1,
+      "variant": "с промежуточным реле",
+      "group": 1,
+      "devices": [
+        "K1",
+        "KK1",
+        "KM1",
+        "M1"
+      ],
+      "channels": [
+        "DI1.0",
+        "DI1.1",
+        "DO1.0"
+      ],
+      "io": [
+        {
+          "address": "%QX0.0",
+          "port": "QRun",
+          "invert": false
+        },
+        {
+          "address": "%IX0.0",
+          "port": "RunFb",
+          "invert": false
+        },
+        {
+          "address": "%IX0.1",
+          "port": "Overload",
+          "invert": true
+        }
+      ],
+      "params": {
+        "FbTime": {
+          "literal": "T#2000ms",
+          "source": "контактор.feedback_timeout_ms, по умолчанию 2000 мс"
+        }
+      }
+    }
+  ],
+  "unrecognized": [],
+  "diagnostics": [],
+  "timings_ms": {
+    "load_validate": 0.964,
+    "build_graph": 0.366,
+    "normalize": 0.166,
+    "rules": 0.634,
+    "groups": 0.06,
+    "match": 0.461,
+    "ir": 0.443,
+    "codegen_st": 0.19,
+    "codegen_plcopen": 1.227,
+    "check": 0.924,
+    "total": 5.473
+  }
+}

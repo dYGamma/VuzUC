@@ -1,0 +1,128 @@
+{
+  "ok": true,
+  "scheme": "star_delta",
+  "title": "Пуск «звезда — треугольник» и датчик давления",
+  "stats": {
+    "devices": 6,
+    "terminals_contracted": 0,
+    "channels_occupied": 8,
+    "groups": 2,
+    "groups_recognized": 1,
+    "groups_unrecognized": 1,
+    "devices_recognized": 1,
+    "channels_recognized": 1,
+    "channel_coverage": 0.125,
+    "device_coverage": 0.1667,
+    "channels_lost": [],
+    "variables_io": 8,
+    "variables_cmd": 0,
+    "check_errors": 0
+  },
+  "instances": [
+    {
+      "name": "PT1",
+      "fb": "FB_AnalogInput",
+      "pattern": "analog_input",
+      "pattern_no": 4,
+      "variant": "датчик -> AI",
+      "group": 1,
+      "devices": [
+        "PT1"
+      ],
+      "channels": [
+        "AI1.0"
+      ],
+      "io": [
+        {
+          "address": "%IW0",
+          "port": "Raw",
+          "invert": false
+        }
+      ],
+      "params": {
+        "RawLo": {
+          "literal": "0",
+          "source": "AI-модуль.raw_lo, по умолчанию 0"
+        },
+        "RawHi": {
+          "literal": "27648",
+          "source": "AI-модуль.raw_hi, по умолчанию 27648"
+        },
+        "EngLo": {
+          "literal": "0.0",
+          "source": "датчик.range_lo (обязательно)"
+        },
+        "EngHi": {
+          "literal": "10.0",
+          "source": "датчик.range_hi (обязательно)"
+        },
+        "RawFaultLo": {
+          "literal": "-691",
+          "source": "уровень 3,6 мА по NAMUR NE 43"
+        },
+        "RawFaultHi": {
+          "literal": "29376",
+          "source": "уровень 21 мА по NAMUR NE 43"
+        }
+      }
+    }
+  ],
+  "unrecognized": [
+    {
+      "group": 2,
+      "reason": "нет подходящего шаблона",
+      "devices": [
+        "KK1",
+        "KM1",
+        "KM2",
+        "KM3",
+        "M1"
+      ],
+      "channels": [
+        "DI1.0",
+        "DI1.1",
+        "DI1.2",
+        "DI1.3",
+        "DO1.0",
+        "DO1.1",
+        "DO1.2"
+      ],
+      "variables": [
+        "KM1_DI",
+        "KM2_DI",
+        "KM3_DI",
+        "KK1_DI",
+        "KM1_DO",
+        "KM2_DO",
+        "KM3_DO"
+      ]
+    }
+  ],
+  "diagnostics": [
+    {
+      "level": "warning",
+      "code": "M1",
+      "message": "группа 2 не распознана (нет подходящего шаблона); для её каналов созданы только переменные",
+      "elements": [
+        "KK1",
+        "KM1",
+        "KM2",
+        "KM3",
+        "M1"
+      ]
+    }
+  ],
+  "timings_ms": {
+    "load_validate": 0.838,
+    "build_graph": 0.123,
+    "normalize": 0.098,
+    "rules": 0.298,
+    "groups": 0.075,
+    "match": 0.251,
+    "ir": 0.35,
+    "codegen_st": 0.194,
+    "codegen_plcopen": 1.161,
+    "check": 0.91,
+    "total": 4.332
+  }
+}

@@ -1,0 +1,13 @@
+scheme_no,scheme,channels_occupied,recognized_base,recognized_ext,coverage_base,coverage_ext,new_instances,io_expected,io_generated,io_matched,instances_expected,instances_ok,params_expected,params_ok,unrecognized_as_expected,regression_ok,channels_lost,st_check_errors,plcopen_xml_ok
+1,motor_direct,3,3,3,1.0,1.0,,3,3,3,1,1,1,1,True,True,0,0,True
+2,pump_station,8,8,8,1.0,1.0,,8,8,8,4,4,10,10,True,True,0,0,True
+3,valve,3,3,3,1.0,1.0,,3,3,3,1,1,1,1,True,True,0,0,True
+4,fan_vfd,3,3,3,1.0,1.0,,3,3,3,1,1,4,4,True,True,0,0,True
+5,tank_level,4,4,4,1.0,1.0,,4,4,4,4,4,16,16,True,True,0,0,True
+6,conveyor,7,7,7,1.0,1.0,,7,7,7,5,5,9,9,True,True,0,0,True
+7,reversing_motor,6,1,6,0.1667,1.0,M1:FB_MotorReversing,6,6,6,2,2,4,4,True,True,0,0,True
+8,star_delta,8,1,8,0.125,1.0,M1:FB_StarDelta,8,8,8,2,2,9,9,True,True,0,0,True
+9,sewage_pump_station,27,25,27,0.9259,1.0,HL1:FB_Lamp;HL2:FB_Lamp,27,27,27,17,17,42,42,True,True,0,0,True
+10,conveyor_line,36,26,34,0.7222,0.9444,HL1:FB_Lamp;HL2:FB_Lamp;HL3:FB_Lamp;M4:FB_MotorReversing,34,34,34,20,20,36,36,True,True,0,0,True
+11,heat_substation,28,27,28,0.9643,1.0,HL1:FB_Lamp,28,28,28,20,20,85,85,True,True,0,0,True
+12,mixing_unit,36,25,34,0.6944,0.9444,HL1:FB_Lamp;HL2:FB_Lamp;M1:FB_StarDelta,34,34,34,18,18,47,47,True,True,0,0,True

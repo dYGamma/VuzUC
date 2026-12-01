@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/plcsynth/scheme.schema.json",
+  "title": "Описание схемы автоматизации для plcsynth",
+  "type": "object",
+  "required": ["scheme", "modules", "devices", "connections"],
+  "properties": {
+    "scheme": {"type": "string", "pattern": "^[A-Za-z0-9_\\-]+$", "description": "идентификатор схемы"},
+    "title": {"type": "string"},
+    "plc": {
+      "type": "object",
+      "properties": {
+        "id": {"type": "string", "minLength": 1},
+        "model": {"type": "string"},
+        "cycle_ms": {"type": "integer", "minimum": 1, "maximum": 10000}
+      }
+    },
+    "modules": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "kind", "channels"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1, "pattern": "^[^.]+$"},
+          "kind": {"enum": ["DI", "DO", "AI", "AO"]},
+          "channels": {"type": "integer", "minimum": 1, "maximum": 64},
+          "base": {"type": "integer", "minimum": 0},
+          "signal": {"enum": ["24VDC", "230VAC", "4-20mA", "0-10V"]},
+          "raw_lo": {"type": "integer", "minimum": -32768, "maximum": 32767},
+          "raw_hi": {"type": "integer", "minimum": -32768, "maximum": 32767},
+          "shared_channels": {"type": "array", "items": {"type": "integer", "minimum": 0}}
+        }
+      }
+    },
+    "devices": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "class"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "class": {"type": "string"},
+          "tag": {"type": "string"},
+          "contact": {"enum": ["NO", "NC"]},
+          "signal": {"enum": ["24VDC", "230VAC", "4-20mA", "0-10V"]},
+          "range_lo": {"type": "number"},
+          "range_hi": {"type": "number"}
+        }
+      }
+    },
+    "connections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["from", "to", "type"],
+        "properties": {
+          "from": {"type": "string", "minLength": 1},
+          "to": {"type": "string", "minLength": 1},
+          "type": {"enum": ["wire", "drives", "feedback"]},
+          "contact": {"enum": ["NO", "NC"]}
+        }
+      }
+    }
+  }
+}

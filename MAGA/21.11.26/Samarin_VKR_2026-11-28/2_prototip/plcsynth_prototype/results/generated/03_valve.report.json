@@ -1,0 +1,80 @@
+{
+  "ok": true,
+  "scheme": "valve",
+  "title": "Отсечной клапан с концевыми выключателями",
+  "stats": {
+    "devices": 4,
+    "terminals_contracted": 0,
+    "channels_occupied": 3,
+    "groups": 1,
+    "groups_recognized": 1,
+    "groups_unrecognized": 0,
+    "devices_recognized": 4,
+    "channels_recognized": 3,
+    "channel_coverage": 1.0,
+    "device_coverage": 1.0,
+    "channels_lost": [],
+    "variables_io": 3,
+    "variables_cmd": 2,
+    "check_errors": 0
+  },
+  "instances": [
+    {
+      "name": "XV1",
+      "fb": "FB_Valve",
+      "pattern": "valve",
+      "pattern_no": 3,
+      "variant": "соленоид и два концевика",
+      "group": 1,
+      "devices": [
+        "XV1",
+        "YV1",
+        "ZSC1",
+        "ZSO1"
+      ],
+      "channels": [
+        "DI1.0",
+        "DI1.1",
+        "DO1.0"
+      ],
+      "io": [
+        {
+          "address": "%QX0.0",
+          "port": "QOpen",
+          "invert": false
+        },
+        {
+          "address": "%IX0.0",
+          "port": "FbOpen",
+          "invert": false
+        },
+        {
+          "address": "%IX0.1",
+          "port": "FbClosed",
+          "invert": true
+        }
+      ],
+      "params": {
+        "TravelTime": {
+          "literal": "T#8000ms",
+          "source": "клапан.travel_time_ms, по умолчанию 10000 мс"
+        }
+      }
+    }
+  ],
+  "unrecognized": [],
+  "diagnostics": [],
+  "timings_ms": {
+    "load_validate": 0.483,
+    "build_graph": 0.092,
+    "normalize": 0.059,
+    "rules": 0.228,
+    "groups": 0.043,
+    "match": 0.246,
+    "ir": 0.187,
+    "codegen_st": 0.16,
+    "codegen_plcopen": 0.732,
+    "check": 0.601,
+    "total": 2.85
+  }
+}

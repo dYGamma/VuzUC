@@ -1,0 +1,73 @@
+{
+  "core_unchanged": true,
+  "core_hashes": {
+    "graph.py": {
+      "before": "3d23301f926db9794c6e05186463e6a2b0c113a0a4f8acc6ad347fefd2f61418",
+      "after": "3d23301f926db9794c6e05186463e6a2b0c113a0a4f8acc6ad347fefd2f61418"
+    },
+    "rules.py": {
+      "before": "5f3fad8215c299f61b2766b0c791c6d0f10cc026b48b204fe95f3638463199b4",
+      "after": "5f3fad8215c299f61b2766b0c791c6d0f10cc026b48b204fe95f3638463199b4"
+    },
+    "matcher.py": {
+      "before": "751b38e0297fedc4687c0c6a27bec0a02eb32a75eccb174b52d757b69e35bb64",
+      "after": "751b38e0297fedc4687c0c6a27bec0a02eb32a75eccb174b52d757b69e35bb64"
+    },
+    "ir.py": {
+      "before": "dcb599ced6bba89feb9435c5a84b8d50b783d967177e5fbe0a3f24b03f2beb77",
+      "after": "dcb599ced6bba89feb9435c5a84b8d50b783d967177e5fbe0a3f24b03f2beb77"
+    },
+    "synth.py": {
+      "before": "e0e554cd3ac4afaba61b7ab6ef4ec0a991660c557020949caf8cb465a4e2495f",
+      "after": "e0e554cd3ac4afaba61b7ab6ef4ec0a991660c557020949caf8cb465a4e2495f"
+    },
+    "codegen_st.py": {
+      "before": "8a15376150f82155cdc577b22d1b6d2c2c3e3eb60dbf8e960c4e2a4b54993773",
+      "after": "8a15376150f82155cdc577b22d1b6d2c2c3e3eb60dbf8e960c4e2a4b54993773"
+    },
+    "codegen_plcopen.py": {
+      "before": "234f30c393072bc73ee901d51253fe42c3dc83179ef94ef4321be023143e60c5",
+      "after": "234f30c393072bc73ee901d51253fe42c3dc83179ef94ef4321be023143e60c5"
+    },
+    "patterns.py": {
+      "before": "48111169141c2e7680f0a7864fb77e8499878a90f596a5b80abdd2e591a60a92",
+      "after": "48111169141c2e7680f0a7864fb77e8499878a90f596a5b80abdd2e591a60a92"
+    },
+    "model.py": {
+      "before": "ac278bed79421b35e0fb7748a254ae72b1eca5aafd1c11600058d1aafcc8a05e",
+      "after": "ac278bed79421b35e0fb7748a254ae72b1eca5aafd1c11600058d1aafcc8a05e"
+    }
+  },
+  "added_lines": {
+    "patterns_ext.py": 86,
+    "fblib/FB_MotorReversing.st": 110,
+    "fblib/FB_StarDelta.st": 97,
+    "fblib/FB_Lamp.st": 23
+  },
+  "patterns_added": [
+    "7. Реверсивный двигатель (FB_MotorReversing)",
+    "8. Пуск «звезда — треугольник» (FB_StarDelta)",
+    "9. Сигнальная лампа (FB_Lamp)"
+  ],
+  "channels_occupied": 169,
+  "recognized_base": 133,
+  "recognized_ext": 165,
+  "coverage_base": 0.787,
+  "coverage_ext": 0.9763,
+  "io_expected": 165,
+  "io_matched": 165,
+  "io_generated": 165,
+  "instances_expected": 95,
+  "instances_ok": 95,
+  "params_expected": 264,
+  "params_ok": 264,
+  "unrecognized_as_expected": true,
+  "regression_ok": true,
+  "channels_lost": 0,
+  "st_check_errors": 0,
+  "plcopen_ok": true,
+  "remaining_unrecognized": {
+    "conveyor_line": 2,
+    "mixing_unit": 2
+  }
+}
