@@ -49,6 +49,8 @@ VAR
   KM1_DO AT %QX0.0  : BOOL;  (* DO1.0 DO: NOT RECOGNIZED (group 2) *)
   KM2_DO AT %QX0.1  : BOOL;  (* DO1.1 DO: NOT RECOGNIZED (group 2) *)
   KM3_DO AT %QX0.2  : BOOL;  (* DO1.2 DO: NOT RECOGNIZED (group 2) *)
+END_VAR
+VAR
   (* ---- device blocks ---- *)
   PT1 : FB_AnalogInput;
   (* ==== USER VARS BEGIN ==== *)

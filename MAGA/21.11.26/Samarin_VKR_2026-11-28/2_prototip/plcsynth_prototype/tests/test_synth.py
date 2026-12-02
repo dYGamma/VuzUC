@@ -1,6 +1,7 @@
 """Тесты конвейера синтеза: правила, распознавание, генерация, повторный синтез, REST."""
 import copy
 import json
+import re
 import threading
 import urllib.request
 from pathlib import Path
@@ -30,6 +31,12 @@ def test_all_schemes_compile_and_lose_nothing(path):
     assert r.report["stats"]["channels_lost"] == []
     STProgram(r.st_code)                      # исполнимо интерпретатором
     etree.fromstring(r.plcopen_xml.encode())  # корректный XML
+    main = r.st_code.split("PROGRAM main\n", 1)[1].split("END_PROGRAM", 1)[0]
+    declarations = re.sub(r"\(\*.*?\*\)", "", main, flags=re.S)
+    for section in re.findall(r"^VAR\s*\n(.*?)^END_VAR", declarations, re.M | re.S):
+        variables = [line.strip() for line in section.splitlines() if line.strip()]
+        assert variables
+        assert len({" AT %" in line for line in variables}) == 1
 
 
 def test_terminals_are_contracted():

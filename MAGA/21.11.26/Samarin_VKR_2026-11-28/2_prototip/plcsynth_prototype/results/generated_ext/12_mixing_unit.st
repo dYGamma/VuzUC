@@ -397,6 +397,8 @@ VAR
   HL2_Q AT %QX1.2        : BOOL;  (* DO1.10 DO: HL2 lamp output *)
   KM5_DI AT %IX2.0       : BOOL;  (* DI2.0 DI: NOT RECOGNIZED (group 14) *)
   KM5_DO AT %QX1.0       : BOOL;  (* DO1.8 DO: NOT RECOGNIZED (group 14) *)
+END_VAR
+VAR
   (* ---- commands from process logic ---- *)
   M2_Start   : BOOL;  (* M2: start command (rising edge) *)
   M2_Stop    : BOOL;  (* M2: stop command *)

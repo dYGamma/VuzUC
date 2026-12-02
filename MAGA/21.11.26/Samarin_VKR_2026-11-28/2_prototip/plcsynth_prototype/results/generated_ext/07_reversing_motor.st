@@ -152,6 +152,8 @@ VAR
   M1_I_FbRev AT %IX0.1 : BOOL;  (* DI1.1 DI: M1 reverse aux contact *)
   M1_I_Ovl AT %IX0.2   : BOOL;  (* DI1.2 DI: M1 thermal relay contact *)
   SB1_I AT %IX0.3      : BOOL;  (* DI1.3 DI: SB1 discrete input *)
+END_VAR
+VAR
   (* ---- commands from process logic ---- *)
   M1_Fwd   : BOOL;  (* M1: start forward (rising edge) *)
   M1_Rev   : BOOL;  (* M1: start reverse (rising edge) *)

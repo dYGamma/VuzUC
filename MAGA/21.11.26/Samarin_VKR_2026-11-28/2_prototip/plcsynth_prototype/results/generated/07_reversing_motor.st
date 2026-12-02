@@ -41,6 +41,8 @@ VAR
   KK1_DI AT %IX0.2 : BOOL;  (* DI1.2 DI: NOT RECOGNIZED (group 1) *)
   KM1_DO AT %QX0.0 : BOOL;  (* DO1.0 DO: NOT RECOGNIZED (group 1) *)
   KM2_DO AT %QX0.1 : BOOL;  (* DO1.1 DO: NOT RECOGNIZED (group 1) *)
+END_VAR
+VAR
   (* ---- device blocks ---- *)
   SB1 : FB_DigitalInput;
   (* ==== USER VARS BEGIN ==== *)

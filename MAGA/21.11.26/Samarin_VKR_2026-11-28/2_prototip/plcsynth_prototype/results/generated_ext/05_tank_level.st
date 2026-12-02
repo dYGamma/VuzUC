@@ -70,6 +70,8 @@ VAR
   TT1_I_Raw AT %IW1 : INT;  (* AI1.1 AI: TT1 analog input, raw *)
   LSH1_I AT %IX0.0  : BOOL;  (* DI1.0 DI: LSH1 discrete input *)
   LSL1_I AT %IX0.1  : BOOL;  (* DI1.1 DI: LSL1 discrete input *)
+END_VAR
+VAR
   (* ---- device blocks ---- *)
   LT1  : FB_AnalogInput;
   TT1  : FB_AnalogInput;

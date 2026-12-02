@@ -91,16 +91,16 @@
     }
   ],
   "timings_ms": {
-    "load_validate": 0.485,
-    "build_graph": 0.137,
-    "normalize": 0.066,
-    "rules": 0.184,
-    "groups": 0.091,
-    "match": 0.175,
-    "ir": 0.213,
-    "codegen_st": 0.131,
-    "codegen_plcopen": 0.581,
-    "check": 0.414,
-    "total": 2.498
+    "load_validate": 11.11,
+    "build_graph": 0.107,
+    "normalize": 0.076,
+    "rules": 0.438,
+    "groups": 0.094,
+    "match": 0.314,
+    "ir": 0.726,
+    "codegen_st": 0.618,
+    "codegen_plcopen": 0.735,
+    "check": 0.744,
+    "total": 15.006
   }
 }

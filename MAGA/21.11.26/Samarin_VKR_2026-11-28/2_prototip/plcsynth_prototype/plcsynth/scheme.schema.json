@@ -40,6 +40,7 @@
         "properties": {
           "id": {"type": "string", "minLength": 1},
           "class": {"type": "string"},
+          "base_class": {"type": "string", "minLength": 1},
           "tag": {"type": "string"},
           "contact": {"enum": ["NO", "NC"]},
           "signal": {"enum": ["24VDC", "230VAC", "4-20mA", "0-10V"]},

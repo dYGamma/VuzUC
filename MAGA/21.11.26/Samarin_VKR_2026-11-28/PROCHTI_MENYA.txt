@@ -81,9 +81,12 @@
 2. Открыть папку 2_prototip\plcsynth_prototype, в адресной строке
    проводника написать cmd и нажать Enter — откроется командная строка.
 3. Ввести по очереди:
-     pip install networkx jinja2 jsonschema lxml numpy matplotlib pandas scipy pytest
+     python -m pip install -r requirements-gui.txt numpy matplotlib pandas scipy pytest
      python -m pytest -q
-   В конце должно быть написано «40 passed» — значит, всё работает.
+   Для запуска окна вернуться в корень комплекта и открыть «Запустить PLC Synth.cmd».
+   В списке схем доступны примеры «Импорт из Excel», «Импорт из PDF» и «Новый механизм».
+   Для фотографий выберите «Открыть файл…». Сверьте строки ведомости или внесите связи с чертежа.
+   Через «Экспорт…» можно сохранить отдельный файл программы ST, проект PLCopen XML или ZIP.
 4. Попробовать на простой схеме:
      python -m plcsynth synth schemes/01_motor_direct.json -o out/
    В папке out появится готовая программа motor_direct.st.

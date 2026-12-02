@@ -184,16 +184,16 @@
   "unrecognized": [],
   "diagnostics": [],
   "timings_ms": {
-    "load_validate": 0.743,
-    "build_graph": 0.13,
-    "normalize": 0.099,
-    "rules": 0.281,
-    "groups": 0.068,
-    "match": 0.704,
-    "ir": 0.304,
-    "codegen_st": 0.234,
-    "codegen_plcopen": 2.695,
-    "check": 1.731,
-    "total": 7.02
+    "load_validate": 2.652,
+    "build_graph": 0.146,
+    "normalize": 0.121,
+    "rules": 0.325,
+    "groups": 0.081,
+    "match": 0.973,
+    "ir": 0.739,
+    "codegen_st": 13.252,
+    "codegen_plcopen": 3.008,
+    "check": 2.727,
+    "total": 24.07
   }
 }

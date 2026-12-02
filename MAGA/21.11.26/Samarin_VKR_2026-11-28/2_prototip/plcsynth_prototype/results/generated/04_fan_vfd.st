@@ -56,6 +56,8 @@ VAR
   M1_Q_Run AT %QX0.0   : BOOL;  (* DO1.0 DO: M1 drive run command *)
   M1_Q_Speed AT %QW0   : INT;  (* AO1.0 AO: M1 frequency reference *)
   M1_I_Fault AT %IX0.0 : BOOL;  (* DI1.0 DI: M1 drive fault contact *)
+END_VAR
+VAR
   (* ---- commands from process logic ---- *)
   M1_Start   : BOOL;  (* M1: start command (rising edge) *)
   M1_Stop    : BOOL;  (* M1: stop command *)

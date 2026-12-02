@@ -344,6 +344,8 @@ VAR
   HL3_Q AT %QX1.2        : BOOL;  (* DO1.10 DO: HL3 lamp output *)
   SQ32_DI AT %IX2.6      : BOOL;  (* DI2.6 DI: NOT RECOGNIZED (group 17) *)
   YV3_DO AT %QX0.7       : BOOL;  (* DO1.7 DO: NOT RECOGNIZED (group 17) *)
+END_VAR
+VAR
   (* ---- commands from process logic ---- *)
   M1_Start  : BOOL;  (* M1: start command (rising edge) *)
   M1_Stop   : BOOL;  (* M1: stop command *)

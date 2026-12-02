@@ -7,7 +7,7 @@ import networkx as nx
 
 from .diagnostics import Diagnostic
 from .graph import field_edges
-from .model import is_subclass
+from .model import CLASS_PARENT, is_subclass
 from .naming import sanitize
 
 DO_TARGETS = ("Relay", "Contactor", "Solenoid", "VFD", "Lamp")
@@ -33,6 +33,8 @@ def check_rules(G: nx.DiGraph) -> tuple[list[Diagnostic], set]:
     # ---- R1: совместимость сигналов
     for u, v, d in field_edges(G):
         tu, tv = G.nodes[u]["type"], G.nodes[v]["type"]
+        unknown_u = G.nodes[u]["kind"] == "device" and tu not in CLASS_PARENT
+        unknown_v = G.nodes[v]["kind"] == "device" and tv not in CLASS_PARENT
         et = d["type"]
         if _is_channel(G, u):
             kind = G.nodes[u]["ch_kind"]
@@ -40,10 +42,10 @@ def check_rules(G: nx.DiGraph) -> tuple[list[Diagnostic], set]:
                 violation("R1", f"входной канал {u} не может быть источником сигнала", u, v)
             elif et != "wire":
                 violation("R1", f"канал {u} соединяется с устройством только проводом (wire)", u, v)
-            elif kind == "DO" and not any(is_subclass(tv, t) for t in DO_TARGETS):
+            elif kind == "DO" and not unknown_v and not any(is_subclass(tv, t) for t in DO_TARGETS):
                 violation("R1", f"к дискретному выходу {u} подключён {tv} — ожидалось реле, контактор,"
                                 " соленоид, ПЧ или лампа", u, v)
-            elif kind == "AO" and not any(is_subclass(tv, t) for t in AO_TARGETS):
+            elif kind == "AO" and not unknown_v and not any(is_subclass(tv, t) for t in AO_TARGETS):
                 violation("R1", f"к аналоговому выходу {u} подключён {tv} — ожидался ПЧ или аналоговый"
                                 " исполнительный механизм", u, v)
         if _is_channel(G, v):
@@ -51,20 +53,20 @@ def check_rules(G: nx.DiGraph) -> tuple[list[Diagnostic], set]:
             if kind in ("DO", "AO"):
                 violation("R1", f"выходной канал {v} не может быть приёмником сигнала", u, v)
             elif kind == "DI":
-                if et == "wire" and not is_subclass(tu, "DiscreteSensor"):
+                if et == "wire" and not unknown_u and not is_subclass(tu, "DiscreteSensor"):
                     violation("R1", f"к дискретному входу {v} проводом подключён {tu} — ожидался дискретный"
                                     " датчик (сигнал состояния исполнителя — связь feedback)", u, v)
-                elif et == "feedback" and not is_subclass(tu, "Actuator"):
+                elif et == "feedback" and not unknown_u and not is_subclass(tu, "Actuator"):
                     violation("R1", f"связь feedback на {v} должна идти от исполнительного устройства", u, v)
                 elif et == "drives":
                     violation("R1", f"связь drives не может заканчиваться на канале {v}", u, v)
             elif kind == "AI":
-                if not (et == "wire" and is_subclass(tu, "AnalogSensor")):
+                if et != "wire" or (not unknown_u and not is_subclass(tu, "AnalogSensor")):
                     violation("R1", f"к аналоговому входу {v} подключён {tu} — ожидался аналоговый датчик", u, v)
                 else:
                     mod = G.nodes[G.nodes[v]["module"]]
-                    s_sig = G.nodes[u]["attrs"].get("signal", "4-20mA")
                     m_sig = mod["attrs"].get("signal", "4-20mA")
+                    s_sig = G.nodes[u]["attrs"].get("signal", "4-20mA" if tu in CLASS_PARENT else m_sig)
                     if s_sig != m_sig:
                         violation("R1", f"сигнал датчика {G.nodes[u]['label']} ({s_sig}) не совпадает с типом"
                                         f" входа модуля {mod['label']} ({m_sig})", u, v)

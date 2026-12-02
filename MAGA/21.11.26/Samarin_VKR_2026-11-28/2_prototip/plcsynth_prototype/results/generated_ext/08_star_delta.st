@@ -147,6 +147,8 @@ VAR
   M1_I_FbStar AT %IX0.1  : BOOL;  (* DI1.1 DI: M1 star aux contact *)
   M1_I_FbDelta AT %IX0.2 : BOOL;  (* DI1.2 DI: M1 delta aux contact *)
   M1_I_Ovl AT %IX0.3     : BOOL;  (* DI1.3 DI: M1 thermal relay contact *)
+END_VAR
+VAR
   (* ---- commands from process logic ---- *)
   M1_Start : BOOL;  (* M1: start command (rising edge) *)
   M1_Stop  : BOOL;  (* M1: stop command *)

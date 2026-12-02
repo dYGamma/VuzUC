@@ -75,16 +75,16 @@
   "unrecognized": [],
   "diagnostics": [],
   "timings_ms": {
-    "load_validate": 0.518,
-    "build_graph": 0.084,
-    "normalize": 0.059,
-    "rules": 0.215,
-    "groups": 0.034,
-    "match": 0.191,
-    "ir": 0.24,
-    "codegen_st": 0.183,
-    "codegen_plcopen": 0.997,
-    "check": 0.971,
-    "total": 3.519
+    "load_validate": 1.608,
+    "build_graph": 0.113,
+    "normalize": 0.139,
+    "rules": 0.278,
+    "groups": 0.047,
+    "match": 0.319,
+    "ir": 0.77,
+    "codegen_st": 1.642,
+    "codegen_plcopen": 1.516,
+    "check": 1.207,
+    "total": 7.684
   }
 }

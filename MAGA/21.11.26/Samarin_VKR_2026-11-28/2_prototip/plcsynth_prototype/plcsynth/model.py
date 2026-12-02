@@ -7,7 +7,7 @@ from pathlib import Path
 
 import jsonschema
 
-from .diagnostics import Diagnostic
+from .diagnostics import Diagnostic, has_fatal
 
 CHANNEL_KINDS = ("DI", "DO", "AI", "AO")
 FIELD_EDGE_TYPES = ("wire", "drives", "feedback")
@@ -72,6 +72,7 @@ class Device:
     cls: str
     tag: str
     attrs: dict = field(default_factory=dict)
+    declared_class: str | None = None
 
 
 @dataclass
@@ -110,15 +111,15 @@ def _schema() -> dict:
     return _SCHEMA_CACHE
 
 
-def load_scheme_file(path: str | Path) -> tuple[Scheme | None, list[Diagnostic]]:
+def load_scheme_file(path: str | Path, *, allow_unknown=False) -> tuple[Scheme | None, list[Diagnostic]]:
     try:
         data = json.loads(Path(path).read_text(encoding="utf-8"))
     except (OSError, json.JSONDecodeError) as ex:
         return None, [Diagnostic("fatal", "S1", f"файл не прочитан как JSON: {ex}")]
-    return load_scheme_dict(data)
+    return load_scheme_dict(data, allow_unknown=allow_unknown)
 
 
-def load_scheme_dict(data: dict) -> tuple[Scheme | None, list[Diagnostic]]:
+def load_scheme_dict(data: dict, *, allow_unknown=False) -> tuple[Scheme | None, list[Diagnostic]]:
     """Проверяет описание по JSON Schema и на ссылочную целостность, строит модель."""
     diags: list[Diagnostic] = []
     validator = jsonschema.Draft202012Validator(_schema())
@@ -154,7 +155,18 @@ def load_scheme_dict(data: dict) -> tuple[Scheme | None, list[Diagnostic]]:
             diags.append(Diagnostic("fatal", "S2", f"идентификатор {d.id} используется повторно", [d.id]))
         ids[d.id] = "device"
         if d.cls not in CLASS_PARENT:
-            diags.append(Diagnostic("fatal", "S4", f"неизвестный класс устройства {d.cls}", [d.id]))
+            d.declared_class = d.cls
+            base = d.attrs.get("base_class")
+            if not allow_unknown or not d.cls.strip():
+                diags.append(Diagnostic("fatal", "S4", f"неизвестный класс устройства {d.cls}", [d.id]))
+            elif base is not None and (not isinstance(base, str) or base not in CLASS_PARENT):
+                diags.append(Diagnostic("fatal", "S4", f"неизвестный базовый класс {base}", [d.id]))
+            elif base:
+                diags.append(Diagnostic("info", "S4", f"класс {d.cls} сопоставлен с {base} по описанию", [d.id]))
+                d.cls = base
+            else:
+                diags.append(Diagnostic("warning", "S4", f"новый класс {d.cls}: проверьте название или задайте базовый класс; "
+                                        "для подключённых каналов формируется интерфейс ввода-вывода", [d.id]))
 
     # ссылки в соединениях: устройство или канал "МОДУЛЬ.номер"
     mod_by_id = {m.id: m for m in modules}
@@ -176,7 +188,7 @@ def load_scheme_dict(data: dict) -> tuple[Scheme | None, list[Diagnostic]]:
         if c.src == c.dst:
             diags.append(Diagnostic("fatal", "S3", f"соединение №{i + 1} замкнуто само на себя", [c.src]))
 
-    if diags:
+    if has_fatal(diags):
         return None, diags
     scheme = Scheme(name=data["scheme"], title=data.get("title", data["scheme"]), plc=plc,
                     modules=modules, devices=devices, connections=conns)

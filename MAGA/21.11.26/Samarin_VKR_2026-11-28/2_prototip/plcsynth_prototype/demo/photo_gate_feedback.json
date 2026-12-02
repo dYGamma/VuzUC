@@ -1,0 +1,20 @@
+{
+  "scheme": "photo_gate_feedback",
+  "title": "Состояния щитового затвора — учебный фрагмент ведомости",
+  "source_note": "Лист 50, строки 1–4. Назначения и номера DI сверены вручную с фотографией. Имена переменных, нумерация с нуля и базовый адрес 0 приняты для демонстрации в PLC Synth.",
+  "modules": [
+    {"id": "DemoDI", "kind": "DI", "channels": 8, "base": 0}
+  ],
+  "devices": [
+    {"id": "GateOpen", "class": "DiscreteSensor", "tag": "Затвор открыт"},
+    {"id": "GateClosed", "class": "DiscreteSensor", "tag": "Затвор закрыт"},
+    {"id": "GateRemote", "class": "DiscreteSensor", "tag": "Дистанционный режим"},
+    {"id": "GateFault", "class": "DiscreteSensor", "tag": "Авария затвора"}
+  ],
+  "connections": [
+    {"from": "GateOpen", "to": "DemoDI.0", "type": "wire"},
+    {"from": "GateClosed", "to": "DemoDI.1", "type": "wire"},
+    {"from": "GateRemote", "to": "DemoDI.2", "type": "wire"},
+    {"from": "GateFault", "to": "DemoDI.3", "type": "wire"}
+  ]
+}

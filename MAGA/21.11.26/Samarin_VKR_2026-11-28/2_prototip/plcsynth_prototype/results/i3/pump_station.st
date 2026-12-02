@@ -137,6 +137,8 @@ VAR
   M2_I_RunFb AT %IX0.2 : BOOL;  (* DI1.2 DI: M2 contactor aux contact *)
   M2_I_Ovl AT %IX0.3   : BOOL;  (* DI1.3 DI: M2 thermal relay contact *)
   LSH1_I AT %IX0.4     : BOOL;  (* DI1.4 DI: LSH1 discrete input *)
+END_VAR
+VAR
   (* ---- commands from process logic ---- *)
   M1_Start : BOOL;  (* M1: start command (rising edge) *)
   M1_Stop  : BOOL;  (* M1: stop command *)
@@ -149,6 +151,8 @@ VAR
   M1   : FB_MotorDirect;
   M2   : FB_MotorDirect;
   LSH1 : FB_DigitalInput;
+END_VAR
+VAR
   (* ==== USER VARS BEGIN ==== *)
   LevelHigh : REAL := 1.6;   (* start pumping, m *)
   LevelLow : REAL := 0.4;    (* stop pumping, m *)

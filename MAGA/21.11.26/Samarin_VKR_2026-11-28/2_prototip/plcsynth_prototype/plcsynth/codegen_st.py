@@ -79,10 +79,16 @@ _TEMPLATE = """\
 {% endfor %}
 PROGRAM main
 VAR
+{% if io_lines %}
   (* ---- PLC inputs and outputs ---- *)
 {% for line in io_lines %}
 {{ line }}
 {% endfor %}
+{% if cmd_lines or inst_lines or user_vars %}
+END_VAR
+VAR
+{% endif %}
+{% endif %}
 {% if cmd_lines %}
   (* ---- commands from process logic ---- *)
 {% for line in cmd_lines %}
@@ -94,6 +100,13 @@ VAR
 {% for line in inst_lines %}
 {{ line }}
 {% endfor %}
+{% endif %}
+{% if user_vars and (cmd_lines or inst_lines) %}
+END_VAR
+VAR
+{% endif %}
+{% if not (io_lines or cmd_lines or inst_lines or user_vars) %}
+  Unused : BOOL;  (* matiec requires a declaration even in an empty program *)
 {% endif %}
   {{ user_vars_begin }}
 {{ user_vars }}
@@ -108,6 +121,9 @@ END_VAR
 {% for call in calls %}
 {{ call }}
 {% endfor %}
+{% if not calls %}
+  RETURN;
+{% endif %}
 END_PROGRAM
 
 CONFIGURATION Config0

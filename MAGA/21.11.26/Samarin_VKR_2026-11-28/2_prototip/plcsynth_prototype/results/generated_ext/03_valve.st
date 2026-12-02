@@ -57,6 +57,8 @@ VAR
   XV1_Q_Open AT %QX0.0   : BOOL;  (* DO1.0 DO: XV1 solenoid command *)
   XV1_I_Open AT %IX0.0   : BOOL;  (* DI1.0 DI: XV1 limit switch OPEN *)
   XV1_I_Closed AT %IX0.1 : BOOL;  (* DI1.1 DI: XV1 limit switch CLOSED *)
+END_VAR
+VAR
   (* ---- commands from process logic ---- *)
   XV1_Open  : BOOL;  (* XV1: TRUE = open, FALSE = close *)
   XV1_Reset : BOOL;  (* XV1: alarm reset *)

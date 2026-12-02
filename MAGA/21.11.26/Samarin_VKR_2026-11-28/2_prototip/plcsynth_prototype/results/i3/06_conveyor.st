@@ -105,6 +105,8 @@ VAR
   BG2_I AT %IX0.3      : BOOL;  (* DI1.3 DI: BG2 discrete input *)
   BG3_I AT %IX0.4      : BOOL;  (* DI1.4 DI: BG3 discrete input *)
   BG4_I AT %IX0.5      : BOOL;  (* DI1.5 DI: BG4 discrete input *)
+END_VAR
+VAR
   (* ---- commands from process logic ---- *)
   M1_Start : BOOL;  (* M1: start command (rising edge) *)
   M1_Stop  : BOOL;  (* M1: stop command *)

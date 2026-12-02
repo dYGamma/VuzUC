@@ -32,7 +32,8 @@ def _cmd_synth(a) -> int:
     if getattr(a, "ext", False):
         from .patterns_ext import EXTENDED_LIBRARY
         library = EXTENDED_LIBRARY
-    r = synthesize(a.scheme, user_logic=user, previous_code=previous, plcopen=not a.no_xml, library=library)
+    r = synthesize(a.scheme, user_logic=user, previous_code=previous, plcopen=not a.no_xml, library=library,
+                   allow_unknown=a.allow_unknown)
     for d in r.diagnostics:
         print(d, file=sys.stderr)
     if r.st_code is None:
@@ -76,11 +77,19 @@ def _cmd_serve(a) -> int:
     return 0
 
 
+def _cmd_gui(_a) -> int:
+    from .gui import launch
+    return launch()
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(prog="plcsynth", description="Синтез кода ПЛК (IEC 61131-3 ST) из схемы автоматизации")
     sub = ap.add_subparsers(dest="cmd", required=True)
+    gui = sub.add_parser("gui", help="открыть графический интерфейс синтеза")
+    gui.set_defaults(fn=_cmd_gui)
     s = sub.add_parser("synth", help="синтезировать программу из описания схемы")
     s.add_argument("scheme")
+    s.add_argument("--allow-unknown", action="store_true", help="принять новые классы и сохранить их каналы")
     s.add_argument("-o", "--out", default="out")
     s.add_argument("--user-logic", help="файл с логикой верхнего уровня ([VAR ... END_VAR] + операторы)")
     s.add_argument("--keep", action="store_true", help="сохранить пользовательские секции из прошлой версии")

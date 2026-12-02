@@ -267,6 +267,8 @@ VAR
   LS1_I AT %IX0.7        : BOOL;  (* DI1.7 DI: LS1 discrete input *)
   SQ3_I AT %IX1.0        : BOOL;  (* DI1.8 DI: SQ3 discrete input *)
   HL1_DO AT %QX0.4       : BOOL;  (* DO1.4 DO: NOT RECOGNIZED (group 20) *)
+END_VAR
+VAR
   (* ---- commands from process logic ---- *)
   M1_Start   : BOOL;  (* M1: start command (rising edge) *)
   M1_Stop    : BOOL;  (* M1: stop command *)

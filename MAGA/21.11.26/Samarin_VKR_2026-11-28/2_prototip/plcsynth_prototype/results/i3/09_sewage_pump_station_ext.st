@@ -223,6 +223,8 @@ VAR
   GS1_I AT %IX2.1      : BOOL;  (* DI2.1 DI: GS1 discrete input *)
   HL1_Q AT %QX0.4      : BOOL;  (* DO1.4 DO: HL1 lamp output *)
   HL2_Q AT %QX0.5      : BOOL;  (* DO1.5 DO: HL2 lamp output *)
+END_VAR
+VAR
   (* ---- commands from process logic ---- *)
   M4_Start   : BOOL;  (* M4: start command (rising edge) *)
   M4_Stop    : BOOL;  (* M4: stop command *)

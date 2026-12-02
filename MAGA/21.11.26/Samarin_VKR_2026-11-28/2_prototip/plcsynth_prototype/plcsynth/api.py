@@ -21,8 +21,12 @@ def handle_synthesize(payload: dict) -> tuple[int, dict]:
     if not isinstance(payload, dict) or not isinstance(payload.get("scheme"), dict):
         return 400, {"error": "в теле запроса нужен объект scheme"}
     formats = payload.get("formats") or ["st", "plcopen"]
+    allow_unknown = payload.get("allow_unknown", False)
+    if not isinstance(allow_unknown, bool):
+        return 400, {"error": "allow_unknown должен быть логическим значением"}
     r = synthesize(payload["scheme"], user_logic=payload.get("user_logic"),
-                   previous_code=payload.get("previous_code"), plcopen="plcopen" in formats)
+                   previous_code=payload.get("previous_code"), plcopen="plcopen" in formats,
+                   allow_unknown=allow_unknown)
     if r.st_code is None:
         return 422, {"ok": False, "diagnostics": [d.to_dict() for d in r.diagnostics]}
     body = {"ok": r.ok, "report": r.report}

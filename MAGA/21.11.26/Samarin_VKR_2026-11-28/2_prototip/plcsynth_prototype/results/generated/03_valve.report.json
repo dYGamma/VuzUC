@@ -65,16 +65,16 @@
   "unrecognized": [],
   "diagnostics": [],
   "timings_ms": {
-    "load_validate": 0.483,
-    "build_graph": 0.092,
-    "normalize": 0.059,
-    "rules": 0.228,
+    "load_validate": 2.453,
+    "build_graph": 0.117,
+    "normalize": 0.09,
+    "rules": 0.248,
     "groups": 0.043,
-    "match": 0.246,
-    "ir": 0.187,
-    "codegen_st": 0.16,
-    "codegen_plcopen": 0.732,
-    "check": 0.601,
-    "total": 2.85
+    "match": 0.376,
+    "ir": 0.683,
+    "codegen_st": 11.419,
+    "codegen_plcopen": 1.272,
+    "check": 0.801,
+    "total": 17.545
   }
 }

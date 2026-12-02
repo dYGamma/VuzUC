@@ -1,0 +1,245 @@
+{
+  "scheme": "Sostoyaniya_zatvorov",
+  "title": "Состояния_затворов (учебная адресация)",
+  "modules": [
+    {
+      "id": "MOD_DI1_DI",
+      "kind": "DI",
+      "channels": 8,
+      "source_module": "MOD-DI1",
+      "base": 0
+    }
+  ],
+  "devices": [
+    {
+      "id": "Signal_MOD_DI1_DI_0",
+      "tag": "Затвор щитовой 12.1.1 открыто",
+      "class": "DiscreteSensor"
+    },
+    {
+      "id": "Signal_MOD_DI1_DI_1",
+      "tag": "Затвор щитовой 12.1.1 закрыто",
+      "class": "DiscreteSensor"
+    },
+    {
+      "id": "Signal_MOD_DI1_DI_2",
+      "tag": "Затвор щитовой 12.1.1 дистанционный режим",
+      "class": "DiscreteSensor"
+    },
+    {
+      "id": "Signal_MOD_DI1_DI_3",
+      "tag": "Затвор щитовой 12.1.1 авария",
+      "class": "DiscreteSensor"
+    },
+    {
+      "id": "Signal_MOD_DI1_DI_4",
+      "tag": "Затвор щитовой 12.1.2 открыто",
+      "class": "DiscreteSensor"
+    },
+    {
+      "id": "Signal_MOD_DI1_DI_5",
+      "tag": "Затвор щитовой 12.1.2 закрыто",
+      "class": "DiscreteSensor"
+    },
+    {
+      "id": "Signal_MOD_DI1_DI_6",
+      "tag": "Затвор щитовой 12.1.2 дистанционный режим",
+      "class": "DiscreteSensor"
+    },
+    {
+      "id": "Signal_MOD_DI1_DI_7",
+      "tag": "Затвор щитовой 12.1.2 авария",
+      "class": "DiscreteSensor"
+    }
+  ],
+  "connections": [
+    {
+      "from": "Signal_MOD_DI1_DI_0",
+      "to": "MOD_DI1_DI.0",
+      "type": "wire"
+    },
+    {
+      "from": "Signal_MOD_DI1_DI_1",
+      "to": "MOD_DI1_DI.1",
+      "type": "wire"
+    },
+    {
+      "from": "Signal_MOD_DI1_DI_2",
+      "to": "MOD_DI1_DI.2",
+      "type": "wire"
+    },
+    {
+      "from": "Signal_MOD_DI1_DI_3",
+      "to": "MOD_DI1_DI.3",
+      "type": "wire"
+    },
+    {
+      "from": "Signal_MOD_DI1_DI_4",
+      "to": "MOD_DI1_DI.4",
+      "type": "wire"
+    },
+    {
+      "from": "Signal_MOD_DI1_DI_5",
+      "to": "MOD_DI1_DI.5",
+      "type": "wire"
+    },
+    {
+      "from": "Signal_MOD_DI1_DI_6",
+      "to": "MOD_DI1_DI.6",
+      "type": "wire"
+    },
+    {
+      "from": "Signal_MOD_DI1_DI_7",
+      "to": "MOD_DI1_DI.7",
+      "type": "wire"
+    }
+  ],
+  "photo_review": {
+    "addressing": "Базы из base_overrides заданы при сверке, остальные назначены для примера. Каналы на листе отсчитываются от 1.",
+    "base_overrides": {},
+    "signals": [
+      {
+        "module": "MOD-DI1",
+        "channel": "DI1",
+        "label": "Затвор щитовой 12.1.1 открыто",
+        "source": {
+          "file": "PXL_20251112_054211759.jpg",
+          "ocr_channel": "",
+          "ocr_label": "ЗатЬор щитоЬой 12 Л Л открыто",
+          "rect": [
+            893,
+            500,
+            1114,
+            176
+          ],
+          "rotation": 270,
+          "suggested_channel": "DI1"
+        }
+      },
+      {
+        "module": "MOD-DI1",
+        "channel": "DI2",
+        "label": "Затвор щитовой 12.1.1 закрыто",
+        "source": {
+          "file": "PXL_20251112_054211759.jpg",
+          "ocr_channel": "DI2",
+          "ocr_label": "ЗатЬор щитоЬой 12.1.1 закрыто",
+          "rect": [
+            892,
+            575,
+            1114,
+            170
+          ],
+          "rotation": 270
+        }
+      },
+      {
+        "module": "MOD-DI1",
+        "channel": "DI3",
+        "label": "Затвор щитовой 12.1.1 дистанционный режим",
+        "source": {
+          "file": "PXL_20251112_054211759.jpg",
+          "ocr_channel": "",
+          "ocr_label": "ЗатЬор щитођой 1211 аист. режим",
+          "rect": [
+            890,
+            650,
+            1114,
+            163
+          ],
+          "rotation": 270,
+          "suggested_channel": "DI3"
+        }
+      },
+      {
+        "module": "MOD-DI1",
+        "channel": "DI4",
+        "label": "Затвор щитовой 12.1.1 авария",
+        "source": {
+          "file": "PXL_20251112_054211759.jpg",
+          "ocr_channel": "",
+          "ocr_label": "ЗатЬор щитоЬоЙ 121.1 пђария",
+          "rect": [
+            889,
+            725,
+            1114,
+            156
+          ],
+          "rotation": 270,
+          "suggested_channel": "DI4"
+        }
+      },
+      {
+        "module": "MOD-DI1",
+        "channel": "DI5",
+        "label": "Затвор щитовой 12.1.2 открыто",
+        "source": {
+          "file": "PXL_20251112_054211759.jpg",
+          "ocr_channel": "",
+          "ocr_label": "ЗатЬор щитоЬой 12.17 открыто",
+          "rect": [
+            888,
+            801,
+            1114,
+            150
+          ],
+          "rotation": 270,
+          "suggested_channel": "DI5"
+        }
+      },
+      {
+        "module": "MOD-DI1",
+        "channel": "DI6",
+        "label": "Затвор щитовой 12.1.2 закрыто",
+        "source": {
+          "file": "PXL_20251112_054211759.jpg",
+          "ocr_channel": "DI6",
+          "ocr_label": "ЗатЬор щитоЬой 12.17 закрыто",
+          "rect": [
+            886,
+            876,
+            1114,
+            143
+          ],
+          "rotation": 270
+        }
+      },
+      {
+        "module": "MOD-DI1",
+        "channel": "DI7",
+        "label": "Затвор щитовой 12.1.2 дистанционный режим",
+        "source": {
+          "file": "PXL_20251112_054211759.jpg",
+          "ocr_channel": "DI7",
+          "ocr_label": "ЗатЬор щитоЬой 121.2 Вист. режим",
+          "rect": [
+            885,
+            951,
+            1114,
+            137
+          ],
+          "rotation": 270
+        }
+      },
+      {
+        "module": "MOD-DI1",
+        "channel": "DI8",
+        "label": "Затвор щитовой 12.1.2 авария",
+        "source": {
+          "file": "PXL_20251112_054211759.jpg",
+          "ocr_channel": "",
+          "ocr_label": "ЗатЬор щитоЬой 12.12 оЬария",
+          "rect": [
+            884,
+            1026,
+            1114,
+            130
+          ],
+          "rotation": 270,
+          "suggested_channel": "DI8"
+        }
+      }
+    ],
+    "links": []
+  }
+}

@@ -179,16 +179,16 @@
   "unrecognized": [],
   "diagnostics": [],
   "timings_ms": {
-    "load_validate": 0.523,
-    "build_graph": 0.09,
-    "normalize": 0.068,
-    "rules": 0.252,
-    "groups": 0.053,
-    "match": 0.492,
-    "ir": 0.308,
-    "codegen_st": 0.215,
-    "codegen_plcopen": 1.391,
-    "check": 1.227,
-    "total": 4.666
+    "load_validate": 2.958,
+    "build_graph": 0.095,
+    "normalize": 0.081,
+    "rules": 0.343,
+    "groups": 0.072,
+    "match": 0.534,
+    "ir": 0.807,
+    "codegen_st": 0.859,
+    "codegen_plcopen": 1.859,
+    "check": 1.49,
+    "total": 9.141
   }
 }

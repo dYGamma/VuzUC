@@ -275,6 +275,8 @@ VAR
   KM5_DO AT %QX1.0       : BOOL;  (* DO1.8 DO: NOT RECOGNIZED (group 14) *)
   HL1_DO AT %QX1.1       : BOOL;  (* DO1.9 DO: NOT RECOGNIZED (group 18) *)
   HL2_DO AT %QX1.2       : BOOL;  (* DO1.10 DO: NOT RECOGNIZED (group 19) *)
+END_VAR
+VAR
   (* ---- commands from process logic ---- *)
   M2_Start   : BOOL;  (* M2: start command (rising edge) *)
   M2_Stop    : BOOL;  (* M2: stop command *)

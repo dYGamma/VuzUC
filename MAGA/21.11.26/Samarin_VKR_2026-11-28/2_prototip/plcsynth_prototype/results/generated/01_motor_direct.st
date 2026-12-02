@@ -76,6 +76,8 @@ VAR
   M1_Q_Run AT %QX0.0   : BOOL;  (* DO1.0 DO: M1 contactor coil command *)
   M1_I_RunFb AT %IX0.0 : BOOL;  (* DI1.0 DI: M1 contactor aux contact *)
   M1_I_Ovl AT %IX0.1   : BOOL;  (* DI1.1 DI: M1 thermal relay contact *)
+END_VAR
+VAR
   (* ---- commands from process logic ---- *)
   M1_Start : BOOL;  (* M1: start command (rising edge) *)
   M1_Stop  : BOOL;  (* M1: stop command *)

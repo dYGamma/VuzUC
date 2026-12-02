@@ -33,7 +33,8 @@ def _ms(t0: float) -> float:
 
 
 def synthesize(source, *, user_logic: str | UserLogic | None = None, previous_code: str | None = None,
-               library: list[Pattern] | None = None, plcopen: bool = True, check: bool = True) -> SynthesisResult:
+               library: list[Pattern] | None = None, plcopen: bool = True, check: bool = True,
+               allow_unknown: bool = False) -> SynthesisResult:
     """Синтез программы ПЛК.
 
     source         — путь к JSON-файлу или уже загруженный словарь;
@@ -48,9 +49,9 @@ def synthesize(source, *, user_logic: str | UserLogic | None = None, previous_co
 
     t0 = time.perf_counter()
     if isinstance(source, (str, Path)):
-        scheme, diags = load_scheme_file(source)
+        scheme, diags = load_scheme_file(source, allow_unknown=allow_unknown)
     else:
-        scheme, diags = load_scheme_dict(source)
+        scheme, diags = load_scheme_dict(source, allow_unknown=allow_unknown)
     t["load_validate"] = _ms(t0)
     if scheme is None or has_fatal(diags):
         return SynthesisResult(False, diagnostics=diags, timings_ms=t,
@@ -77,11 +78,15 @@ def synthesize(source, *, user_logic: str | UserLogic | None = None, previous_co
 
     t0 = time.perf_counter()
     recognized, unrecognized = [], []
+    opaque = {d.id for d in scheme.devices if d.declared_class and not d.attrs.get("base_class")}
     for g in groups:
         if not g.channels:
             continue                      # уже отмечено правилом R4
         if g.nodes & bad:
             unrecognized.append((g, "нарушены правила корректности"))
+            continue
+        if opaque and g.nodes & opaque:
+            unrecognized.append((g, "новый класс: задайте базовый класс или опишите управление"))
             continue
         m = match_group(group_graph(Gn, g.nodes), library)
         if m is None:
@@ -125,6 +130,16 @@ def synthesize(source, *, user_logic: str | UserLogic | None = None, previous_co
     t["total"] = _ms(t_all)
 
     report = make_report(scheme, Gn, groups, ir, diags, t, n_terminals, check_errors)
+    custom_devices = [d for d in scheme.devices if d.declared_class is not None]
+    if custom_devices:
+        report["custom_devices"] = [
+            {"id": d.id, "class": d.declared_class, "base_class": d.attrs.get("base_class")}
+            for d in custom_devices
+        ]
+        ports = {v.name: v for v in ir.io_vars}
+        for group in report["unrecognized"]:
+            group["io"] = [{"name": name, "address": ports[name].address, "type": ports[name].iec_type}
+                           for name in group["variables"]]
     ok = check_errors == 0
     return SynthesisResult(ok, code, xml, ir, report, diags, t)
 

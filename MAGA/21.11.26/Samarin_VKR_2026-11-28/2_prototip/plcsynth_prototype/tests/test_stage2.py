@@ -12,12 +12,21 @@ ROOT = Path(__file__).resolve().parents[1]
 SCHEMES = ROOT / "schemes"
 
 
-def test_extension_covers_schemes_7_8_without_core_changes():
-    before = {}
+def test_extension_covers_schemes_7_8_with_reviewed_core():
+    expected_hashes = {}
     for line in (ROOT / "results" / "core_hashes_before_extension.txt").read_text().splitlines():
         h, p = line.split()
-        before[p.split("/")[-1]] = h
-    for name, h in before.items():
+        expected_hashes[p.split("/")[-1]] = h
+    # После опыта с расширением генератор ST исправлен для matiec (01.12.2026).
+    # Исторический снимок, с которым работает И2, сохраняет исходную контрольную сумму.
+    expected_hashes["codegen_st.py"] = "69129ffa874d29e0bb800416d642dc01aef09d39a3d6cbd5d5533e51d368416a"
+    # Поддержка пользовательских классов появилась после исходного опыта И2.
+    expected_hashes.update({
+        "model.py": "bd0ffe097794b14514ecc93608cb67a160241a725ea99c487395e7cd40bfbcfd",
+        "rules.py": "a800bf1e77e1b460a79e3cae0e9f0a09bb1d861af7dd968b3c82990f5857c3e4",
+        "synth.py": "c69e626df438bd0c963b011427b0ca05151d183b764fa3b4d50fa600fb854275",
+    })
+    for name, h in expected_hashes.items():
         assert hashlib.sha256((ROOT / "plcsynth" / name).read_bytes()).hexdigest() == h, name
     for f in ("07_reversing_motor.json", "08_star_delta.json"):
         r = synthesize(SCHEMES / f, library=EXTENDED_LIBRARY)

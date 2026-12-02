@@ -643,16 +643,16 @@
     }
   ],
   "timings_ms": {
-    "load_validate": 2.391,
-    "build_graph": 0.331,
-    "normalize": 0.324,
-    "rules": 0.732,
-    "groups": 0.266,
-    "match": 2.856,
-    "ir": 0.762,
-    "codegen_st": 0.556,
-    "codegen_plcopen": 5.445,
-    "check": 3.642,
-    "total": 17.367
+    "load_validate": 13.126,
+    "build_graph": 0.262,
+    "normalize": 0.421,
+    "rules": 0.836,
+    "groups": 0.215,
+    "match": 2.943,
+    "ir": 1.127,
+    "codegen_st": 1.409,
+    "codegen_plcopen": 6.174,
+    "check": 3.74,
+    "total": 30.321
   }
 }
