@@ -13,7 +13,6 @@ from PySide6.QtCore import QRect, Qt
 from PySide6.QtGui import QColor, QFont, QFontDatabase, QImage, QImageReader, QPainter, QTransform
 from PySide6.QtWidgets import QApplication
 import cv2
-import numpy as np
 
 from plcsynth.photo_dialog import PhotoDialog, ocr_fragment, scan_region
 from plcsynth.photo_grid import block_atlas, deslant

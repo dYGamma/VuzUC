@@ -7,15 +7,17 @@ import pytest
 
 pytest.importorskip("PySide6.QtWidgets")
 pytest.importorskip("cv2")
-from PySide6.QtCore import QRect
-from PySide6.QtGui import QImage, QImageReader, QTransform
-from PySide6.QtWidgets import QApplication
+from PySide6.QtCore import QRect, Qt
+from PySide6.QtGui import QImage, QImageReader, QPainter, QTransform
+from PySide6.QtWidgets import QApplication, QInputDialog, QMessageBox
 
 from experiments.png_benchmark import (
     CONTROL_LABELS, REFERENCE, control_png, counts, deslant, edits, evaluate_table, match_boxes,
     measure_row, normalized, reference_rect,
 )
 from plcsynth.photo_dialog import PhotoDialog
+from plcsynth.photo_grid import Block, find_blocks, read_block
+from plcsynth import photo_dialog
 from plcsynth.synth import synthesize
 
 
@@ -100,6 +102,7 @@ def test_real_ocr_from_png_to_review_and_plc_inputs(qt, tmp_path, italic):
         assert len(rows) == 8, dialog.status.text()
         assert sum(normalized(r["label"]) == normalized(s) for r, s in zip(rows, CONTROL_LABELS)) >= 4
         assert all(r["source"]["file"] == path.name and r["source"]["rect"][2] > 0 for r in rows)
+        assert any("Затвор" in r["source"].get("alternative_label", "") for r in rows[:2])
         # Имитация сверки после измерения OCR. Не подмешиваем исправления в оценки чтения.
         for i, label in enumerate(CONTROL_LABELS):
             dialog.signals.item(i, 1).setText(f"DI{i+1}")
@@ -160,3 +163,94 @@ def test_corrupt_png_is_reported_at_import(qt, tmp_path):
     path.write_bytes(b"\x89PNG\r\n\x1a\n")
     with pytest.raises(ValueError, match="повреждён"):
         PhotoDialog(path)
+
+
+def test_columns_preserve_row_positions_even_when_ocr_joins_lines(qt):
+    atlas = QImage(400, 192, QImage.Format.Format_RGB32)
+    widths = []
+    def recognize_column(crop):
+        widths.append(crop.width())
+        first, third = ("DI1", "DI3") if crop.width() == 100 else ("Насос", "Резерв")
+        return [[dict(x=0, y=130, h=20, text=third), dict(x=0, y=5, h=20, text=first)]]
+    assert read_block(atlas, Block(None, 3, .25), recognize_column) == [
+        ("DI1", "Насос"), ("", ""), ("DI3", "Резерв")]
+    assert widths == [100, 300]
+
+
+@pytest.mark.skipif(os.name != "nt", reason="Генератор использует шрифт Windows")
+def test_table_with_broken_module_outline(qt, tmp_path):
+    path = tmp_path / "разрыв.png"
+    control_png(path, True, 1700)
+    image = QImage(str(path))
+    painter = QPainter(image)
+    painter.fillRect(QRect(140, 240, 10, 70), Qt.GlobalColor.white)
+    painter.end()
+    blocks = find_blocks(image)
+    assert len(blocks) == 1 and blocks[0].rows == 8
+    assert blocks[0].rect().contains(440, 300)
+
+
+@pytest.mark.parametrize("confirm", [False, True])
+def test_word_correction_scoped_to_sheet_preserves_identifiers_and_source(qt, monkeypatch, confirm):
+    dialog = PhotoDialog(None)
+    original = "Затбор Затбор1 К-Затбор 12.1.1 Затбор."
+    try:
+        for sheet in ("лист1.png", "лист2.png"):
+            dialog.append(dialog.signals, dict(module="М1", channel="DI2", label=original),
+                          dict(file=sheet, ocr_label=original))
+        dialog.signals.setCurrentCell(0, 2)
+        responses = iter([("Затбор", True), ("Затвор", True)])
+        monkeypatch.setattr(QInputDialog, "getText", lambda *args: next(responses))
+        monkeypatch.setattr(QMessageBox, "exec", lambda self: QMessageBox.StandardButton.Apply
+                            if confirm else QMessageBox.StandardButton.Cancel)
+        dialog.replace_word()
+        a, b = dialog.records(dialog.signals, dialog.signal_fields)
+        assert a["label"] == ("Затвор Затбор1 К-Затбор 12.1.1 Затвор." if confirm else original)
+        assert b["label"] == original and a["source"]["ocr_label"] == original
+        assert a["channel"] == b["channel"] == "DI2"
+    finally:
+        dialog.dirty = False
+        dialog.reject()
+
+
+def test_missing_second_engine_keeps_primary(qt, monkeypatch):
+    primary = [[dict(text="KM1")]]
+    monkeypatch.setattr(photo_dialog, "ocr_fragment", lambda *args: primary)
+    def unavailable(_):
+        raise RuntimeError("модель недоступна")
+    monkeypatch.setattr(photo_dialog, "russian_words", unavailable)
+    result, alternative, warning = photo_dialog.scan_region(QImage(), False, None)
+    assert result == primary and not alternative and "модель недоступна" in warning
+
+
+@pytest.mark.parametrize("straighten", [False, True])
+def test_schematic_reading_applies_selected_shear_to_both_engines(qt, monkeypatch, straighten):
+    seen = []
+    image = QImage(200, 64, QImage.Format.Format_RGB32)
+    image.fill(Qt.GlobalColor.white)
+    def recognize(crop, *args):
+        seen.append((crop.width(), crop.height()))
+        return [[dict(text="Насос")]]
+    monkeypatch.setattr(photo_dialog, "ocr_fragment", recognize)
+    monkeypatch.setattr(photo_dialog, "russian_words", recognize)
+    primary, alternative, warning = photo_dialog.scan_region(image, False, None, straighten)
+    assert primary == [[dict(text="Насос")]] and alternative == ["Насос"] and not warning
+    assert seen == ([(214, 64)] if straighten else [(200, 64)]) * 2
+    assert image.width() == 200
+
+
+def test_accepting_alternative_updates_only_selected_label(qt, monkeypatch):
+    dialog = PhotoDialog(None)
+    try:
+        source = dict(ocr_label="Насас №2", alternative_label="Насос №2")
+        dialog.append(dialog.signals, dict(module="М1", channel="DO1", label=source["ocr_label"]), source)
+        dialog.signals.setCurrentCell(0, 2)
+        for answer, expected in [(QMessageBox.StandardButton.No, "Насас №2"),
+                                 (QMessageBox.StandardButton.Yes, "Насос №2")]:
+            monkeypatch.setattr(QMessageBox, "question", lambda *args: answer)
+            dialog.compare_label()
+            row, = dialog.records(dialog.signals, dialog.signal_fields)
+            assert row["label"] == expected and row["channel"] == "DO1" and row["source"] == source
+    finally:
+        dialog.dirty = False
+        dialog.reject()

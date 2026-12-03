@@ -367,7 +367,7 @@ class PhotoDialog(QDialog):
         image = block_atlas(self.image, block) if block else self.image.copy(rect)
         self.pending = self.executor.submit(scan_region, image, sheet, block, self.straighten.isChecked())
         self.busy(True)
-        self.status.setText("Windows распознаёт выделенный фрагмент…")
+        self.status.setText("Распознаётся выделенный фрагмент…")
 
     def busy(self, state):
         for widget in (self.tabs, self.view, self.sheet_button, self.left, self.right, self.finish):
@@ -420,8 +420,16 @@ class PhotoDialog(QDialog):
             grid.setItem(idx, col, item)
         grid.item(idx, 0).setData(Qt.ItemDataRole.UserRole, source)
         grid.item(idx, 0).setToolTip(source.get("file", ""))
-        if grid is self.signals and source.get("alternative_label") and source["alternative_label"] != row.get("label"):
-            grid.item(idx, 2).setToolTip("Вариант Tesseract: " + source["alternative_label"])
+        if grid is self.signals and source.get("alternative_label"):
+            alternative = source["alternative_label"]
+            primary = source.get("ocr_label", "")
+            if alternative != primary:
+                hint = "Вариант Tesseract: " + alternative
+                groups = r"\d+(?:[.,/-]\d+)*"
+                if re.findall(groups, primary) != re.findall(groups, alternative):
+                    grid.item(idx, 2).setBackground(QColor("#ffe3c2"))
+                    hint += "\nЧисла в двух чтениях различаются. Сверьте обозначение с фотографией."
+                grid.item(idx, 2).setToolTip(hint)
         if grid is self.signals and source.get("suggested_channel"):
             grid.item(idx, 1).setBackground(QColor("#fff0b3"))
             grid.item(idx, 1).setToolTip("Номер предложен по соседним каналам. Сверьте по листу.")
@@ -502,7 +510,7 @@ class PhotoDialog(QDialog):
         if not (original.isalpha() and replacement.isalpha()):
             self.status.setText("Введите по одному слову из букв. Номера и обозначения редактируются в строке.")
             return
-        pattern = re.compile(r"(?<![\w./-])" + re.escape(original) + r"(?![\w./-])")
+        pattern = re.compile(r"(?<!\w)(?<!\w[./-])" + re.escape(original) + r"(?!\w|[./-]\w)")
         selected = grid.currentRow()
         if selected >= 0:
             sheet = (grid.item(selected, 0).data(Qt.ItemDataRole.UserRole) or {}).get("file")
