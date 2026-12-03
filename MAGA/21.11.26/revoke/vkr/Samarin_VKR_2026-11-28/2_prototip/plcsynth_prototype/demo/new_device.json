@@ -1,0 +1,17 @@
+{
+  "scheme": "custom_equipment",
+  "title": "Дозатор и фирменный датчик уровня",
+  "modules": [
+    {"id": "DI1", "kind": "DI", "channels": 8, "base": 0},
+    {"id": "DO1", "kind": "DO", "channels": 8, "base": 0}
+  ],
+  "devices": [
+    {"id": "LS1", "class": "VendorLevelSwitch", "base_class": "LevelSwitch", "contact": "NC"},
+    {"id": "DZ1", "class": "ScrewFeeder"}
+  ],
+  "connections": [
+    {"from": "LS1", "to": "DI1.0", "type": "wire"},
+    {"from": "DO1.0", "to": "DZ1", "type": "wire"},
+    {"from": "DZ1", "to": "DI1.1", "type": "feedback"}
+  ]
+}

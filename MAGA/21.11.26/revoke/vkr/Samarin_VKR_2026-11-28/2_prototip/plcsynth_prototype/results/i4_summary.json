@@ -1,0 +1,32 @@
+{
+  "model": {
+    "M_s": 1.35,
+    "K_s": 0.28,
+    "source": "Card, Moran, Newell 1980, KLM"
+  },
+  "schemes": 12,
+  "channels": 169,
+  "manual": {
+    "values": 1316,
+    "keys": 17098,
+    "lines": 1010,
+    "klm_h": 1.82
+  },
+  "synth_b": {
+    "values": 1572,
+    "keys": 8282,
+    "klm_h": 1.23
+  },
+  "synth_a": {
+    "values": 60,
+    "keys": 252,
+    "klm_h": 0.042
+  },
+  "ratio_values_b": 0.84,
+  "ratio_values_a": 21.9,
+  "ratio_time_b": 1.48,
+  "ratio_time_a": 43.3,
+  "manual_per_channel_s": 38.8,
+  "synth_b_per_channel_s": 26.3,
+  "synth_a_per_channel_s": 0.9
+}

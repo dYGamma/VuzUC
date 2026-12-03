@@ -1,0 +1,91 @@
+{
+  "i1": {
+    "schemes": 6,
+    "io_expected": 28,
+    "io_matched": 28,
+    "io_generated": 28,
+    "instances_expected": 16,
+    "instances_ok": 16,
+    "instances_extra": 0,
+    "params_expected": 41,
+    "params_ok": 41,
+    "st_check_errors": 0,
+    "plcopen_ok": true,
+    "compiled_share": 1.0
+  },
+  "i2": {
+    "schemes": 8,
+    "channels_occupied": 42,
+    "channels_recognized": 30,
+    "channel_coverage_total": 0.7143,
+    "devices": 42,
+    "devices_recognized": 33,
+    "device_coverage_total": 0.7857,
+    "channels_lost": 0,
+    "unrecognized_as_expected": true
+  },
+  "i1_7_8": {
+    "schemes": 2,
+    "io_expected": 2,
+    "io_matched": 2,
+    "io_generated": 2,
+    "instances_expected": 2,
+    "instances_ok": 2,
+    "instances_extra": 0,
+    "params_expected": 8,
+    "params_ok": 8,
+    "st_check_errors": 0,
+    "plcopen_ok": true,
+    "compiled_share": 1.0
+  },
+  "i1_9_12": {
+    "schemes": 4,
+    "io_expected": 103,
+    "io_matched": 103,
+    "io_generated": 103,
+    "instances_expected": 65,
+    "instances_ok": 65,
+    "instances_extra": 0,
+    "params_expected": 197,
+    "params_ok": 197,
+    "st_check_errors": 0,
+    "plcopen_ok": true,
+    "compiled_share": 1.0
+  },
+  "i2_9_12": {
+    "schemes": 4,
+    "channels_occupied": 127,
+    "channels_recognized": 103,
+    "channel_coverage_total": 0.811,
+    "devices": 132,
+    "devices_recognized": 110,
+    "device_coverage_total": 0.8333,
+    "channels_lost": 0,
+    "unrecognized_as_expected": true
+  },
+  "i1_all": {
+    "schemes": 12,
+    "io_expected": 133,
+    "io_matched": 133,
+    "io_generated": 133,
+    "instances_expected": 83,
+    "instances_ok": 83,
+    "instances_extra": 0,
+    "params_expected": 246,
+    "params_ok": 246,
+    "st_check_errors": 0,
+    "plcopen_ok": true,
+    "compiled_share": 1.0
+  },
+  "i2_all": {
+    "schemes": 12,
+    "channels_occupied": 169,
+    "channels_recognized": 133,
+    "channel_coverage_total": 0.787,
+    "devices": 174,
+    "devices_recognized": 143,
+    "device_coverage_total": 0.8218,
+    "channels_lost": 0,
+    "unrecognized_as_expected": true
+  }
+}

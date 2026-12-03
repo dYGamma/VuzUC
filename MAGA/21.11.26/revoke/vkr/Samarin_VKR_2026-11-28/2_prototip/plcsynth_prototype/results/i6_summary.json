@@ -1,0 +1,32 @@
+{
+  "sizes": [
+    10,
+    20,
+    50,
+    100,
+    200,
+    500,
+    1000,
+    2000,
+    5000
+  ],
+  "repeats": 5,
+  "fit_core_ms": {
+    "a_ms": -17.454,
+    "b_ms_per_unit": 0.54388,
+    "r2": 0.99957
+  },
+  "loglog_slope_n_ge_100": 1.085,
+  "fit_code_lines": {
+    "a": 229.29,
+    "b_per_unit": 11.54,
+    "r2": 0.999995
+  },
+  "max_units": 5000,
+  "max_core_ms": 2719.48,
+  "machine": {
+    "python": "3.12.10",
+    "processor": "",
+    "system": "Windows"
+  }
+}

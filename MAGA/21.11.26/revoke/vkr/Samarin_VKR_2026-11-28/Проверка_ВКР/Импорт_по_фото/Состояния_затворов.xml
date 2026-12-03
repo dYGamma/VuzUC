@@ -1,0 +1,225 @@
+<?xml version='1.0' encoding='utf-8'?>
+<project xmlns="http://www.plcopen.org/xml/tc6_0201" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <fileHeader companyName="plcsynth" productName="plcsynth" productVersion="0.1.0" creationDateTime="2026-12-02T07:45:09+00:00"/>
+  <contentHeader name="Sostoyaniya_zatvorov" modificationDateTime="2026-12-02T07:45:09+00:00">
+    <coordinateInfo>
+      <fbd>
+        <scaling x="1" y="1"/>
+      </fbd>
+      <ld>
+        <scaling x="1" y="1"/>
+      </ld>
+      <sfc>
+        <scaling x="1" y="1"/>
+      </sfc>
+    </coordinateInfo>
+  </contentHeader>
+  <types>
+    <dataTypes/>
+    <pous>
+      <pou name="FB_DigitalInput" pouType="functionBlock">
+        <interface>
+          <inputVars>
+            <variable name="RawIn">
+              <type>
+                <BOOL/>
+              </type>
+            </variable>
+            <variable name="Invert">
+              <type>
+                <BOOL/>
+              </type>
+              <initialValue>
+                <simpleValue value="FALSE"/>
+              </initialValue>
+            </variable>
+            <variable name="FilterTime">
+              <type>
+                <TIME/>
+              </type>
+              <initialValue>
+                <simpleValue value="T#20ms"/>
+              </initialValue>
+            </variable>
+          </inputVars>
+          <outputVars>
+            <variable name="Q">
+              <type>
+                <BOOL/>
+              </type>
+            </variable>
+          </outputVars>
+          <localVars>
+            <variable name="x">
+              <type>
+                <BOOL/>
+              </type>
+            </variable>
+            <variable name="tmrOn">
+              <type>
+                <derived name="TON"/>
+              </type>
+            </variable>
+            <variable name="tmrOff">
+              <type>
+                <derived name="TON"/>
+              </type>
+            </variable>
+          </localVars>
+        </interface>
+        <body>
+          <ST>
+            <xhtml:p><![CDATA[x := RawIn XOR Invert;
+  tmrOn(IN := x, PT := FilterTime);
+  tmrOff(IN := NOT x, PT := FilterTime);
+  IF tmrOn.Q THEN
+    Q := TRUE;
+  ELSIF tmrOff.Q THEN
+    Q := FALSE;
+  END_IF;]]></xhtml:p>
+          </ST>
+        </body>
+      </pou>
+      <pou name="main" pouType="program">
+        <interface>
+          <localVars>
+            <variable name="Zatvor_schitovoy_12_1_1_otkryto_I" address="%IX0.0">
+              <type>
+                <BOOL/>
+              </type>
+            </variable>
+            <variable name="Zatvor_schitovoy_12_1_1_zakryto_I" address="%IX0.1">
+              <type>
+                <BOOL/>
+              </type>
+            </variable>
+            <variable name="Zatvor_schitovoy_12_1_1_distantsionnyy_rezhim_I" address="%IX0.2">
+              <type>
+                <BOOL/>
+              </type>
+            </variable>
+            <variable name="Zatvor_schitovoy_12_1_1_avariya_I" address="%IX0.3">
+              <type>
+                <BOOL/>
+              </type>
+            </variable>
+            <variable name="Zatvor_schitovoy_12_1_2_otkryto_I" address="%IX0.4">
+              <type>
+                <BOOL/>
+              </type>
+            </variable>
+            <variable name="Zatvor_schitovoy_12_1_2_zakryto_I" address="%IX0.5">
+              <type>
+                <BOOL/>
+              </type>
+            </variable>
+            <variable name="Zatvor_schitovoy_12_1_2_distantsionnyy_rezhim_I" address="%IX0.6">
+              <type>
+                <BOOL/>
+              </type>
+            </variable>
+            <variable name="Zatvor_schitovoy_12_1_2_avariya_I" address="%IX0.7">
+              <type>
+                <BOOL/>
+              </type>
+            </variable>
+            <variable name="Zatvor_schitovoy_12_1_1_otkryto">
+              <type>
+                <derived name="FB_DigitalInput"/>
+              </type>
+            </variable>
+            <variable name="Zatvor_schitovoy_12_1_1_zakryto">
+              <type>
+                <derived name="FB_DigitalInput"/>
+              </type>
+            </variable>
+            <variable name="Zatvor_schitovoy_12_1_1_distantsionnyy_rezhim">
+              <type>
+                <derived name="FB_DigitalInput"/>
+              </type>
+            </variable>
+            <variable name="Zatvor_schitovoy_12_1_1_avariya">
+              <type>
+                <derived name="FB_DigitalInput"/>
+              </type>
+            </variable>
+            <variable name="Zatvor_schitovoy_12_1_2_otkryto">
+              <type>
+                <derived name="FB_DigitalInput"/>
+              </type>
+            </variable>
+            <variable name="Zatvor_schitovoy_12_1_2_zakryto">
+              <type>
+                <derived name="FB_DigitalInput"/>
+              </type>
+            </variable>
+            <variable name="Zatvor_schitovoy_12_1_2_distantsionnyy_rezhim">
+              <type>
+                <derived name="FB_DigitalInput"/>
+              </type>
+            </variable>
+            <variable name="Zatvor_schitovoy_12_1_2_avariya">
+              <type>
+                <derived name="FB_DigitalInput"/>
+              </type>
+            </variable>
+          </localVars>
+        </interface>
+        <body>
+          <ST>
+            <xhtml:p><![CDATA[Zatvor_schitovoy_12_1_1_otkryto(
+    RawIn := Zatvor_schitovoy_12_1_1_otkryto_I,
+    Invert := FALSE,
+    FilterTime := T#20ms);
+  (* Zatvor_schitovoy_12_1_1_zakryto: FB_DigitalInput, pattern 6 digital_input, variant 1 *)
+  Zatvor_schitovoy_12_1_1_zakryto(
+    RawIn := Zatvor_schitovoy_12_1_1_zakryto_I,
+    Invert := FALSE,
+    FilterTime := T#20ms);
+  (* Zatvor_schitovoy_12_1_1_distantsionnyy_rezhim: FB_DigitalInput, pattern 6 digital_input, variant 1 *)
+  Zatvor_schitovoy_12_1_1_distantsionnyy_rezhim(
+    RawIn := Zatvor_schitovoy_12_1_1_distantsionnyy_rezhim_I,
+    Invert := FALSE,
+    FilterTime := T#20ms);
+  (* Zatvor_schitovoy_12_1_1_avariya: FB_DigitalInput, pattern 6 digital_input, variant 1 *)
+  Zatvor_schitovoy_12_1_1_avariya(
+    RawIn := Zatvor_schitovoy_12_1_1_avariya_I,
+    Invert := FALSE,
+    FilterTime := T#20ms);
+  (* Zatvor_schitovoy_12_1_2_otkryto: FB_DigitalInput, pattern 6 digital_input, variant 1 *)
+  Zatvor_schitovoy_12_1_2_otkryto(
+    RawIn := Zatvor_schitovoy_12_1_2_otkryto_I,
+    Invert := FALSE,
+    FilterTime := T#20ms);
+  (* Zatvor_schitovoy_12_1_2_zakryto: FB_DigitalInput, pattern 6 digital_input, variant 1 *)
+  Zatvor_schitovoy_12_1_2_zakryto(
+    RawIn := Zatvor_schitovoy_12_1_2_zakryto_I,
+    Invert := FALSE,
+    FilterTime := T#20ms);
+  (* Zatvor_schitovoy_12_1_2_distantsionnyy_rezhim: FB_DigitalInput, pattern 6 digital_input, variant 1 *)
+  Zatvor_schitovoy_12_1_2_distantsionnyy_rezhim(
+    RawIn := Zatvor_schitovoy_12_1_2_distantsionnyy_rezhim_I,
+    Invert := FALSE,
+    FilterTime := T#20ms);
+  (* Zatvor_schitovoy_12_1_2_avariya: FB_DigitalInput, pattern 6 digital_input, variant 1 *)
+  Zatvor_schitovoy_12_1_2_avariya(
+    RawIn := Zatvor_schitovoy_12_1_2_avariya_I,
+    Invert := FALSE,
+    FilterTime := T#20ms);]]></xhtml:p>
+          </ST>
+        </body>
+      </pou>
+    </pous>
+  </types>
+  <instances>
+    <configurations>
+      <configuration name="Config0">
+        <resource name="Res0">
+          <task name="MainTask" priority="0" interval="T#20ms">
+            <pouInstance name="Inst0" typeName="main"/>
+          </task>
+        </resource>
+      </configuration>
+    </configurations>
+  </instances>
+</project>

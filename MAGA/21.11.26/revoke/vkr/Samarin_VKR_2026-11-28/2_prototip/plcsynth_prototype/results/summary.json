@@ -1,0 +1,569 @@
+{
+  "i1_i2": {
+    "i1": {
+      "schemes": 6,
+      "io_expected": 28,
+      "io_matched": 28,
+      "io_generated": 28,
+      "instances_expected": 16,
+      "instances_ok": 16,
+      "instances_extra": 0,
+      "params_expected": 41,
+      "params_ok": 41,
+      "st_check_errors": 0,
+      "plcopen_ok": true,
+      "compiled_share": 1.0
+    },
+    "i2": {
+      "schemes": 8,
+      "channels_occupied": 42,
+      "channels_recognized": 30,
+      "channel_coverage_total": 0.7143,
+      "devices": 42,
+      "devices_recognized": 33,
+      "device_coverage_total": 0.7857,
+      "channels_lost": 0,
+      "unrecognized_as_expected": true
+    },
+    "i1_7_8": {
+      "schemes": 2,
+      "io_expected": 2,
+      "io_matched": 2,
+      "io_generated": 2,
+      "instances_expected": 2,
+      "instances_ok": 2,
+      "instances_extra": 0,
+      "params_expected": 8,
+      "params_ok": 8,
+      "st_check_errors": 0,
+      "plcopen_ok": true,
+      "compiled_share": 1.0
+    },
+    "i1_9_12": {
+      "schemes": 4,
+      "io_expected": 103,
+      "io_matched": 103,
+      "io_generated": 103,
+      "instances_expected": 65,
+      "instances_ok": 65,
+      "instances_extra": 0,
+      "params_expected": 197,
+      "params_ok": 197,
+      "st_check_errors": 0,
+      "plcopen_ok": true,
+      "compiled_share": 1.0
+    },
+    "i2_9_12": {
+      "schemes": 4,
+      "channels_occupied": 127,
+      "channels_recognized": 103,
+      "channel_coverage_total": 0.811,
+      "devices": 132,
+      "devices_recognized": 110,
+      "device_coverage_total": 0.8333,
+      "channels_lost": 0,
+      "unrecognized_as_expected": true
+    },
+    "i1_all": {
+      "schemes": 12,
+      "io_expected": 133,
+      "io_matched": 133,
+      "io_generated": 133,
+      "instances_expected": 83,
+      "instances_ok": 83,
+      "instances_extra": 0,
+      "params_expected": 246,
+      "params_ok": 246,
+      "st_check_errors": 0,
+      "plcopen_ok": true,
+      "compiled_share": 1.0
+    },
+    "i2_all": {
+      "schemes": 12,
+      "channels_occupied": 169,
+      "channels_recognized": 133,
+      "channel_coverage_total": 0.787,
+      "devices": 174,
+      "devices_recognized": 143,
+      "device_coverage_total": 0.8218,
+      "channels_lost": 0,
+      "unrecognized_as_expected": true
+    }
+  },
+  "i2_extension": {
+    "core_unchanged": false,
+    "core_hashes": {
+      "graph.py": {
+        "before": "3d23301f926db9794c6e05186463e6a2b0c113a0a4f8acc6ad347fefd2f61418",
+        "after": "3d23301f926db9794c6e05186463e6a2b0c113a0a4f8acc6ad347fefd2f61418"
+      },
+      "rules.py": {
+        "before": "5f3fad8215c299f61b2766b0c791c6d0f10cc026b48b204fe95f3638463199b4",
+        "after": "5f3fad8215c299f61b2766b0c791c6d0f10cc026b48b204fe95f3638463199b4"
+      },
+      "matcher.py": {
+        "before": "751b38e0297fedc4687c0c6a27bec0a02eb32a75eccb174b52d757b69e35bb64",
+        "after": "751b38e0297fedc4687c0c6a27bec0a02eb32a75eccb174b52d757b69e35bb64"
+      },
+      "ir.py": {
+        "before": "dcb599ced6bba89feb9435c5a84b8d50b783d967177e5fbe0a3f24b03f2beb77",
+        "after": "dcb599ced6bba89feb9435c5a84b8d50b783d967177e5fbe0a3f24b03f2beb77"
+      },
+      "synth.py": {
+        "before": "e0e554cd3ac4afaba61b7ab6ef4ec0a991660c557020949caf8cb465a4e2495f",
+        "after": "e0e554cd3ac4afaba61b7ab6ef4ec0a991660c557020949caf8cb465a4e2495f"
+      },
+      "codegen_st.py": {
+        "before": "8a15376150f82155cdc577b22d1b6d2c2c3e3eb60dbf8e960c4e2a4b54993773",
+        "after": "69129ffa874d29e0bb800416d642dc01aef09d39a3d6cbd5d5533e51d368416a"
+      },
+      "codegen_plcopen.py": {
+        "before": "234f30c393072bc73ee901d51253fe42c3dc83179ef94ef4321be023143e60c5",
+        "after": "234f30c393072bc73ee901d51253fe42c3dc83179ef94ef4321be023143e60c5"
+      },
+      "patterns.py": {
+        "before": "48111169141c2e7680f0a7864fb77e8499878a90f596a5b80abdd2e591a60a92",
+        "after": "48111169141c2e7680f0a7864fb77e8499878a90f596a5b80abdd2e591a60a92"
+      },
+      "model.py": {
+        "before": "ac278bed79421b35e0fb7748a254ae72b1eca5aafd1c11600058d1aafcc8a05e",
+        "after": "ac278bed79421b35e0fb7748a254ae72b1eca5aafd1c11600058d1aafcc8a05e"
+      }
+    },
+    "added_lines": {
+      "patterns_ext.py": 86,
+      "fblib/FB_MotorReversing.st": 110,
+      "fblib/FB_StarDelta.st": 97,
+      "fblib/FB_Lamp.st": 23
+    },
+    "patterns_added": [
+      "7. Реверсивный двигатель (FB_MotorReversing)",
+      "8. Пуск «звезда — треугольник» (FB_StarDelta)",
+      "9. Сигнальная лампа (FB_Lamp)"
+    ],
+    "channels_occupied": 169,
+    "recognized_base": 133,
+    "recognized_ext": 165,
+    "coverage_base": 0.787,
+    "coverage_ext": 0.9763,
+    "io_expected": 165,
+    "io_matched": 165,
+    "io_generated": 165,
+    "instances_expected": 95,
+    "instances_ok": 95,
+    "params_expected": 264,
+    "params_ok": 264,
+    "unrecognized_as_expected": true,
+    "regression_ok": true,
+    "channels_lost": 0,
+    "st_check_errors": 0,
+    "plcopen_ok": true,
+    "remaining_unrecognized": {
+      "conveyor_line": 2,
+      "mixing_unit": 2
+    }
+  },
+  "i3": {
+    "scenarios": 9,
+    "passed": 9,
+    "total_cycles": 30809
+  },
+  "i3_objects": {
+    "scenarios": 21,
+    "passed": 21,
+    "total_cycles": 23681,
+    "failed": []
+  },
+  "i4": {
+    "model": {
+      "M_s": 1.35,
+      "K_s": 0.28,
+      "source": "Card, Moran, Newell 1980, KLM"
+    },
+    "schemes": 12,
+    "channels": 169,
+    "manual": {
+      "values": 1316,
+      "keys": 17098,
+      "lines": 1010,
+      "klm_h": 1.82
+    },
+    "synth_b": {
+      "values": 1572,
+      "keys": 8282,
+      "klm_h": 1.23
+    },
+    "synth_a": {
+      "values": 60,
+      "keys": 252,
+      "klm_h": 0.042
+    },
+    "ratio_values_b": 0.84,
+    "ratio_values_a": 21.9,
+    "ratio_time_b": 1.48,
+    "ratio_time_a": 43.3,
+    "manual_per_channel_s": 38.8,
+    "synth_b_per_channel_s": 26.3,
+    "synth_a_per_channel_s": 0.9
+  },
+  "i5": {
+    "mutants": 1334,
+    "schemes": 12,
+    "by_class": {
+      "E1": {
+        "title": "неверный вид или направление сигнала",
+        "n": 273,
+        "detected": 273,
+        "rate": 1.0,
+        "ci95": [
+          0.9866,
+          1.0
+        ],
+        "outcomes": {
+          "fatal": 0,
+          "error": 268,
+          "unrecognized": 5,
+          "silent": 0
+        },
+        "codes": [
+          "R1"
+        ]
+      },
+      "E2": {
+        "title": "дубль адреса: два устройства на канале или пересечение адресов модулей",
+        "n": 79,
+        "detected": 79,
+        "rate": 1.0,
+        "ci95": [
+          0.9544,
+          1.0
+        ],
+        "outcomes": {
+          "fatal": 0,
+          "error": 79,
+          "unrecognized": 0,
+          "silent": 0
+        },
+        "codes": [
+          "R2",
+          "R3"
+        ]
+      },
+      "E3": {
+        "title": "обрыв связи",
+        "n": 257,
+        "detected": 229,
+        "rate": 0.8911,
+        "ci95": [
+          0.8464,
+          0.9264
+        ],
+        "outcomes": {
+          "fatal": 0,
+          "error": 87,
+          "unrecognized": 142,
+          "silent": 28
+        },
+        "codes": [
+          "R4"
+        ]
+      },
+      "E4": {
+        "title": "не задан обязательный атрибут",
+        "n": 42,
+        "detected": 42,
+        "rate": 1.0,
+        "ci95": [
+          0.9159,
+          1.0
+        ],
+        "outcomes": {
+          "fatal": 0,
+          "error": 42,
+          "unrecognized": 0,
+          "silent": 0
+        },
+        "codes": [
+          "R5"
+        ]
+      },
+      "E5": {
+        "title": "перепутан тип контакта NO/NC",
+        "n": 92,
+        "detected": 0,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.0393
+        ],
+        "outcomes": {
+          "fatal": 0,
+          "error": 0,
+          "unrecognized": 0,
+          "silent": 92
+        },
+        "codes": []
+      },
+      "E6": {
+        "title": "перепутаны каналы одного вида",
+        "n": 52,
+        "detected": 0,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.0685
+        ],
+        "outcomes": {
+          "fatal": 0,
+          "error": 0,
+          "unrecognized": 0,
+          "silent": 52
+        },
+        "codes": []
+      },
+      "E7": {
+        "title": "номер канала за пределами модуля",
+        "n": 169,
+        "detected": 169,
+        "rate": 1.0,
+        "ci95": [
+          0.9784,
+          1.0
+        ],
+        "outcomes": {
+          "fatal": 169,
+          "error": 0,
+          "unrecognized": 0,
+          "silent": 0
+        },
+        "codes": [
+          "S3"
+        ]
+      },
+      "E8": {
+        "title": "опечатка в классе устройства",
+        "n": 185,
+        "detected": 185,
+        "rate": 1.0,
+        "ci95": [
+          0.9803,
+          1.0
+        ],
+        "outcomes": {
+          "fatal": 185,
+          "error": 0,
+          "unrecognized": 0,
+          "silent": 0
+        },
+        "codes": [
+          "S4"
+        ]
+      },
+      "E9": {
+        "title": "повтор идентификатора устройства",
+        "n": 185,
+        "detected": 185,
+        "rate": 1.0,
+        "ci95": [
+          0.9803,
+          1.0
+        ],
+        "outcomes": {
+          "fatal": 185,
+          "error": 0,
+          "unrecognized": 0,
+          "silent": 0
+        },
+        "codes": [
+          "S2"
+        ]
+      }
+    },
+    "e3_split": {
+      "recognized_groups": {
+        "n": 204,
+        "detected": 204,
+        "rate": 1.0,
+        "ci95": [
+          0.9821,
+          1.0
+        ]
+      },
+      "groups_without_pattern": {
+        "n": 53,
+        "detected": 25,
+        "rate": 0.4717,
+        "ci95": [
+          0.333,
+          0.6136
+        ]
+      },
+      "extended_library": {
+        "n": 257,
+        "detected": 253,
+        "rate": 0.9844,
+        "ci95": [
+          0.9606,
+          0.9957
+        ],
+        "silent": [
+          "conveyor_line: удалена связь DO1.7 -> YV3",
+          "conveyor_line: удалена связь SQ32 -> DI2.6",
+          "mixing_unit: удалена связь DO1.8 -> KM5",
+          "mixing_unit: удалена связь KM5 -> DI2.0"
+        ]
+      }
+    },
+    "extended_library_all": {
+      "E1": {
+        "n": 273,
+        "detected": 273,
+        "rate": 1.0,
+        "ci95": [
+          0.9866,
+          1.0
+        ]
+      },
+      "E2": {
+        "n": 79,
+        "detected": 79,
+        "rate": 1.0,
+        "ci95": [
+          0.9544,
+          1.0
+        ]
+      },
+      "E3": {
+        "n": 257,
+        "detected": 253,
+        "rate": 0.9844,
+        "ci95": [
+          0.9606,
+          0.9957
+        ]
+      },
+      "E4": {
+        "n": 42,
+        "detected": 42,
+        "rate": 1.0,
+        "ci95": [
+          0.9159,
+          1.0
+        ]
+      },
+      "E5": {
+        "n": 92,
+        "detected": 0,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.0393
+        ]
+      },
+      "E6": {
+        "n": 52,
+        "detected": 0,
+        "rate": 0.0,
+        "ci95": [
+          0.0,
+          0.0685
+        ]
+      },
+      "E7": {
+        "n": 169,
+        "detected": 169,
+        "rate": 1.0,
+        "ci95": [
+          0.9784,
+          1.0
+        ]
+      },
+      "E8": {
+        "n": 185,
+        "detected": 185,
+        "rate": 1.0,
+        "ci95": [
+          0.9803,
+          1.0
+        ]
+      },
+      "E9": {
+        "n": 185,
+        "detected": 185,
+        "rate": 1.0,
+        "ci95": [
+          0.9803,
+          1.0
+        ]
+      }
+    },
+    "structural_classes": {
+      "classes": [
+        "E1",
+        "E2",
+        "E3",
+        "E4",
+        "E7",
+        "E8",
+        "E9"
+      ],
+      "n": 1190,
+      "detected": 1162,
+      "rate": 0.9765,
+      "ci95": [
+        0.9662,
+        0.9843
+      ]
+    },
+    "plan_classes_E1_E3": {
+      "n": 609,
+      "detected": 581,
+      "rate": 0.954,
+      "ci95": [
+        0.9342,
+        0.9692
+      ]
+    },
+    "manual_address_typos": {
+      "n": 169,
+      "detected": 0,
+      "rate": 0.0,
+      "ci95": [
+        0.0,
+        0.0216
+      ]
+    }
+  },
+  "i6": {
+    "sizes": [
+      10,
+      20,
+      50,
+      100,
+      200,
+      500,
+      1000,
+      2000,
+      5000
+    ],
+    "repeats": 5,
+    "fit_core_ms": {
+      "a_ms": -17.454,
+      "b_ms_per_unit": 0.54388,
+      "r2": 0.99957
+    },
+    "loglog_slope_n_ge_100": 1.085,
+    "fit_code_lines": {
+      "a": 229.29,
+      "b_per_unit": 11.54,
+      "r2": 0.999995
+    },
+    "max_units": 5000,
+    "max_core_ms": 2719.48,
+    "machine": {
+      "python": "3.12.10",
+      "processor": "",
+      "system": "Windows"
+    }
+  }
+}

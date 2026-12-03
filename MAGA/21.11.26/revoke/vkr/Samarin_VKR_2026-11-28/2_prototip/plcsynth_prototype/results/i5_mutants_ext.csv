@@ -1,0 +1,1335 @@
+scheme,class,mutation,outcome,codes,in_group_without_pattern
+motor_direct,E1,DO1.0 -> X1:1: выход соединён связью drives,error,R1,False
+motor_direct,E1,KM1 -> X1:2: обратная связь заведена как сигнал датчика,error,R1,False
+motor_direct,E1,KK1 -> X1:3: обратная связь заведена как сигнал датчика,error,R1,False
+motor_direct,E3,удалена связь DO1.0 -> X1:1,unrecognized,,False
+motor_direct,E3,удалена связь X1:1 -> K1,unrecognized,,False
+motor_direct,E3,удалена связь K1 -> KM1,unrecognized,,False
+motor_direct,E3,удалена связь KM1 -> KK1,unrecognized,,False
+motor_direct,E3,удалена связь KK1 -> M1,error,R4,False
+motor_direct,E3,удалена связь KM1 -> X1:2,unrecognized,,False
+motor_direct,E3,удалена связь X1:2 -> DI1.0,unrecognized,,False
+motor_direct,E3,удалена связь KK1 -> X1:3,unrecognized,,False
+motor_direct,E3,удалена связь X1:3 -> DI1.1,unrecognized,,False
+motor_direct,E5,KM1 -> X1:2: контакт NO заменён,silent,,False
+motor_direct,E5,KK1 -> X1:3: контакт NC заменён,silent,,False
+motor_direct,E7,DO1.0 заменён на DO1.8,fatal,S3,False
+motor_direct,E7,DI1.0 заменён на DI1.8,fatal,S3,False
+motor_direct,E7,DI1.1 заменён на DI1.8,fatal,S3,False
+motor_direct,E8,K1: класс Relay с опечаткой,fatal,S4,False
+motor_direct,E8,KM1: класс Contactor с опечаткой,fatal,S4,False
+motor_direct,E8,KK1: класс ThermalRelay с опечаткой,fatal,S4,False
+motor_direct,E8,M1: класс Motor с опечаткой,fatal,S4,False
+motor_direct,E8,X1:1: класс Terminal с опечаткой,fatal,S4,False
+motor_direct,E8,X1:2: класс Terminal с опечаткой,fatal,S4,False
+motor_direct,E8,X1:3: класс Terminal с опечаткой,fatal,S4,False
+motor_direct,E9,K1: устройство описано дважды,fatal,S2,False
+motor_direct,E9,KM1: устройство описано дважды,fatal,S2,False
+motor_direct,E9,KK1: устройство описано дважды,fatal,S2,False
+motor_direct,E9,M1: устройство описано дважды,fatal,S2,False
+motor_direct,E9,X1:1: устройство описано дважды,fatal,S2,False
+motor_direct,E9,X1:2: устройство описано дважды,fatal,S2,False
+motor_direct,E9,X1:3: устройство описано дважды,fatal,S2,False
+pump_station,E1,LSH1: дискретный датчик на выход DO1.2,error,R1,False
+pump_station,E1,LSH1: дискретный датчик на аналоговый вход AI1.1,error,R1,False
+pump_station,E1,LSH1: направление связи обращено,error,R1,False
+pump_station,E1,LT1: аналоговый датчик на дискретный вход DI1.5,error,R1,False
+pump_station,E1,LT1: сигнал 0–10 В на входе 4–20 мА,error,R1,False
+pump_station,E1,DO1.0 -> K1: выход соединён связью drives,error,R1,False
+pump_station,E1,KM1 -> DI1.0: обратная связь заведена как сигнал датчика,error,R1,False
+pump_station,E1,KK1 -> DI1.1: обратная связь заведена как сигнал датчика,error,R1,False
+pump_station,E1,DO1.1 -> KM2: выход соединён связью drives,error,R1,False
+pump_station,E1,KM2 -> DI1.2: обратная связь заведена как сигнал датчика,error,R1,False
+pump_station,E1,KK2 -> DI1.3: обратная связь заведена как сигнал датчика,error,R1,False
+pump_station,E2,LSH1: подключён к занятому каналу DI1.0,error,R2,False
+pump_station,E3,удалена связь DO1.0 -> K1,unrecognized,,False
+pump_station,E3,удалена связь K1 -> KM1,unrecognized,,False
+pump_station,E3,удалена связь KM1 -> KK1,unrecognized,,False
+pump_station,E3,удалена связь KK1 -> M1,error,R4,False
+pump_station,E3,удалена связь KM1 -> DI1.0,unrecognized,,False
+pump_station,E3,удалена связь KK1 -> DI1.1,unrecognized,,False
+pump_station,E3,удалена связь DO1.1 -> KM2,unrecognized,,False
+pump_station,E3,удалена связь KM2 -> KK2,unrecognized,,False
+pump_station,E3,удалена связь KK2 -> M2,error,R4,False
+pump_station,E3,удалена связь KM2 -> DI1.2,unrecognized,,False
+pump_station,E3,удалена связь KK2 -> DI1.3,unrecognized,,False
+pump_station,E3,удалена связь LT1 -> AI1.0,error,R4,False
+pump_station,E3,удалена связь LSH1 -> DI1.4,error,R4,False
+pump_station,E4,LT1: не задан range_lo,error,R5,False
+pump_station,E4,LT1: не задан range_hi,error,R5,False
+pump_station,E5,KM1 -> DI1.0: контакт NO заменён,silent,,False
+pump_station,E5,KK1 -> DI1.1: контакт NC заменён,silent,,False
+pump_station,E5,KM2 -> DI1.2: контакт NO заменён,silent,,False
+pump_station,E5,KK2 -> DI1.3: контакт NC заменён,silent,,False
+pump_station,E5,LSH1: контакт NO заменён,silent,,False
+pump_station,E7,DO1.0 заменён на DO1.8,fatal,S3,False
+pump_station,E7,DI1.0 заменён на DI1.8,fatal,S3,False
+pump_station,E7,DI1.1 заменён на DI1.8,fatal,S3,False
+pump_station,E7,DO1.1 заменён на DO1.8,fatal,S3,False
+pump_station,E7,DI1.2 заменён на DI1.8,fatal,S3,False
+pump_station,E7,DI1.3 заменён на DI1.8,fatal,S3,False
+pump_station,E7,AI1.0 заменён на AI1.4,fatal,S3,False
+pump_station,E7,DI1.4 заменён на DI1.8,fatal,S3,False
+pump_station,E8,K1: класс Relay с опечаткой,fatal,S4,False
+pump_station,E8,KM1: класс Contactor с опечаткой,fatal,S4,False
+pump_station,E8,KK1: класс ThermalRelay с опечаткой,fatal,S4,False
+pump_station,E8,M1: класс Motor с опечаткой,fatal,S4,False
+pump_station,E8,KM2: класс Contactor с опечаткой,fatal,S4,False
+pump_station,E8,KK2: класс ThermalRelay с опечаткой,fatal,S4,False
+pump_station,E8,M2: класс Motor с опечаткой,fatal,S4,False
+pump_station,E8,LT1: класс AnalogSensor с опечаткой,fatal,S4,False
+pump_station,E8,LSH1: класс LevelSwitch с опечаткой,fatal,S4,False
+pump_station,E9,K1: устройство описано дважды,fatal,S2,False
+pump_station,E9,KM1: устройство описано дважды,fatal,S2,False
+pump_station,E9,KK1: устройство описано дважды,fatal,S2,False
+pump_station,E9,M1: устройство описано дважды,fatal,S2,False
+pump_station,E9,KM2: устройство описано дважды,fatal,S2,False
+pump_station,E9,KK2: устройство описано дважды,fatal,S2,False
+pump_station,E9,M2: устройство описано дважды,fatal,S2,False
+pump_station,E9,LT1: устройство описано дважды,fatal,S2,False
+pump_station,E9,LSH1: устройство описано дважды,fatal,S2,False
+valve,E1,ZSO1: дискретный датчик на выход DO1.1,error,R1,False
+valve,E1,ZSO1: направление связи обращено,error,R1,False
+valve,E1,ZSC1: дискретный датчик на выход DO1.1,error,R1,False
+valve,E1,ZSC1: направление связи обращено,error,R1,False
+valve,E1,DO1.0 -> Y1: выход соединён связью drives,error,R1,False
+valve,E2,ZSO1: подключён к занятому каналу DI1.1,error,R2,False
+valve,E2,ZSC1: подключён к занятому каналу DI1.0,error,R2,False
+valve,E3,удалена связь DO1.0 -> Y1,unrecognized,,False
+valve,E3,удалена связь Y1 -> XV1,unrecognized,,False
+valve,E3,удалена связь XV1 -> ZSO1,unrecognized,,False
+valve,E3,удалена связь XV1 -> ZSC1,unrecognized,,False
+valve,E3,удалена связь ZSO1 -> DI1.0,unrecognized,,False
+valve,E3,удалена связь ZSC1 -> DI1.1,unrecognized,,False
+valve,E5,ZSC1 -> DI1.1: контакт NC заменён,silent,,False
+valve,E5,ZSO1: контакт NO заменён,silent,,False
+valve,E6,перепутаны каналы ZSO1 и ZSC1,silent,,False
+valve,E7,DO1.0 заменён на DO1.8,fatal,S3,False
+valve,E7,DI1.0 заменён на DI1.8,fatal,S3,False
+valve,E7,DI1.1 заменён на DI1.8,fatal,S3,False
+valve,E8,Y1: класс Solenoid с опечаткой,fatal,S4,False
+valve,E8,XV1: класс Valve с опечаткой,fatal,S4,False
+valve,E8,ZSO1: класс LimitSwitch с опечаткой,fatal,S4,False
+valve,E8,ZSC1: класс LimitSwitch с опечаткой,fatal,S4,False
+valve,E9,Y1: устройство описано дважды,fatal,S2,False
+valve,E9,XV1: устройство описано дважды,fatal,S2,False
+valve,E9,ZSO1: устройство описано дважды,fatal,S2,False
+valve,E9,ZSC1: устройство описано дважды,fatal,S2,False
+fan_vfd,E1,DO1.0 -> U1: выход соединён связью drives,error,R1,False
+fan_vfd,E1,U1: аналоговое задание с дискретного выхода DO1.1,unrecognized,,False
+fan_vfd,E1,U1 -> DI1.0: обратная связь заведена как сигнал датчика,error,R1,False
+fan_vfd,E3,удалена связь DO1.0 -> U1,unrecognized,,False
+fan_vfd,E3,удалена связь AO1.0 -> U1,unrecognized,,False
+fan_vfd,E3,удалена связь U1 -> M1,error,R4,False
+fan_vfd,E3,удалена связь U1 -> DI1.0,unrecognized,,False
+fan_vfd,E5,U1 -> DI1.0: контакт NC заменён,silent,,False
+fan_vfd,E7,DO1.0 заменён на DO1.8,fatal,S3,False
+fan_vfd,E7,AO1.0 заменён на AO1.2,fatal,S3,False
+fan_vfd,E7,DI1.0 заменён на DI1.8,fatal,S3,False
+fan_vfd,E8,U1: класс VFD с опечаткой,fatal,S4,False
+fan_vfd,E8,M1: класс Motor с опечаткой,fatal,S4,False
+fan_vfd,E9,U1: устройство описано дважды,fatal,S2,False
+fan_vfd,E9,M1: устройство описано дважды,fatal,S2,False
+tank_level,E1,LSH1: дискретный датчик на аналоговый вход AI1.2,error,R1,False
+tank_level,E1,LSH1: направление связи обращено,error,R1,False
+tank_level,E1,LSL1: дискретный датчик на аналоговый вход AI1.2,error,R1,False
+tank_level,E1,LSL1: направление связи обращено,error,R1,False
+tank_level,E1,LT1: аналоговый датчик на дискретный вход DI1.2,error,R1,False
+tank_level,E1,LT1: сигнал 0–10 В на входе 4–20 мА,error,R1,False
+tank_level,E1,TT1: аналоговый датчик на дискретный вход DI1.2,error,R1,False
+tank_level,E1,TT1: сигнал 0–10 В на входе 4–20 мА,error,R1,False
+tank_level,E2,LSH1: подключён к занятому каналу DI1.1,error,R2,False
+tank_level,E2,LSL1: подключён к занятому каналу DI1.0,error,R2,False
+tank_level,E2,LT1: подключён к занятому каналу AI1.1,error,R2,False
+tank_level,E2,TT1: подключён к занятому каналу AI1.0,error,R2,False
+tank_level,E3,удалена связь LT1 -> AI1.0,error,R4,False
+tank_level,E3,удалена связь TT1 -> AI1.1,error,R4,False
+tank_level,E3,удалена связь LSH1 -> DI1.0,error,R4,False
+tank_level,E3,удалена связь LSL1 -> DI1.1,error,R4,False
+tank_level,E4,LT1: не задан range_lo,error,R5,False
+tank_level,E4,LT1: не задан range_hi,error,R5,False
+tank_level,E4,TT1: не задан range_lo,error,R5,False
+tank_level,E4,TT1: не задан range_hi,error,R5,False
+tank_level,E5,LSL1 -> DI1.1: контакт NC заменён,silent,,False
+tank_level,E5,LSH1: контакт NO заменён,silent,,False
+tank_level,E6,перепутаны каналы LSH1 и LSL1,silent,,False
+tank_level,E6,перепутаны каналы LT1 и TT1,silent,,False
+tank_level,E7,AI1.0 заменён на AI1.4,fatal,S3,False
+tank_level,E7,AI1.1 заменён на AI1.4,fatal,S3,False
+tank_level,E7,DI1.0 заменён на DI1.8,fatal,S3,False
+tank_level,E7,DI1.1 заменён на DI1.8,fatal,S3,False
+tank_level,E8,LT1: класс AnalogSensor с опечаткой,fatal,S4,False
+tank_level,E8,TT1: класс AnalogSensor с опечаткой,fatal,S4,False
+tank_level,E8,LSH1: класс LevelSwitch с опечаткой,fatal,S4,False
+tank_level,E8,LSL1: класс LevelSwitch с опечаткой,fatal,S4,False
+tank_level,E9,LT1: устройство описано дважды,fatal,S2,False
+tank_level,E9,TT1: устройство описано дважды,fatal,S2,False
+tank_level,E9,LSH1: устройство описано дважды,fatal,S2,False
+tank_level,E9,LSL1: устройство описано дважды,fatal,S2,False
+conveyor,E1,BG1: дискретный датчик на выход DO1.1,error,R1,False
+conveyor,E1,BG1: направление связи обращено,error,R1,False
+conveyor,E1,BG2: дискретный датчик на выход DO1.1,error,R1,False
+conveyor,E1,BG2: направление связи обращено,error,R1,False
+conveyor,E1,BG3: дискретный датчик на выход DO1.1,error,R1,False
+conveyor,E1,BG3: направление связи обращено,error,R1,False
+conveyor,E1,BG4: дискретный датчик на выход DO1.1,error,R1,False
+conveyor,E1,BG4: направление связи обращено,error,R1,False
+conveyor,E1,DO1.0 -> K1: выход соединён связью drives,error,R1,False
+conveyor,E1,KM1 -> DI1.0: обратная связь заведена как сигнал датчика,error,R1,False
+conveyor,E1,KK1 -> DI1.1: обратная связь заведена как сигнал датчика,error,R1,False
+conveyor,E2,BG1: подключён к занятому каналу DI1.0,error,R2,False
+conveyor,E2,BG2: подключён к занятому каналу DI1.0,error,R2,False
+conveyor,E2,BG3: подключён к занятому каналу DI1.0,error,R2,False
+conveyor,E2,BG4: подключён к занятому каналу DI1.0,error,R2,False
+conveyor,E3,удалена связь DO1.0 -> K1,unrecognized,,False
+conveyor,E3,удалена связь K1 -> KM1,unrecognized,,False
+conveyor,E3,удалена связь KM1 -> KK1,unrecognized,,False
+conveyor,E3,удалена связь KK1 -> M1,error,R4,False
+conveyor,E3,удалена связь KM1 -> DI1.0,unrecognized,,False
+conveyor,E3,удалена связь KK1 -> DI1.1,unrecognized,,False
+conveyor,E3,удалена связь BG1 -> DI1.2,error,R4,False
+conveyor,E3,удалена связь BG2 -> DI1.3,error,R4,False
+conveyor,E3,удалена связь BG3 -> DI1.4,error,R4,False
+conveyor,E3,удалена связь BG4 -> DI1.5,error,R4,False
+conveyor,E5,KM1 -> DI1.0: контакт NO заменён,silent,,False
+conveyor,E5,KK1 -> DI1.1: контакт NC заменён,silent,,False
+conveyor,E5,BG4: контакт NC заменён,silent,,False
+conveyor,E6,перепутаны каналы BG1 и BG2,silent,,False
+conveyor,E6,перепутаны каналы BG2 и BG3,silent,,False
+conveyor,E6,перепутаны каналы BG3 и BG4,silent,,False
+conveyor,E7,DO1.0 заменён на DO1.8,fatal,S3,False
+conveyor,E7,DI1.0 заменён на DI1.16,fatal,S3,False
+conveyor,E7,DI1.1 заменён на DI1.16,fatal,S3,False
+conveyor,E7,DI1.2 заменён на DI1.16,fatal,S3,False
+conveyor,E7,DI1.3 заменён на DI1.16,fatal,S3,False
+conveyor,E7,DI1.4 заменён на DI1.16,fatal,S3,False
+conveyor,E7,DI1.5 заменён на DI1.16,fatal,S3,False
+conveyor,E8,K1: класс Relay с опечаткой,fatal,S4,False
+conveyor,E8,KM1: класс Contactor с опечаткой,fatal,S4,False
+conveyor,E8,KK1: класс ThermalRelay с опечаткой,fatal,S4,False
+conveyor,E8,M1: класс Motor с опечаткой,fatal,S4,False
+conveyor,E8,BG1: класс ProximitySensor с опечаткой,fatal,S4,False
+conveyor,E8,BG2: класс ProximitySensor с опечаткой,fatal,S4,False
+conveyor,E8,BG3: класс ProximitySensor с опечаткой,fatal,S4,False
+conveyor,E8,BG4: класс ProximitySensor с опечаткой,fatal,S4,False
+conveyor,E9,K1: устройство описано дважды,fatal,S2,False
+conveyor,E9,KM1: устройство описано дважды,fatal,S2,False
+conveyor,E9,KK1: устройство описано дважды,fatal,S2,False
+conveyor,E9,M1: устройство описано дважды,fatal,S2,False
+conveyor,E9,BG1: устройство описано дважды,fatal,S2,False
+conveyor,E9,BG2: устройство описано дважды,fatal,S2,False
+conveyor,E9,BG3: устройство описано дважды,fatal,S2,False
+conveyor,E9,BG4: устройство описано дважды,fatal,S2,False
+reversing_motor,E1,SB1: дискретный датчик на выход DO1.2,error,R1,False
+reversing_motor,E1,SB1: направление связи обращено,error,R1,False
+reversing_motor,E1,DO1.0 -> KM1: выход соединён связью drives,error,R1,False
+reversing_motor,E1,DO1.1 -> KM2: выход соединён связью drives,error,R1,False
+reversing_motor,E1,KM1 -> DI1.0: обратная связь заведена как сигнал датчика,error,R1,False
+reversing_motor,E1,KM2 -> DI1.1: обратная связь заведена как сигнал датчика,error,R1,False
+reversing_motor,E1,KK1 -> DI1.2: обратная связь заведена как сигнал датчика,error,R1,False
+reversing_motor,E2,SB1: подключён к занятому каналу DI1.0,error,R2,False
+reversing_motor,E3,удалена связь DO1.0 -> KM1,unrecognized,,False
+reversing_motor,E3,удалена связь DO1.1 -> KM2,unrecognized,,False
+reversing_motor,E3,удалена связь KM1 -> KK1,unrecognized,,False
+reversing_motor,E3,удалена связь KM2 -> KK1,unrecognized,,False
+reversing_motor,E3,удалена связь KK1 -> M1,error,R4,False
+reversing_motor,E3,удалена связь KM1 -> DI1.0,unrecognized,,False
+reversing_motor,E3,удалена связь KM2 -> DI1.1,unrecognized,,False
+reversing_motor,E3,удалена связь KK1 -> DI1.2,unrecognized,,False
+reversing_motor,E3,удалена связь SB1 -> DI1.3,error,R4,False
+reversing_motor,E5,KM1 -> DI1.0: контакт NO заменён,silent,,False
+reversing_motor,E5,KM2 -> DI1.1: контакт NO заменён,silent,,False
+reversing_motor,E5,KK1 -> DI1.2: контакт NC заменён,silent,,False
+reversing_motor,E5,SB1: контакт NC заменён,silent,,False
+reversing_motor,E7,DO1.0 заменён на DO1.8,fatal,S3,False
+reversing_motor,E7,DO1.1 заменён на DO1.8,fatal,S3,False
+reversing_motor,E7,DI1.0 заменён на DI1.8,fatal,S3,False
+reversing_motor,E7,DI1.1 заменён на DI1.8,fatal,S3,False
+reversing_motor,E7,DI1.2 заменён на DI1.8,fatal,S3,False
+reversing_motor,E7,DI1.3 заменён на DI1.8,fatal,S3,False
+reversing_motor,E8,KM1: класс Contactor с опечаткой,fatal,S4,False
+reversing_motor,E8,KM2: класс Contactor с опечаткой,fatal,S4,False
+reversing_motor,E8,KK1: класс ThermalRelay с опечаткой,fatal,S4,False
+reversing_motor,E8,M1: класс Motor с опечаткой,fatal,S4,False
+reversing_motor,E8,SB1: класс PushButton с опечаткой,fatal,S4,False
+reversing_motor,E9,KM1: устройство описано дважды,fatal,S2,False
+reversing_motor,E9,KM2: устройство описано дважды,fatal,S2,False
+reversing_motor,E9,KK1: устройство описано дважды,fatal,S2,False
+reversing_motor,E9,M1: устройство описано дважды,fatal,S2,False
+reversing_motor,E9,SB1: устройство описано дважды,fatal,S2,False
+star_delta,E1,PT1: аналоговый датчик на дискретный вход DI1.4,error,R1,False
+star_delta,E1,PT1: сигнал 0–10 В на входе 4–20 мА,error,R1,False
+star_delta,E1,DO1.0 -> KM1: выход соединён связью drives,error,R1,False
+star_delta,E1,DO1.1 -> KM2: выход соединён связью drives,error,R1,False
+star_delta,E1,DO1.2 -> KM3: выход соединён связью drives,error,R1,False
+star_delta,E1,KM1 -> DI1.0: обратная связь заведена как сигнал датчика,error,R1,False
+star_delta,E1,KM2 -> DI1.1: обратная связь заведена как сигнал датчика,error,R1,False
+star_delta,E1,KM3 -> DI1.2: обратная связь заведена как сигнал датчика,error,R1,False
+star_delta,E1,KK1 -> DI1.3: обратная связь заведена как сигнал датчика,error,R1,False
+star_delta,E3,удалена связь DO1.0 -> KM1,unrecognized,,False
+star_delta,E3,удалена связь DO1.1 -> KM2,unrecognized,,False
+star_delta,E3,удалена связь DO1.2 -> KM3,unrecognized,,False
+star_delta,E3,удалена связь KM1 -> KK1,unrecognized,,False
+star_delta,E3,удалена связь KK1 -> M1,unrecognized,,False
+star_delta,E3,удалена связь KM2 -> M1,unrecognized,,False
+star_delta,E3,удалена связь KM3 -> M1,unrecognized,,False
+star_delta,E3,удалена связь KM1 -> DI1.0,unrecognized,,False
+star_delta,E3,удалена связь KM2 -> DI1.1,unrecognized,,False
+star_delta,E3,удалена связь KM3 -> DI1.2,unrecognized,,False
+star_delta,E3,удалена связь KK1 -> DI1.3,unrecognized,,False
+star_delta,E3,удалена связь PT1 -> AI1.0,error,R4,False
+star_delta,E4,PT1: не задан range_lo,error,R5,False
+star_delta,E4,PT1: не задан range_hi,error,R5,False
+star_delta,E5,KM1 -> DI1.0: контакт NO заменён,silent,,False
+star_delta,E5,KM2 -> DI1.1: контакт NO заменён,silent,,False
+star_delta,E5,KM3 -> DI1.2: контакт NO заменён,silent,,False
+star_delta,E5,KK1 -> DI1.3: контакт NC заменён,silent,,False
+star_delta,E7,DO1.0 заменён на DO1.8,fatal,S3,False
+star_delta,E7,DO1.1 заменён на DO1.8,fatal,S3,False
+star_delta,E7,DO1.2 заменён на DO1.8,fatal,S3,False
+star_delta,E7,DI1.0 заменён на DI1.8,fatal,S3,False
+star_delta,E7,DI1.1 заменён на DI1.8,fatal,S3,False
+star_delta,E7,DI1.2 заменён на DI1.8,fatal,S3,False
+star_delta,E7,DI1.3 заменён на DI1.8,fatal,S3,False
+star_delta,E7,AI1.0 заменён на AI1.4,fatal,S3,False
+star_delta,E8,KM1: класс Contactor с опечаткой,fatal,S4,False
+star_delta,E8,KM2: класс Contactor с опечаткой,fatal,S4,False
+star_delta,E8,KM3: класс Contactor с опечаткой,fatal,S4,False
+star_delta,E8,KK1: класс ThermalRelay с опечаткой,fatal,S4,False
+star_delta,E8,M1: класс Motor с опечаткой,fatal,S4,False
+star_delta,E8,PT1: класс AnalogSensor с опечаткой,fatal,S4,False
+star_delta,E9,KM1: устройство описано дважды,fatal,S2,False
+star_delta,E9,KM2: устройство описано дважды,fatal,S2,False
+star_delta,E9,KM3: устройство описано дважды,fatal,S2,False
+star_delta,E9,KK1: устройство описано дважды,fatal,S2,False
+star_delta,E9,M1: устройство описано дважды,fatal,S2,False
+star_delta,E9,PT1: устройство описано дважды,fatal,S2,False
+sewage_pump_station,E1,LSHH1: дискретный датчик на выход DO1.7,error,R1,False
+sewage_pump_station,E1,LSHH1: дискретный датчик на аналоговый вход AI1.3,error,R1,False
+sewage_pump_station,E1,LSHH1: направление связи обращено,error,R1,False
+sewage_pump_station,E1,LSL1: дискретный датчик на выход DO1.7,error,R1,False
+sewage_pump_station,E1,LSL1: дискретный датчик на аналоговый вход AI1.3,error,R1,False
+sewage_pump_station,E1,LSL1: направление связи обращено,error,R1,False
+sewage_pump_station,E1,SQ1: дискретный датчик на выход DO1.7,error,R1,False
+sewage_pump_station,E1,SQ1: дискретный датчик на аналоговый вход AI1.3,error,R1,False
+sewage_pump_station,E1,SQ1: направление связи обращено,error,R1,False
+sewage_pump_station,E1,SB0: дискретный датчик на выход DO1.7,error,R1,False
+sewage_pump_station,E1,SB0: дискретный датчик на аналоговый вход AI1.3,error,R1,False
+sewage_pump_station,E1,SB0: направление связи обращено,error,R1,False
+sewage_pump_station,E1,PS1: дискретный датчик на выход DO1.7,error,R1,False
+sewage_pump_station,E1,PS1: дискретный датчик на аналоговый вход AI1.3,error,R1,False
+sewage_pump_station,E1,PS1: направление связи обращено,error,R1,False
+sewage_pump_station,E1,LSH1: дискретный датчик на выход DO1.7,error,R1,False
+sewage_pump_station,E1,LSH1: дискретный датчик на аналоговый вход AI1.3,error,R1,False
+sewage_pump_station,E1,LSH1: направление связи обращено,error,R1,False
+sewage_pump_station,E1,GS1: дискретный датчик на выход DO1.7,error,R1,False
+sewage_pump_station,E1,GS1: дискретный датчик на аналоговый вход AI1.3,error,R1,False
+sewage_pump_station,E1,GS1: направление связи обращено,error,R1,False
+sewage_pump_station,E1,LT1: аналоговый датчик на дискретный вход DI1.14,error,R1,False
+sewage_pump_station,E1,LT1: сигнал 0–10 В на входе 4–20 мА,error,R1,False
+sewage_pump_station,E1,PT1: аналоговый датчик на дискретный вход DI1.14,error,R1,False
+sewage_pump_station,E1,PT1: сигнал 0–10 В на входе 4–20 мА,error,R1,False
+sewage_pump_station,E1,QT1: аналоговый датчик на дискретный вход DI1.14,error,R1,False
+sewage_pump_station,E1,QT1: сигнал 0–10 В на входе 4–20 мА,error,R1,False
+sewage_pump_station,E1,DO1.0 -> X1:1: выход соединён связью drives,error,R1,False
+sewage_pump_station,E1,KM1 -> X1:2: обратная связь заведена как сигнал датчика,error,R1,False
+sewage_pump_station,E1,KK1 -> X1:3: обратная связь заведена как сигнал датчика,error,R1,False
+sewage_pump_station,E1,DO1.1 -> K2: выход соединён связью drives,error,R1,False
+sewage_pump_station,E1,KM2 -> DI1.2: обратная связь заведена как сигнал датчика,error,R1,False
+sewage_pump_station,E1,KK2 -> DI1.3: обратная связь заведена как сигнал датчика,error,R1,False
+sewage_pump_station,E1,DO1.2 -> KM3: выход соединён связью drives,error,R1,False
+sewage_pump_station,E1,KM3 -> DI1.4: обратная связь заведена как сигнал датчика,error,R1,False
+sewage_pump_station,E1,KK3 -> DI1.5: обратная связь заведена как сигнал датчика,error,R1,False
+sewage_pump_station,E1,DO1.3 -> U1: выход соединён связью drives,error,R1,False
+sewage_pump_station,E1,U1: аналоговое задание с дискретного выхода DO1.7,unrecognized,,False
+sewage_pump_station,E1,U1 -> DI1.6: обратная связь заведена как сигнал датчика,error,R1,False
+sewage_pump_station,E1,DO1.4 -> HL1: выход соединён связью drives,error,R1,False
+sewage_pump_station,E1,DO1.5 -> HL2: выход соединён связью drives,error,R1,False
+sewage_pump_station,E1,DO1.6 -> KM5: выход соединён связью drives,error,R1,False
+sewage_pump_station,E1,KM5 -> DI1.12: обратная связь заведена как сигнал датчика,error,R1,False
+sewage_pump_station,E1,KK5 -> DI1.13: обратная связь заведена как сигнал датчика,error,R1,False
+sewage_pump_station,E2,LSHH1: подключён к занятому каналу DI1.0,error,R2,False
+sewage_pump_station,E2,LSL1: подключён к занятому каналу DI1.0,error,R2,False
+sewage_pump_station,E2,SQ1: подключён к занятому каналу DI1.0,error,R2,False
+sewage_pump_station,E2,SB0: подключён к занятому каналу DI1.0,error,R2,False
+sewage_pump_station,E2,PS1: подключён к занятому каналу DI1.0,error,R2,False
+sewage_pump_station,E2,LSH1: подключён к занятому каналу DI1.0,error,R2,False
+sewage_pump_station,E2,GS1: подключён к занятому каналу DI1.0,error,R2,False
+sewage_pump_station,E2,LT1: подключён к занятому каналу AI1.1,error,R2,False
+sewage_pump_station,E2,PT1: подключён к занятому каналу AI1.0,error,R2,False
+sewage_pump_station,E2,QT1: подключён к занятому каналу AI1.0,error,R2,False
+sewage_pump_station,E2,модуль DI2: начальный адрес 0 пересекается с DI1,error,R3,False
+sewage_pump_station,E2,модуль DI2: начальный адрес 1 пересекается с DI1,error,R3,False
+sewage_pump_station,E2,модуль DI1: начальный адрес 2 пересекается с DI2,error,R3,False
+sewage_pump_station,E3,удалена связь DO1.0 -> X1:1,unrecognized,,False
+sewage_pump_station,E3,удалена связь X1:1 -> K1,unrecognized,,False
+sewage_pump_station,E3,удалена связь K1 -> KM1,unrecognized,,False
+sewage_pump_station,E3,удалена связь KM1 -> KK1,unrecognized,,False
+sewage_pump_station,E3,удалена связь KK1 -> M1,error,R4,False
+sewage_pump_station,E3,удалена связь KM1 -> X1:2,unrecognized,,False
+sewage_pump_station,E3,удалена связь X1:2 -> DI1.0,unrecognized,,False
+sewage_pump_station,E3,удалена связь KK1 -> X1:3,unrecognized,,False
+sewage_pump_station,E3,удалена связь X1:3 -> DI1.1,unrecognized,,False
+sewage_pump_station,E3,удалена связь DO1.1 -> K2,unrecognized,,False
+sewage_pump_station,E3,удалена связь K2 -> KM2,unrecognized,,False
+sewage_pump_station,E3,удалена связь KM2 -> KK2,unrecognized,,False
+sewage_pump_station,E3,удалена связь KK2 -> M2,error,R4,False
+sewage_pump_station,E3,удалена связь KM2 -> DI1.2,unrecognized,,False
+sewage_pump_station,E3,удалена связь KK2 -> DI1.3,unrecognized,,False
+sewage_pump_station,E3,удалена связь DO1.2 -> KM3,unrecognized,,False
+sewage_pump_station,E3,удалена связь KM3 -> KK3,unrecognized,,False
+sewage_pump_station,E3,удалена связь KK3 -> M3,error,R4,False
+sewage_pump_station,E3,удалена связь KM3 -> DI1.4,unrecognized,,False
+sewage_pump_station,E3,удалена связь KK3 -> DI1.5,unrecognized,,False
+sewage_pump_station,E3,удалена связь DO1.3 -> U1,unrecognized,,False
+sewage_pump_station,E3,удалена связь AO1.0 -> U1,unrecognized,,False
+sewage_pump_station,E3,удалена связь U1 -> M4,error,R4,False
+sewage_pump_station,E3,удалена связь U1 -> DI1.6,unrecognized,,False
+sewage_pump_station,E3,удалена связь DO1.4 -> HL1,error,R4,False
+sewage_pump_station,E3,удалена связь DO1.5 -> HL2,error,R4,False
+sewage_pump_station,E3,удалена связь DO1.6 -> KM5,unrecognized,,False
+sewage_pump_station,E3,удалена связь KM5 -> KK5,unrecognized,,False
+sewage_pump_station,E3,удалена связь KK5 -> M5,error,R4,False
+sewage_pump_station,E3,удалена связь KM5 -> DI1.12,unrecognized,,False
+sewage_pump_station,E3,удалена связь KK5 -> DI1.13,unrecognized,,False
+sewage_pump_station,E3,удалена связь LT1 -> AI1.0,error,R4,False
+sewage_pump_station,E3,удалена связь PT1 -> AI1.1,error,R4,False
+sewage_pump_station,E3,удалена связь QT1 -> AI1.2,error,R4,False
+sewage_pump_station,E3,удалена связь LSHH1 -> DI1.7,error,R4,False
+sewage_pump_station,E3,удалена связь LSL1 -> DI1.8,error,R4,False
+sewage_pump_station,E3,удалена связь SQ1 -> DI1.9,error,R4,False
+sewage_pump_station,E3,удалена связь SB0 -> DI1.10,error,R4,False
+sewage_pump_station,E3,удалена связь PS1 -> DI1.11,error,R4,False
+sewage_pump_station,E3,удалена связь LSH1 -> DI2.0,error,R4,False
+sewage_pump_station,E3,удалена связь GS1 -> DI2.1,error,R4,False
+sewage_pump_station,E4,LT1: не задан range_lo,error,R5,False
+sewage_pump_station,E4,LT1: не задан range_hi,error,R5,False
+sewage_pump_station,E4,PT1: не задан range_lo,error,R5,False
+sewage_pump_station,E4,PT1: не задан range_hi,error,R5,False
+sewage_pump_station,E4,QT1: не задан range_lo,error,R5,False
+sewage_pump_station,E4,QT1: не задан range_hi,error,R5,False
+sewage_pump_station,E5,KM1 -> X1:2: контакт NO заменён,silent,,False
+sewage_pump_station,E5,KK1 -> X1:3: контакт NC заменён,silent,,False
+sewage_pump_station,E5,KM2 -> DI1.2: контакт NO заменён,silent,,False
+sewage_pump_station,E5,KK2 -> DI1.3: контакт NC заменён,silent,,False
+sewage_pump_station,E5,KM3 -> DI1.4: контакт NO заменён,silent,,False
+sewage_pump_station,E5,KK3 -> DI1.5: контакт NC заменён,silent,,False
+sewage_pump_station,E5,U1 -> DI1.6: контакт NC заменён,silent,,False
+sewage_pump_station,E5,KM5 -> DI1.12: контакт NO заменён,silent,,False
+sewage_pump_station,E5,KK5 -> DI1.13: контакт NC заменён,silent,,False
+sewage_pump_station,E5,LSHH1: контакт NC заменён,silent,,False
+sewage_pump_station,E5,LSL1: контакт NC заменён,silent,,False
+sewage_pump_station,E5,SQ1: контакт NO заменён,silent,,False
+sewage_pump_station,E5,SB0: контакт NC заменён,silent,,False
+sewage_pump_station,E5,PS1: контакт NO заменён,silent,,False
+sewage_pump_station,E5,LSH1: контакт NO заменён,silent,,False
+sewage_pump_station,E5,GS1: контакт NO заменён,silent,,False
+sewage_pump_station,E6,перепутаны каналы LSHH1 и LSL1,silent,,False
+sewage_pump_station,E6,перепутаны каналы LSL1 и SQ1,silent,,False
+sewage_pump_station,E6,перепутаны каналы SQ1 и SB0,silent,,False
+sewage_pump_station,E6,перепутаны каналы SB0 и PS1,silent,,False
+sewage_pump_station,E6,перепутаны каналы PS1 и LSH1,silent,,False
+sewage_pump_station,E6,перепутаны каналы LSH1 и GS1,silent,,False
+sewage_pump_station,E6,перепутаны каналы LT1 и PT1,silent,,False
+sewage_pump_station,E6,перепутаны каналы PT1 и QT1,silent,,False
+sewage_pump_station,E7,DO1.0 заменён на DO1.8,fatal,S3,False
+sewage_pump_station,E7,DI1.0 заменён на DI1.16,fatal,S3,False
+sewage_pump_station,E7,DI1.1 заменён на DI1.16,fatal,S3,False
+sewage_pump_station,E7,DO1.1 заменён на DO1.8,fatal,S3,False
+sewage_pump_station,E7,DI1.2 заменён на DI1.16,fatal,S3,False
+sewage_pump_station,E7,DI1.3 заменён на DI1.16,fatal,S3,False
+sewage_pump_station,E7,DO1.2 заменён на DO1.8,fatal,S3,False
+sewage_pump_station,E7,DI1.4 заменён на DI1.16,fatal,S3,False
+sewage_pump_station,E7,DI1.5 заменён на DI1.16,fatal,S3,False
+sewage_pump_station,E7,DO1.3 заменён на DO1.8,fatal,S3,False
+sewage_pump_station,E7,AO1.0 заменён на AO1.2,fatal,S3,False
+sewage_pump_station,E7,DI1.6 заменён на DI1.16,fatal,S3,False
+sewage_pump_station,E7,DO1.4 заменён на DO1.8,fatal,S3,False
+sewage_pump_station,E7,DO1.5 заменён на DO1.8,fatal,S3,False
+sewage_pump_station,E7,DO1.6 заменён на DO1.8,fatal,S3,False
+sewage_pump_station,E7,DI1.12 заменён на DI1.16,fatal,S3,False
+sewage_pump_station,E7,DI1.13 заменён на DI1.16,fatal,S3,False
+sewage_pump_station,E7,AI1.0 заменён на AI1.4,fatal,S3,False
+sewage_pump_station,E7,AI1.1 заменён на AI1.4,fatal,S3,False
+sewage_pump_station,E7,AI1.2 заменён на AI1.4,fatal,S3,False
+sewage_pump_station,E7,DI1.7 заменён на DI1.16,fatal,S3,False
+sewage_pump_station,E7,DI1.8 заменён на DI1.16,fatal,S3,False
+sewage_pump_station,E7,DI1.9 заменён на DI1.16,fatal,S3,False
+sewage_pump_station,E7,DI1.10 заменён на DI1.16,fatal,S3,False
+sewage_pump_station,E7,DI1.11 заменён на DI1.16,fatal,S3,False
+sewage_pump_station,E7,DI2.0 заменён на DI2.8,fatal,S3,False
+sewage_pump_station,E7,DI2.1 заменён на DI2.8,fatal,S3,False
+sewage_pump_station,E8,K1: класс Relay с опечаткой,fatal,S4,False
+sewage_pump_station,E8,KM1: класс Contactor с опечаткой,fatal,S4,False
+sewage_pump_station,E8,KK1: класс ThermalRelay с опечаткой,fatal,S4,False
+sewage_pump_station,E8,M1: класс Motor с опечаткой,fatal,S4,False
+sewage_pump_station,E8,X1:1: класс Terminal с опечаткой,fatal,S4,False
+sewage_pump_station,E8,X1:2: класс Terminal с опечаткой,fatal,S4,False
+sewage_pump_station,E8,X1:3: класс Terminal с опечаткой,fatal,S4,False
+sewage_pump_station,E8,K2: класс Relay с опечаткой,fatal,S4,False
+sewage_pump_station,E8,KM2: класс Contactor с опечаткой,fatal,S4,False
+sewage_pump_station,E8,KK2: класс ThermalRelay с опечаткой,fatal,S4,False
+sewage_pump_station,E8,M2: класс Motor с опечаткой,fatal,S4,False
+sewage_pump_station,E8,KM3: класс Contactor с опечаткой,fatal,S4,False
+sewage_pump_station,E8,KK3: класс ThermalRelay с опечаткой,fatal,S4,False
+sewage_pump_station,E8,M3: класс Motor с опечаткой,fatal,S4,False
+sewage_pump_station,E8,U1: класс VFD с опечаткой,fatal,S4,False
+sewage_pump_station,E8,M4: класс Motor с опечаткой,fatal,S4,False
+sewage_pump_station,E8,HL1: класс Lamp с опечаткой,fatal,S4,False
+sewage_pump_station,E8,HL2: класс Lamp с опечаткой,fatal,S4,False
+sewage_pump_station,E8,KM5: класс Contactor с опечаткой,fatal,S4,False
+sewage_pump_station,E8,KK5: класс ThermalRelay с опечаткой,fatal,S4,False
+sewage_pump_station,E8,M5: класс Motor с опечаткой,fatal,S4,False
+sewage_pump_station,E8,LT1: класс AnalogSensor с опечаткой,fatal,S4,False
+sewage_pump_station,E8,PT1: класс AnalogSensor с опечаткой,fatal,S4,False
+sewage_pump_station,E8,QT1: класс AnalogSensor с опечаткой,fatal,S4,False
+sewage_pump_station,E8,LSHH1: класс LevelSwitch с опечаткой,fatal,S4,False
+sewage_pump_station,E8,LSL1: класс LevelSwitch с опечаткой,fatal,S4,False
+sewage_pump_station,E8,SQ1: класс LimitSwitch с опечаткой,fatal,S4,False
+sewage_pump_station,E8,SB0: класс PushButton с опечаткой,fatal,S4,False
+sewage_pump_station,E8,PS1: класс PressureSwitch с опечаткой,fatal,S4,False
+sewage_pump_station,E8,LSH1: класс LevelSwitch с опечаткой,fatal,S4,False
+sewage_pump_station,E8,GS1: класс ProximitySensor с опечаткой,fatal,S4,False
+sewage_pump_station,E9,K1: устройство описано дважды,fatal,S2,False
+sewage_pump_station,E9,KM1: устройство описано дважды,fatal,S2,False
+sewage_pump_station,E9,KK1: устройство описано дважды,fatal,S2,False
+sewage_pump_station,E9,M1: устройство описано дважды,fatal,S2,False
+sewage_pump_station,E9,X1:1: устройство описано дважды,fatal,S2,False
+sewage_pump_station,E9,X1:2: устройство описано дважды,fatal,S2,False
+sewage_pump_station,E9,X1:3: устройство описано дважды,fatal,S2,False
+sewage_pump_station,E9,K2: устройство описано дважды,fatal,S2,False
+sewage_pump_station,E9,KM2: устройство описано дважды,fatal,S2,False
+sewage_pump_station,E9,KK2: устройство описано дважды,fatal,S2,False
+sewage_pump_station,E9,M2: устройство описано дважды,fatal,S2,False
+sewage_pump_station,E9,KM3: устройство описано дважды,fatal,S2,False
+sewage_pump_station,E9,KK3: устройство описано дважды,fatal,S2,False
+sewage_pump_station,E9,M3: устройство описано дважды,fatal,S2,False
+sewage_pump_station,E9,U1: устройство описано дважды,fatal,S2,False
+sewage_pump_station,E9,M4: устройство описано дважды,fatal,S2,False
+sewage_pump_station,E9,HL1: устройство описано дважды,fatal,S2,False
+sewage_pump_station,E9,HL2: устройство описано дважды,fatal,S2,False
+sewage_pump_station,E9,KM5: устройство описано дважды,fatal,S2,False
+sewage_pump_station,E9,KK5: устройство описано дважды,fatal,S2,False
+sewage_pump_station,E9,M5: устройство описано дважды,fatal,S2,False
+sewage_pump_station,E9,LT1: устройство описано дважды,fatal,S2,False
+sewage_pump_station,E9,PT1: устройство описано дважды,fatal,S2,False
+sewage_pump_station,E9,QT1: устройство описано дважды,fatal,S2,False
+sewage_pump_station,E9,LSHH1: устройство описано дважды,fatal,S2,False
+sewage_pump_station,E9,LSL1: устройство описано дважды,fatal,S2,False
+sewage_pump_station,E9,SQ1: устройство описано дважды,fatal,S2,False
+sewage_pump_station,E9,SB0: устройство описано дважды,fatal,S2,False
+sewage_pump_station,E9,PS1: устройство описано дважды,fatal,S2,False
+sewage_pump_station,E9,LSH1: устройство описано дважды,fatal,S2,False
+sewage_pump_station,E9,GS1: устройство описано дважды,fatal,S2,False
+conveyor_line,E1,SQ11: дискретный датчик на выход DO1.11,error,R1,False
+conveyor_line,E1,SQ11: дискретный датчик на аналоговый вход AI1.1,error,R1,False
+conveyor_line,E1,SQ11: направление связи обращено,error,R1,False
+conveyor_line,E1,SQ12: дискретный датчик на выход DO1.11,error,R1,False
+conveyor_line,E1,SQ12: дискретный датчик на аналоговый вход AI1.1,error,R1,False
+conveyor_line,E1,SQ12: направление связи обращено,error,R1,False
+conveyor_line,E1,SQ32: дискретный датчик на выход DO1.11,error,R1,False
+conveyor_line,E1,SQ32: дискретный датчик на аналоговый вход AI1.1,error,R1,False
+conveyor_line,E1,SQ32: направление связи обращено,error,R1,False
+conveyor_line,E1,BS1: дискретный датчик на выход DO1.11,error,R1,False
+conveyor_line,E1,BS1: дискретный датчик на аналоговый вход AI1.1,error,R1,False
+conveyor_line,E1,BS1: направление связи обращено,error,R1,False
+conveyor_line,E1,BS2: дискретный датчик на выход DO1.11,error,R1,False
+conveyor_line,E1,BS2: дискретный датчик на аналоговый вход AI1.1,error,R1,False
+conveyor_line,E1,BS2: направление связи обращено,error,R1,False
+conveyor_line,E1,BS3: дискретный датчик на выход DO1.11,error,R1,False
+conveyor_line,E1,BS3: дискретный датчик на аналоговый вход AI1.1,error,R1,False
+conveyor_line,E1,BS3: направление связи обращено,error,R1,False
+conveyor_line,E1,SQ1: дискретный датчик на выход DO1.11,error,R1,False
+conveyor_line,E1,SQ1: дискретный датчик на аналоговый вход AI1.1,error,R1,False
+conveyor_line,E1,SQ1: направление связи обращено,error,R1,False
+conveyor_line,E1,SQ2: дискретный датчик на выход DO1.11,error,R1,False
+conveyor_line,E1,SQ2: дискретный датчик на аналоговый вход AI1.1,error,R1,False
+conveyor_line,E1,SQ2: направление связи обращено,error,R1,False
+conveyor_line,E1,SQ3: дискретный датчик на выход DO1.11,error,R1,False
+conveyor_line,E1,SQ3: дискретный датчик на аналоговый вход AI1.1,error,R1,False
+conveyor_line,E1,SQ3: направление связи обращено,error,R1,False
+conveyor_line,E1,SB1: дискретный датчик на выход DO1.11,error,R1,False
+conveyor_line,E1,SB1: дискретный датчик на аналоговый вход AI1.1,error,R1,False
+conveyor_line,E1,SB1: направление связи обращено,error,R1,False
+conveyor_line,E1,SB2: дискретный датчик на выход DO1.11,error,R1,False
+conveyor_line,E1,SB2: дискретный датчик на аналоговый вход AI1.1,error,R1,False
+conveyor_line,E1,SB2: направление связи обращено,error,R1,False
+conveyor_line,E1,SB3: дискретный датчик на выход DO1.11,error,R1,False
+conveyor_line,E1,SB3: дискретный датчик на аналоговый вход AI1.1,error,R1,False
+conveyor_line,E1,SB3: направление связи обращено,error,R1,False
+conveyor_line,E1,BG1: дискретный датчик на выход DO1.11,error,R1,False
+conveyor_line,E1,BG1: дискретный датчик на аналоговый вход AI1.1,error,R1,False
+conveyor_line,E1,BG1: направление связи обращено,error,R1,False
+conveyor_line,E1,WT1: аналоговый датчик на дискретный вход DI2.8,error,R1,False
+conveyor_line,E1,WT1: сигнал 0–10 В на входе 4–20 мА,error,R1,False
+conveyor_line,E1,DO1.0 -> K1: выход соединён связью drives,error,R1,False
+conveyor_line,E1,KM1 -> DI1.0: обратная связь заведена как сигнал датчика,error,R1,False
+conveyor_line,E1,KK1 -> DI1.1: обратная связь заведена как сигнал датчика,error,R1,False
+conveyor_line,E1,DO1.1 -> K2: выход соединён связью drives,error,R1,False
+conveyor_line,E1,KM2 -> DI1.2: обратная связь заведена как сигнал датчика,error,R1,False
+conveyor_line,E1,KK2 -> DI1.3: обратная связь заведена как сигнал датчика,error,R1,False
+conveyor_line,E1,DO1.2 -> KM3: выход соединён связью drives,error,R1,False
+conveyor_line,E1,KM3 -> DI1.4: обратная связь заведена как сигнал датчика,error,R1,False
+conveyor_line,E1,KK3 -> DI1.5: обратная связь заведена как сигнал датчика,error,R1,False
+conveyor_line,E1,DO1.3 -> KM4: выход соединён связью drives,error,R1,False
+conveyor_line,E1,DO1.4 -> KM5: выход соединён связью drives,error,R1,False
+conveyor_line,E1,KM4 -> DI1.15: обратная связь заведена как сигнал датчика,error,R1,False
+conveyor_line,E1,KM5 -> DI2.0: обратная связь заведена как сигнал датчика,error,R1,False
+conveyor_line,E1,KK4 -> DI2.1: обратная связь заведена как сигнал датчика,error,R1,False
+conveyor_line,E1,DO1.5 -> YV1: выход соединён связью drives,error,R1,False
+conveyor_line,E1,DO1.6 -> YV2: выход соединён связью drives,error,R1,False
+conveyor_line,E1,DO1.7 -> YV3: выход соединён связью drives,error,R1,False
+conveyor_line,E1,DO1.8 -> HL1: выход соединён связью drives,error,R1,False
+conveyor_line,E1,DO1.9 -> HL2: выход соединён связью drives,error,R1,False
+conveyor_line,E1,DO1.10 -> HL3: выход соединён связью drives,error,R1,False
+conveyor_line,E2,SQ11: подключён к занятому каналу DI1.0,error,R2,False
+conveyor_line,E2,SQ12: подключён к занятому каналу DI1.0,error,R2,False
+conveyor_line,E2,SQ32: подключён к занятому каналу DI1.0,error,R2,False
+conveyor_line,E2,BS1: подключён к занятому каналу DI1.0,error,R2,False
+conveyor_line,E2,BS2: подключён к занятому каналу DI1.0,error,R2,False
+conveyor_line,E2,BS3: подключён к занятому каналу DI1.0,error,R2,False
+conveyor_line,E2,SQ1: подключён к занятому каналу DI1.0,error,R2,False
+conveyor_line,E2,SQ2: подключён к занятому каналу DI1.0,error,R2,False
+conveyor_line,E2,SQ3: подключён к занятому каналу DI1.0,error,R2,False
+conveyor_line,E2,SB1: подключён к занятому каналу DI1.0,error,R2,False
+conveyor_line,E2,SB2: подключён к занятому каналу DI1.0,error,R2,False
+conveyor_line,E2,SB3: подключён к занятому каналу DI1.0,error,R2,False
+conveyor_line,E2,BG1: подключён к занятому каналу DI1.0,error,R2,False
+conveyor_line,E2,модуль DI2: начальный адрес 0 пересекается с DI1,error,R3,False
+conveyor_line,E2,модуль DI2: начальный адрес 1 пересекается с DI1,error,R3,False
+conveyor_line,E2,модуль DI1: начальный адрес 2 пересекается с DI2,error,R3,False
+conveyor_line,E2,модуль DI1: начальный адрес 3 пересекается с DI2,error,R3,False
+conveyor_line,E3,удалена связь DO1.0 -> K1,unrecognized,,False
+conveyor_line,E3,удалена связь K1 -> KM1,unrecognized,,False
+conveyor_line,E3,удалена связь KM1 -> KK1,unrecognized,,False
+conveyor_line,E3,удалена связь KK1 -> M1,error,R4,False
+conveyor_line,E3,удалена связь KM1 -> DI1.0,unrecognized,,False
+conveyor_line,E3,удалена связь KK1 -> DI1.1,unrecognized,,False
+conveyor_line,E3,удалена связь DO1.1 -> K2,unrecognized,,False
+conveyor_line,E3,удалена связь K2 -> KM2,unrecognized,,False
+conveyor_line,E3,удалена связь KM2 -> KK2,unrecognized,,False
+conveyor_line,E3,удалена связь KK2 -> M2,error,R4,False
+conveyor_line,E3,удалена связь KM2 -> DI1.2,unrecognized,,False
+conveyor_line,E3,удалена связь KK2 -> DI1.3,unrecognized,,False
+conveyor_line,E3,удалена связь DO1.2 -> KM3,unrecognized,,False
+conveyor_line,E3,удалена связь KM3 -> KK3,unrecognized,,False
+conveyor_line,E3,удалена связь KK3 -> M3,error,R4,False
+conveyor_line,E3,удалена связь KM3 -> DI1.4,unrecognized,,False
+conveyor_line,E3,удалена связь KK3 -> DI1.5,unrecognized,,False
+conveyor_line,E3,удалена связь DO1.3 -> KM4,unrecognized,,False
+conveyor_line,E3,удалена связь DO1.4 -> KM5,unrecognized,,False
+conveyor_line,E3,удалена связь KM4 -> KK4,unrecognized,,False
+conveyor_line,E3,удалена связь KM5 -> KK4,unrecognized,,False
+conveyor_line,E3,удалена связь KK4 -> M4,error,R4,False
+conveyor_line,E3,удалена связь KM4 -> DI1.15,unrecognized,,False
+conveyor_line,E3,удалена связь KM5 -> DI2.0,unrecognized,,False
+conveyor_line,E3,удалена связь KK4 -> DI2.1,unrecognized,,False
+conveyor_line,E3,удалена связь DO1.5 -> YV1,unrecognized,,False
+conveyor_line,E3,удалена связь YV1 -> XV1,unrecognized,,False
+conveyor_line,E3,удалена связь XV1 -> SQ11,unrecognized,,False
+conveyor_line,E3,удалена связь XV1 -> SQ12,unrecognized,,False
+conveyor_line,E3,удалена связь SQ11 -> DI2.2,unrecognized,,False
+conveyor_line,E3,удалена связь SQ12 -> DI2.3,unrecognized,,False
+conveyor_line,E3,удалена связь DO1.6 -> YV2,unrecognized,,False
+conveyor_line,E3,удалена связь YV2 -> XV2,unrecognized,,False
+conveyor_line,E3,удалена связь XV2 -> SQ21,unrecognized,,False
+conveyor_line,E3,удалена связь XV2 -> SQ22,unrecognized,,False
+conveyor_line,E3,удалена связь SQ21 -> X2:1,unrecognized,,False
+conveyor_line,E3,удалена связь X2:1 -> DI2.4,unrecognized,,False
+conveyor_line,E3,удалена связь SQ22 -> X2:2,unrecognized,,False
+conveyor_line,E3,удалена связь X2:2 -> DI2.5,unrecognized,,False
+conveyor_line,E3,удалена связь DO1.7 -> YV3,silent,,True
+conveyor_line,E3,удалена связь YV3 -> XV3,unrecognized,,True
+conveyor_line,E3,удалена связь XV3 -> SQ32,unrecognized,,True
+conveyor_line,E3,удалена связь SQ32 -> DI2.6,silent,,True
+conveyor_line,E3,удалена связь DO1.8 -> HL1,error,R4,False
+conveyor_line,E3,удалена связь DO1.9 -> HL2,error,R4,False
+conveyor_line,E3,удалена связь DO1.10 -> HL3,error,R4,False
+conveyor_line,E3,удалена связь BS1 -> DI1.6,error,R4,False
+conveyor_line,E3,удалена связь BS2 -> DI1.7,error,R4,False
+conveyor_line,E3,удалена связь BS3 -> DI1.8,error,R4,False
+conveyor_line,E3,удалена связь SQ1 -> DI1.9,error,R4,False
+conveyor_line,E3,удалена связь SQ2 -> DI1.10,error,R4,False
+conveyor_line,E3,удалена связь SQ3 -> DI1.11,error,R4,False
+conveyor_line,E3,удалена связь SB1 -> DI1.12,error,R4,False
+conveyor_line,E3,удалена связь SB2 -> DI1.13,error,R4,False
+conveyor_line,E3,удалена связь SB3 -> DI1.14,error,R4,False
+conveyor_line,E3,удалена связь BG1 -> DI2.7,error,R4,False
+conveyor_line,E3,удалена связь WT1 -> AI1.0,error,R4,False
+conveyor_line,E4,WT1: не задан range_lo,error,R5,False
+conveyor_line,E4,WT1: не задан range_hi,error,R5,False
+conveyor_line,E5,KM1 -> DI1.0: контакт NO заменён,silent,,False
+conveyor_line,E5,KK1 -> DI1.1: контакт NC заменён,silent,,False
+conveyor_line,E5,KM2 -> DI1.2: контакт NO заменён,silent,,False
+conveyor_line,E5,KK2 -> DI1.3: контакт NC заменён,silent,,False
+conveyor_line,E5,KM3 -> DI1.4: контакт NO заменён,silent,,False
+conveyor_line,E5,KK3 -> DI1.5: контакт NC заменён,silent,,False
+conveyor_line,E5,KM4 -> DI1.15: контакт NO заменён,silent,,False
+conveyor_line,E5,KM5 -> DI2.0: контакт NO заменён,silent,,False
+conveyor_line,E5,KK4 -> DI2.1: контакт NC заменён,silent,,False
+conveyor_line,E5,SQ11: контакт NO заменён,silent,,False
+conveyor_line,E5,SQ12: контакт NC заменён,silent,,False
+conveyor_line,E5,SQ21: контакт NO заменён,silent,,False
+conveyor_line,E5,SQ22: контакт NC заменён,silent,,False
+conveyor_line,E5,SQ32: контакт NO заменён,silent,,False
+conveyor_line,E5,BS1: контакт NO заменён,silent,,False
+conveyor_line,E5,BS2: контакт NO заменён,silent,,False
+conveyor_line,E5,BS3: контакт NO заменён,silent,,False
+conveyor_line,E5,SQ1: контакт NC заменён,silent,,False
+conveyor_line,E5,SQ2: контакт NC заменён,silent,,False
+conveyor_line,E5,SQ3: контакт NC заменён,silent,,False
+conveyor_line,E5,SB1: контакт NC заменён,silent,,False
+conveyor_line,E5,SB2: контакт NC заменён,silent,,False
+conveyor_line,E5,SB3: контакт NC заменён,silent,,False
+conveyor_line,E5,BG1: контакт NO заменён,silent,,False
+conveyor_line,E6,перепутаны каналы SQ11 и SQ12,silent,,False
+conveyor_line,E6,перепутаны каналы SQ12 и SQ32,silent,,False
+conveyor_line,E6,перепутаны каналы SQ32 и BS1,silent,,False
+conveyor_line,E6,перепутаны каналы BS1 и BS2,silent,,False
+conveyor_line,E6,перепутаны каналы BS2 и BS3,silent,,False
+conveyor_line,E6,перепутаны каналы BS3 и SQ1,silent,,False
+conveyor_line,E6,перепутаны каналы SQ1 и SQ2,silent,,False
+conveyor_line,E6,перепутаны каналы SQ2 и SQ3,silent,,False
+conveyor_line,E6,перепутаны каналы SQ3 и SB1,silent,,False
+conveyor_line,E6,перепутаны каналы SB1 и SB2,silent,,False
+conveyor_line,E6,перепутаны каналы SB2 и SB3,silent,,False
+conveyor_line,E6,перепутаны каналы SB3 и BG1,silent,,False
+conveyor_line,E7,DO1.0 заменён на DO1.16,fatal,S3,False
+conveyor_line,E7,DI1.0 заменён на DI1.16,fatal,S3,False
+conveyor_line,E7,DI1.1 заменён на DI1.16,fatal,S3,False
+conveyor_line,E7,DO1.1 заменён на DO1.16,fatal,S3,False
+conveyor_line,E7,DI1.2 заменён на DI1.16,fatal,S3,False
+conveyor_line,E7,DI1.3 заменён на DI1.16,fatal,S3,False
+conveyor_line,E7,DO1.2 заменён на DO1.16,fatal,S3,False
+conveyor_line,E7,DI1.4 заменён на DI1.16,fatal,S3,False
+conveyor_line,E7,DI1.5 заменён на DI1.16,fatal,S3,False
+conveyor_line,E7,DO1.3 заменён на DO1.16,fatal,S3,False
+conveyor_line,E7,DO1.4 заменён на DO1.16,fatal,S3,False
+conveyor_line,E7,DI1.15 заменён на DI1.16,fatal,S3,False
+conveyor_line,E7,DI2.0 заменён на DI2.16,fatal,S3,False
+conveyor_line,E7,DI2.1 заменён на DI2.16,fatal,S3,False
+conveyor_line,E7,DO1.5 заменён на DO1.16,fatal,S3,False
+conveyor_line,E7,DI2.2 заменён на DI2.16,fatal,S3,False
+conveyor_line,E7,DI2.3 заменён на DI2.16,fatal,S3,False
+conveyor_line,E7,DO1.6 заменён на DO1.16,fatal,S3,False
+conveyor_line,E7,DI2.4 заменён на DI2.16,fatal,S3,False
+conveyor_line,E7,DI2.5 заменён на DI2.16,fatal,S3,False
+conveyor_line,E7,DO1.7 заменён на DO1.16,fatal,S3,False
+conveyor_line,E7,DI2.6 заменён на DI2.16,fatal,S3,False
+conveyor_line,E7,DO1.8 заменён на DO1.16,fatal,S3,False
+conveyor_line,E7,DO1.9 заменён на DO1.16,fatal,S3,False
+conveyor_line,E7,DO1.10 заменён на DO1.16,fatal,S3,False
+conveyor_line,E7,DI1.6 заменён на DI1.16,fatal,S3,False
+conveyor_line,E7,DI1.7 заменён на DI1.16,fatal,S3,False
+conveyor_line,E7,DI1.8 заменён на DI1.16,fatal,S3,False
+conveyor_line,E7,DI1.9 заменён на DI1.16,fatal,S3,False
+conveyor_line,E7,DI1.10 заменён на DI1.16,fatal,S3,False
+conveyor_line,E7,DI1.11 заменён на DI1.16,fatal,S3,False
+conveyor_line,E7,DI1.12 заменён на DI1.16,fatal,S3,False
+conveyor_line,E7,DI1.13 заменён на DI1.16,fatal,S3,False
+conveyor_line,E7,DI1.14 заменён на DI1.16,fatal,S3,False
+conveyor_line,E7,DI2.7 заменён на DI2.16,fatal,S3,False
+conveyor_line,E7,AI1.0 заменён на AI1.2,fatal,S3,False
+conveyor_line,E8,K1: класс Relay с опечаткой,fatal,S4,False
+conveyor_line,E8,KM1: класс Contactor с опечаткой,fatal,S4,False
+conveyor_line,E8,KK1: класс ThermalRelay с опечаткой,fatal,S4,False
+conveyor_line,E8,M1: класс Motor с опечаткой,fatal,S4,False
+conveyor_line,E8,K2: класс Relay с опечаткой,fatal,S4,False
+conveyor_line,E8,KM2: класс Contactor с опечаткой,fatal,S4,False
+conveyor_line,E8,KK2: класс ThermalRelay с опечаткой,fatal,S4,False
+conveyor_line,E8,M2: класс Motor с опечаткой,fatal,S4,False
+conveyor_line,E8,KM3: класс Contactor с опечаткой,fatal,S4,False
+conveyor_line,E8,KK3: класс ThermalRelay с опечаткой,fatal,S4,False
+conveyor_line,E8,M3: класс Motor с опечаткой,fatal,S4,False
+conveyor_line,E8,KM4: класс Contactor с опечаткой,fatal,S4,False
+conveyor_line,E8,KM5: класс Contactor с опечаткой,fatal,S4,False
+conveyor_line,E8,KK4: класс ThermalRelay с опечаткой,fatal,S4,False
+conveyor_line,E8,M4: класс Motor с опечаткой,fatal,S4,False
+conveyor_line,E8,YV1: класс Solenoid с опечаткой,fatal,S4,False
+conveyor_line,E8,XV1: класс Valve с опечаткой,fatal,S4,False
+conveyor_line,E8,SQ11: класс LimitSwitch с опечаткой,fatal,S4,False
+conveyor_line,E8,SQ12: класс LimitSwitch с опечаткой,fatal,S4,False
+conveyor_line,E8,YV2: класс Solenoid с опечаткой,fatal,S4,False
+conveyor_line,E8,XV2: класс Valve с опечаткой,fatal,S4,False
+conveyor_line,E8,SQ21: класс LimitSwitch с опечаткой,fatal,S4,False
+conveyor_line,E8,SQ22: класс LimitSwitch с опечаткой,fatal,S4,False
+conveyor_line,E8,YV3: класс Solenoid с опечаткой,fatal,S4,False
+conveyor_line,E8,XV3: класс Valve с опечаткой,fatal,S4,False
+conveyor_line,E8,SQ32: класс LimitSwitch с опечаткой,fatal,S4,False
+conveyor_line,E8,HL1: класс Lamp с опечаткой,fatal,S4,False
+conveyor_line,E8,HL2: класс Lamp с опечаткой,fatal,S4,False
+conveyor_line,E8,HL3: класс Lamp с опечаткой,fatal,S4,False
+conveyor_line,E8,BS1: класс ProximitySensor с опечаткой,fatal,S4,False
+conveyor_line,E8,BS2: класс ProximitySensor с опечаткой,fatal,S4,False
+conveyor_line,E8,BS3: класс ProximitySensor с опечаткой,fatal,S4,False
+conveyor_line,E8,SQ1: класс LimitSwitch с опечаткой,fatal,S4,False
+conveyor_line,E8,SQ2: класс LimitSwitch с опечаткой,fatal,S4,False
+conveyor_line,E8,SQ3: класс LimitSwitch с опечаткой,fatal,S4,False
+conveyor_line,E8,SB1: класс PushButton с опечаткой,fatal,S4,False
+conveyor_line,E8,SB2: класс PushButton с опечаткой,fatal,S4,False
+conveyor_line,E8,SB3: класс PushButton с опечаткой,fatal,S4,False
+conveyor_line,E8,BG1: класс ProximitySensor с опечаткой,fatal,S4,False
+conveyor_line,E8,WT1: класс AnalogSensor с опечаткой,fatal,S4,False
+conveyor_line,E8,X2:1: класс Terminal с опечаткой,fatal,S4,False
+conveyor_line,E8,X2:2: класс Terminal с опечаткой,fatal,S4,False
+conveyor_line,E9,K1: устройство описано дважды,fatal,S2,False
+conveyor_line,E9,KM1: устройство описано дважды,fatal,S2,False
+conveyor_line,E9,KK1: устройство описано дважды,fatal,S2,False
+conveyor_line,E9,M1: устройство описано дважды,fatal,S2,False
+conveyor_line,E9,K2: устройство описано дважды,fatal,S2,False
+conveyor_line,E9,KM2: устройство описано дважды,fatal,S2,False
+conveyor_line,E9,KK2: устройство описано дважды,fatal,S2,False
+conveyor_line,E9,M2: устройство описано дважды,fatal,S2,False
+conveyor_line,E9,KM3: устройство описано дважды,fatal,S2,False
+conveyor_line,E9,KK3: устройство описано дважды,fatal,S2,False
+conveyor_line,E9,M3: устройство описано дважды,fatal,S2,False
+conveyor_line,E9,KM4: устройство описано дважды,fatal,S2,False
+conveyor_line,E9,KM5: устройство описано дважды,fatal,S2,False
+conveyor_line,E9,KK4: устройство описано дважды,fatal,S2,False
+conveyor_line,E9,M4: устройство описано дважды,fatal,S2,False
+conveyor_line,E9,YV1: устройство описано дважды,fatal,S2,False
+conveyor_line,E9,XV1: устройство описано дважды,fatal,S2,False
+conveyor_line,E9,SQ11: устройство описано дважды,fatal,S2,False
+conveyor_line,E9,SQ12: устройство описано дважды,fatal,S2,False
+conveyor_line,E9,YV2: устройство описано дважды,fatal,S2,False
+conveyor_line,E9,XV2: устройство описано дважды,fatal,S2,False
+conveyor_line,E9,SQ21: устройство описано дважды,fatal,S2,False
+conveyor_line,E9,SQ22: устройство описано дважды,fatal,S2,False
+conveyor_line,E9,YV3: устройство описано дважды,fatal,S2,False
+conveyor_line,E9,XV3: устройство описано дважды,fatal,S2,False
+conveyor_line,E9,SQ32: устройство описано дважды,fatal,S2,False
+conveyor_line,E9,HL1: устройство описано дважды,fatal,S2,False
+conveyor_line,E9,HL2: устройство описано дважды,fatal,S2,False
+conveyor_line,E9,HL3: устройство описано дважды,fatal,S2,False
+conveyor_line,E9,BS1: устройство описано дважды,fatal,S2,False
+conveyor_line,E9,BS2: устройство описано дважды,fatal,S2,False
+conveyor_line,E9,BS3: устройство описано дважды,fatal,S2,False
+conveyor_line,E9,SQ1: устройство описано дважды,fatal,S2,False
+conveyor_line,E9,SQ2: устройство описано дважды,fatal,S2,False
+conveyor_line,E9,SQ3: устройство описано дважды,fatal,S2,False
+conveyor_line,E9,SB1: устройство описано дважды,fatal,S2,False
+conveyor_line,E9,SB2: устройство описано дважды,fatal,S2,False
+conveyor_line,E9,SB3: устройство описано дважды,fatal,S2,False
+conveyor_line,E9,BG1: устройство описано дважды,fatal,S2,False
+conveyor_line,E9,WT1: устройство описано дважды,fatal,S2,False
+conveyor_line,E9,X2:1: устройство описано дважды,fatal,S2,False
+conveyor_line,E9,X2:2: устройство описано дважды,fatal,S2,False
+heat_substation,E1,SQ1: дискретный датчик на выход DO1.5,error,R1,False
+heat_substation,E1,SQ1: дискретный датчик на аналоговый вход AI2.2,error,R1,False
+heat_substation,E1,SQ1: направление связи обращено,error,R1,False
+heat_substation,E1,SQ2: дискретный датчик на выход DO1.5,error,R1,False
+heat_substation,E1,SQ2: дискретный датчик на аналоговый вход AI2.2,error,R1,False
+heat_substation,E1,SQ2: направление связи обращено,error,R1,False
+heat_substation,E1,PS1: дискретный датчик на выход DO1.5,error,R1,False
+heat_substation,E1,PS1: дискретный датчик на аналоговый вход AI2.2,error,R1,False
+heat_substation,E1,PS1: направление связи обращено,error,R1,False
+heat_substation,E1,LS1: дискретный датчик на выход DO1.5,error,R1,False
+heat_substation,E1,LS1: дискретный датчик на аналоговый вход AI2.2,error,R1,False
+heat_substation,E1,LS1: направление связи обращено,error,R1,False
+heat_substation,E1,SQ3: дискретный датчик на выход DO1.5,error,R1,False
+heat_substation,E1,SQ3: дискретный датчик на аналоговый вход AI2.2,error,R1,False
+heat_substation,E1,SQ3: направление связи обращено,error,R1,False
+heat_substation,E1,TT1: аналоговый датчик на дискретный вход DI1.9,error,R1,False
+heat_substation,E1,TT1: сигнал 0–10 В на входе 4–20 мА,error,R1,False
+heat_substation,E1,TT2: аналоговый датчик на дискретный вход DI1.9,error,R1,False
+heat_substation,E1,TT2: сигнал 0–10 В на входе 4–20 мА,error,R1,False
+heat_substation,E1,TT3: аналоговый датчик на дискретный вход DI1.9,error,R1,False
+heat_substation,E1,TT3: сигнал 0–10 В на входе 4–20 мА,error,R1,False
+heat_substation,E1,TT4: аналоговый датчик на дискретный вход DI1.9,error,R1,False
+heat_substation,E1,TT4: сигнал 0–10 В на входе 4–20 мА,error,R1,False
+heat_substation,E1,TT5: аналоговый датчик на дискретный вход DI1.9,error,R1,False
+heat_substation,E1,TT5: сигнал 0–10 В на входе 4–20 мА,error,R1,False
+heat_substation,E1,PT1: аналоговый датчик на дискретный вход DI1.9,error,R1,False
+heat_substation,E1,PT1: сигнал 0–10 В на входе 4–20 мА,error,R1,False
+heat_substation,E1,PT2: аналоговый датчик на дискретный вход DI1.9,error,R1,False
+heat_substation,E1,PT2: сигнал 0–10 В на входе 4–20 мА,error,R1,False
+heat_substation,E1,PT3: аналоговый датчик на дискретный вход DI1.9,error,R1,False
+heat_substation,E1,PT3: сигнал 0–10 В на входе 4–20 мА,error,R1,False
+heat_substation,E1,TE1: аналоговый датчик на дискретный вход DI1.9,error,R1,False
+heat_substation,E1,TE1: сигнал 0–10 В на входе 4–20 мА,error,R1,False
+heat_substation,E1,FT1: аналоговый датчик на дискретный вход DI1.9,error,R1,False
+heat_substation,E1,FT1: сигнал 0–10 В на входе 4–20 мА,error,R1,False
+heat_substation,E1,DO1.0 -> U1: выход соединён связью drives,error,R1,False
+heat_substation,E1,U1: аналоговое задание с дискретного выхода DO1.5,unrecognized,,False
+heat_substation,E1,U1 -> DI1.0: обратная связь заведена как сигнал датчика,error,R1,False
+heat_substation,E1,DO1.1 -> U2: выход соединён связью drives,error,R1,False
+heat_substation,E1,U2: аналоговое задание с дискретного выхода DO1.5,unrecognized,,False
+heat_substation,E1,U2 -> DI1.1: обратная связь заведена как сигнал датчика,error,R1,False
+heat_substation,E1,DO1.2 -> KM3: выход соединён связью drives,error,R1,False
+heat_substation,E1,KM3 -> DI1.2: обратная связь заведена как сигнал датчика,error,R1,False
+heat_substation,E1,KK3 -> DI1.3: обратная связь заведена как сигнал датчика,error,R1,False
+heat_substation,E1,DO1.3 -> YV1: выход соединён связью drives,error,R1,False
+heat_substation,E1,TV1: аналоговое задание с дискретного выхода DO1.5,error,R1,False
+heat_substation,E1,TV2: аналоговое задание с дискретного выхода DO1.5,error,R1,False
+heat_substation,E1,DO1.4 -> HL1: выход соединён связью drives,error,R1,False
+heat_substation,E2,SQ1: подключён к занятому каналу DI1.0,error,R2,False
+heat_substation,E2,SQ2: подключён к занятому каналу DI1.0,error,R2,False
+heat_substation,E2,PS1: подключён к занятому каналу DI1.0,error,R2,False
+heat_substation,E2,LS1: подключён к занятому каналу DI1.0,error,R2,False
+heat_substation,E2,SQ3: подключён к занятому каналу DI1.0,error,R2,False
+heat_substation,E2,TT1: подключён к занятому каналу AI1.1,error,R2,False
+heat_substation,E2,TT2: подключён к занятому каналу AI1.0,error,R2,False
+heat_substation,E2,TT3: подключён к занятому каналу AI1.0,error,R2,False
+heat_substation,E2,TT4: подключён к занятому каналу AI1.0,error,R2,False
+heat_substation,E2,TT5: подключён к занятому каналу AI1.0,error,R2,False
+heat_substation,E2,PT1: подключён к занятому каналу AI1.0,error,R2,False
+heat_substation,E2,PT2: подключён к занятому каналу AI1.0,error,R2,False
+heat_substation,E2,PT3: подключён к занятому каналу AI1.0,error,R2,False
+heat_substation,E2,TE1: подключён к занятому каналу AI1.0,error,R2,False
+heat_substation,E2,FT1: подключён к занятому каналу AI1.0,error,R2,False
+heat_substation,E2,модуль AI2: начальный адрес 0 пересекается с AI1,error,R3,False
+heat_substation,E2,модуль AI2: начальный адрес 1 пересекается с AI1,error,R3,False
+heat_substation,E2,модуль AI1: начальный адрес 8 пересекается с AI2,error,R3,False
+heat_substation,E2,модуль AI1: начальный адрес 9 пересекается с AI2,error,R3,False
+heat_substation,E3,удалена связь DO1.0 -> U1,unrecognized,,False
+heat_substation,E3,удалена связь AO1.0 -> U1,unrecognized,,False
+heat_substation,E3,удалена связь U1 -> M1,error,R4,False
+heat_substation,E3,удалена связь U1 -> DI1.0,unrecognized,,False
+heat_substation,E3,удалена связь DO1.1 -> U2,unrecognized,,False
+heat_substation,E3,удалена связь AO1.1 -> U2,unrecognized,,False
+heat_substation,E3,удалена связь U2 -> M2,error,R4,False
+heat_substation,E3,удалена связь U2 -> DI1.1,unrecognized,,False
+heat_substation,E3,удалена связь DO1.2 -> KM3,unrecognized,,False
+heat_substation,E3,удалена связь KM3 -> KK3,unrecognized,,False
+heat_substation,E3,удалена связь KK3 -> M3,error,R4,False
+heat_substation,E3,удалена связь KM3 -> DI1.2,unrecognized,,False
+heat_substation,E3,удалена связь KK3 -> DI1.3,unrecognized,,False
+heat_substation,E3,удалена связь DO1.3 -> YV1,unrecognized,,False
+heat_substation,E3,удалена связь YV1 -> XV1,unrecognized,,False
+heat_substation,E3,удалена связь XV1 -> SQ1,unrecognized,,False
+heat_substation,E3,удалена связь XV1 -> SQ2,unrecognized,,False
+heat_substation,E3,удалена связь SQ1 -> DI1.4,unrecognized,,False
+heat_substation,E3,удалена связь SQ2 -> DI1.5,unrecognized,,False
+heat_substation,E3,удалена связь AO1.2 -> TV1,error,R4,False
+heat_substation,E3,удалена связь AO1.3 -> TV2,error,R4,False
+heat_substation,E3,удалена связь DO1.4 -> HL1,error,R4,False
+heat_substation,E3,удалена связь TT1 -> AI1.0,error,R4,False
+heat_substation,E3,удалена связь TT2 -> AI1.1,error,R4,False
+heat_substation,E3,удалена связь TT3 -> AI1.2,error,R4,False
+heat_substation,E3,удалена связь TT4 -> AI1.3,error,R4,False
+heat_substation,E3,удалена связь TT5 -> AI1.4,error,R4,False
+heat_substation,E3,удалена связь PT1 -> AI1.5,error,R4,False
+heat_substation,E3,удалена связь PT2 -> AI1.6,error,R4,False
+heat_substation,E3,удалена связь PT3 -> AI1.7,error,R4,False
+heat_substation,E3,удалена связь TE1 -> AI2.0,error,R4,False
+heat_substation,E3,удалена связь FT1 -> AI2.1,error,R4,False
+heat_substation,E3,удалена связь PS1 -> DI1.6,error,R4,False
+heat_substation,E3,удалена связь LS1 -> DI1.7,error,R4,False
+heat_substation,E3,удалена связь SQ3 -> DI1.8,error,R4,False
+heat_substation,E4,TT1: не задан range_lo,error,R5,False
+heat_substation,E4,TT1: не задан range_hi,error,R5,False
+heat_substation,E4,TT2: не задан range_lo,error,R5,False
+heat_substation,E4,TT2: не задан range_hi,error,R5,False
+heat_substation,E4,TT3: не задан range_lo,error,R5,False
+heat_substation,E4,TT3: не задан range_hi,error,R5,False
+heat_substation,E4,TT4: не задан range_lo,error,R5,False
+heat_substation,E4,TT4: не задан range_hi,error,R5,False
+heat_substation,E4,TT5: не задан range_lo,error,R5,False
+heat_substation,E4,TT5: не задан range_hi,error,R5,False
+heat_substation,E4,PT1: не задан range_lo,error,R5,False
+heat_substation,E4,PT1: не задан range_hi,error,R5,False
+heat_substation,E4,PT2: не задан range_lo,error,R5,False
+heat_substation,E4,PT2: не задан range_hi,error,R5,False
+heat_substation,E4,PT3: не задан range_lo,error,R5,False
+heat_substation,E4,PT3: не задан range_hi,error,R5,False
+heat_substation,E4,TE1: не задан range_lo,error,R5,False
+heat_substation,E4,TE1: не задан range_hi,error,R5,False
+heat_substation,E4,FT1: не задан range_lo,error,R5,False
+heat_substation,E4,FT1: не задан range_hi,error,R5,False
+heat_substation,E5,U1 -> DI1.0: контакт NC заменён,silent,,False
+heat_substation,E5,U2 -> DI1.1: контакт NC заменён,silent,,False
+heat_substation,E5,KM3 -> DI1.2: контакт NO заменён,silent,,False
+heat_substation,E5,KK3 -> DI1.3: контакт NC заменён,silent,,False
+heat_substation,E5,SQ1: контакт NO заменён,silent,,False
+heat_substation,E5,SQ2: контакт NC заменён,silent,,False
+heat_substation,E5,PS1: контакт NC заменён,silent,,False
+heat_substation,E5,LS1: контакт NO заменён,silent,,False
+heat_substation,E5,SQ3: контакт NO заменён,silent,,False
+heat_substation,E6,перепутаны каналы SQ1 и SQ2,silent,,False
+heat_substation,E6,перепутаны каналы SQ2 и PS1,silent,,False
+heat_substation,E6,перепутаны каналы PS1 и LS1,silent,,False
+heat_substation,E6,перепутаны каналы LS1 и SQ3,silent,,False
+heat_substation,E6,перепутаны каналы TT1 и TT2,silent,,False
+heat_substation,E6,перепутаны каналы TT2 и TT3,silent,,False
+heat_substation,E6,перепутаны каналы TT3 и TT4,silent,,False
+heat_substation,E6,перепутаны каналы TT4 и TT5,silent,,False
+heat_substation,E6,перепутаны каналы TT5 и PT1,silent,,False
+heat_substation,E6,перепутаны каналы PT1 и PT2,silent,,False
+heat_substation,E6,перепутаны каналы PT2 и PT3,silent,,False
+heat_substation,E6,перепутаны каналы PT3 и TE1,silent,,False
+heat_substation,E6,перепутаны каналы TE1 и FT1,silent,,False
+heat_substation,E7,DO1.0 заменён на DO1.8,fatal,S3,False
+heat_substation,E7,AO1.0 заменён на AO1.4,fatal,S3,False
+heat_substation,E7,DI1.0 заменён на DI1.16,fatal,S3,False
+heat_substation,E7,DO1.1 заменён на DO1.8,fatal,S3,False
+heat_substation,E7,AO1.1 заменён на AO1.4,fatal,S3,False
+heat_substation,E7,DI1.1 заменён на DI1.16,fatal,S3,False
+heat_substation,E7,DO1.2 заменён на DO1.8,fatal,S3,False
+heat_substation,E7,DI1.2 заменён на DI1.16,fatal,S3,False
+heat_substation,E7,DI1.3 заменён на DI1.16,fatal,S3,False
+heat_substation,E7,DO1.3 заменён на DO1.8,fatal,S3,False
+heat_substation,E7,DI1.4 заменён на DI1.16,fatal,S3,False
+heat_substation,E7,DI1.5 заменён на DI1.16,fatal,S3,False
+heat_substation,E7,AO1.2 заменён на AO1.4,fatal,S3,False
+heat_substation,E7,AO1.3 заменён на AO1.4,fatal,S3,False
+heat_substation,E7,DO1.4 заменён на DO1.8,fatal,S3,False
+heat_substation,E7,AI1.0 заменён на AI1.8,fatal,S3,False
+heat_substation,E7,AI1.1 заменён на AI1.8,fatal,S3,False
+heat_substation,E7,AI1.2 заменён на AI1.8,fatal,S3,False
+heat_substation,E7,AI1.3 заменён на AI1.8,fatal,S3,False
+heat_substation,E7,AI1.4 заменён на AI1.8,fatal,S3,False
+heat_substation,E7,AI1.5 заменён на AI1.8,fatal,S3,False
+heat_substation,E7,AI1.6 заменён на AI1.8,fatal,S3,False
+heat_substation,E7,AI1.7 заменён на AI1.8,fatal,S3,False
+heat_substation,E7,AI2.0 заменён на AI2.4,fatal,S3,False
+heat_substation,E7,AI2.1 заменён на AI2.4,fatal,S3,False
+heat_substation,E7,DI1.6 заменён на DI1.16,fatal,S3,False
+heat_substation,E7,DI1.7 заменён на DI1.16,fatal,S3,False
+heat_substation,E7,DI1.8 заменён на DI1.16,fatal,S3,False
+heat_substation,E8,U1: класс VFD с опечаткой,fatal,S4,False
+heat_substation,E8,M1: класс Motor с опечаткой,fatal,S4,False
+heat_substation,E8,U2: класс VFD с опечаткой,fatal,S4,False
+heat_substation,E8,M2: класс Motor с опечаткой,fatal,S4,False
+heat_substation,E8,KM3: класс Contactor с опечаткой,fatal,S4,False
+heat_substation,E8,KK3: класс ThermalRelay с опечаткой,fatal,S4,False
+heat_substation,E8,M3: класс Motor с опечаткой,fatal,S4,False
+heat_substation,E8,YV1: класс Solenoid с опечаткой,fatal,S4,False
+heat_substation,E8,XV1: класс Valve с опечаткой,fatal,S4,False
+heat_substation,E8,SQ1: класс LimitSwitch с опечаткой,fatal,S4,False
+heat_substation,E8,SQ2: класс LimitSwitch с опечаткой,fatal,S4,False
+heat_substation,E8,TV1: класс AnalogActuator с опечаткой,fatal,S4,False
+heat_substation,E8,TV2: класс AnalogActuator с опечаткой,fatal,S4,False
+heat_substation,E8,HL1: класс Lamp с опечаткой,fatal,S4,False
+heat_substation,E8,TT1: класс AnalogSensor с опечаткой,fatal,S4,False
+heat_substation,E8,TT2: класс AnalogSensor с опечаткой,fatal,S4,False
+heat_substation,E8,TT3: класс AnalogSensor с опечаткой,fatal,S4,False
+heat_substation,E8,TT4: класс AnalogSensor с опечаткой,fatal,S4,False
+heat_substation,E8,TT5: класс AnalogSensor с опечаткой,fatal,S4,False
+heat_substation,E8,PT1: класс AnalogSensor с опечаткой,fatal,S4,False
+heat_substation,E8,PT2: класс AnalogSensor с опечаткой,fatal,S4,False
+heat_substation,E8,PT3: класс AnalogSensor с опечаткой,fatal,S4,False
+heat_substation,E8,TE1: класс AnalogSensor с опечаткой,fatal,S4,False
+heat_substation,E8,FT1: класс AnalogSensor с опечаткой,fatal,S4,False
+heat_substation,E8,PS1: класс PressureSwitch с опечаткой,fatal,S4,False
+heat_substation,E8,LS1: класс LevelSwitch с опечаткой,fatal,S4,False
+heat_substation,E8,SQ3: класс LimitSwitch с опечаткой,fatal,S4,False
+heat_substation,E9,U1: устройство описано дважды,fatal,S2,False
+heat_substation,E9,M1: устройство описано дважды,fatal,S2,False
+heat_substation,E9,U2: устройство описано дважды,fatal,S2,False
+heat_substation,E9,M2: устройство описано дважды,fatal,S2,False
+heat_substation,E9,KM3: устройство описано дважды,fatal,S2,False
+heat_substation,E9,KK3: устройство описано дважды,fatal,S2,False
+heat_substation,E9,M3: устройство описано дважды,fatal,S2,False
+heat_substation,E9,YV1: устройство описано дважды,fatal,S2,False
+heat_substation,E9,XV1: устройство описано дважды,fatal,S2,False
+heat_substation,E9,SQ1: устройство описано дважды,fatal,S2,False
+heat_substation,E9,SQ2: устройство описано дважды,fatal,S2,False
+heat_substation,E9,TV1: устройство описано дважды,fatal,S2,False
+heat_substation,E9,TV2: устройство описано дважды,fatal,S2,False
+heat_substation,E9,HL1: устройство описано дважды,fatal,S2,False
+heat_substation,E9,TT1: устройство описано дважды,fatal,S2,False
+heat_substation,E9,TT2: устройство описано дважды,fatal,S2,False
+heat_substation,E9,TT3: устройство описано дважды,fatal,S2,False
+heat_substation,E9,TT4: устройство описано дважды,fatal,S2,False
+heat_substation,E9,TT5: устройство описано дважды,fatal,S2,False
+heat_substation,E9,PT1: устройство описано дважды,fatal,S2,False
+heat_substation,E9,PT2: устройство описано дважды,fatal,S2,False
+heat_substation,E9,PT3: устройство описано дважды,fatal,S2,False
+heat_substation,E9,TE1: устройство описано дважды,fatal,S2,False
+heat_substation,E9,FT1: устройство описано дважды,fatal,S2,False
+heat_substation,E9,PS1: устройство описано дважды,fatal,S2,False
+heat_substation,E9,LS1: устройство описано дважды,fatal,S2,False
+heat_substation,E9,SQ3: устройство описано дважды,fatal,S2,False
+mixing_unit,E1,SQ11: дискретный датчик на выход DO1.11,error,R1,False
+mixing_unit,E1,SQ11: дискретный датчик на аналоговый вход AI1.3,error,R1,False
+mixing_unit,E1,SQ11: направление связи обращено,error,R1,False
+mixing_unit,E1,SQ12: дискретный датчик на выход DO1.11,error,R1,False
+mixing_unit,E1,SQ12: дискретный датчик на аналоговый вход AI1.3,error,R1,False
+mixing_unit,E1,SQ12: направление связи обращено,error,R1,False
+mixing_unit,E1,SQ21: дискретный датчик на выход DO1.11,error,R1,False
+mixing_unit,E1,SQ21: дискретный датчик на аналоговый вход AI1.3,error,R1,False
+mixing_unit,E1,SQ21: направление связи обращено,error,R1,False
+mixing_unit,E1,SQ22: дискретный датчик на выход DO1.11,error,R1,False
+mixing_unit,E1,SQ22: дискретный датчик на аналоговый вход AI1.3,error,R1,False
+mixing_unit,E1,SQ22: направление связи обращено,error,R1,False
+mixing_unit,E1,SQ31: дискретный датчик на выход DO1.11,error,R1,False
+mixing_unit,E1,SQ31: дискретный датчик на аналоговый вход AI1.3,error,R1,False
+mixing_unit,E1,SQ31: направление связи обращено,error,R1,False
+mixing_unit,E1,SQ32: дискретный датчик на выход DO1.11,error,R1,False
+mixing_unit,E1,SQ32: дискретный датчик на аналоговый вход AI1.3,error,R1,False
+mixing_unit,E1,SQ32: направление связи обращено,error,R1,False
+mixing_unit,E1,LSH1: дискретный датчик на выход DO1.11,error,R1,False
+mixing_unit,E1,LSH1: дискретный датчик на аналоговый вход AI1.3,error,R1,False
+mixing_unit,E1,LSH1: направление связи обращено,error,R1,False
+mixing_unit,E1,LSL1: дискретный датчик на выход DO1.11,error,R1,False
+mixing_unit,E1,LSL1: дискретный датчик на аналоговый вход AI1.3,error,R1,False
+mixing_unit,E1,LSL1: направление связи обращено,error,R1,False
+mixing_unit,E1,LSHH1: дискретный датчик на выход DO1.11,error,R1,False
+mixing_unit,E1,LSHH1: дискретный датчик на аналоговый вход AI1.3,error,R1,False
+mixing_unit,E1,LSHH1: направление связи обращено,error,R1,False
+mixing_unit,E1,SB1: дискретный датчик на выход DO1.11,error,R1,False
+mixing_unit,E1,SB1: дискретный датчик на аналоговый вход AI1.3,error,R1,False
+mixing_unit,E1,SB1: направление связи обращено,error,R1,False
+mixing_unit,E1,SB2: дискретный датчик на выход DO1.11,error,R1,False
+mixing_unit,E1,SB2: дискретный датчик на аналоговый вход AI1.3,error,R1,False
+mixing_unit,E1,SB2: направление связи обращено,error,R1,False
+mixing_unit,E1,SB3: дискретный датчик на выход DO1.11,error,R1,False
+mixing_unit,E1,SB3: дискретный датчик на аналоговый вход AI1.3,error,R1,False
+mixing_unit,E1,SB3: направление связи обращено,error,R1,False
+mixing_unit,E1,LT1: аналоговый датчик на дискретный вход DI2.4,error,R1,False
+mixing_unit,E1,LT1: сигнал 0–10 В на входе 4–20 мА,error,R1,False
+mixing_unit,E1,TT1: аналоговый датчик на дискретный вход DI2.4,error,R1,False
+mixing_unit,E1,TT1: сигнал 0–10 В на входе 4–20 мА,error,R1,False
+mixing_unit,E1,WT1: аналоговый датчик на дискретный вход DI2.4,error,R1,False
+mixing_unit,E1,WT1: сигнал 0–10 В на входе 4–20 мА,error,R1,False
+mixing_unit,E1,DO1.0 -> KM1: выход соединён связью drives,error,R1,False
+mixing_unit,E1,DO1.1 -> KM2: выход соединён связью drives,error,R1,False
+mixing_unit,E1,DO1.2 -> KM3: выход соединён связью drives,error,R1,False
+mixing_unit,E1,KM1 -> DI1.0: обратная связь заведена как сигнал датчика,error,R1,False
+mixing_unit,E1,KM2 -> DI1.1: обратная связь заведена как сигнал датчика,error,R1,False
+mixing_unit,E1,KM3 -> DI1.2: обратная связь заведена как сигнал датчика,error,R1,False
+mixing_unit,E1,KK1 -> DI1.3: обратная связь заведена как сигнал датчика,error,R1,False
+mixing_unit,E1,DO1.3 -> U1: выход соединён связью drives,error,R1,False
+mixing_unit,E1,U1: аналоговое задание с дискретного выхода DO1.11,unrecognized,,False
+mixing_unit,E1,U1 -> DI1.4: обратная связь заведена как сигнал датчика,error,R1,False
+mixing_unit,E1,DO1.4 -> X3:1: выход соединён связью drives,error,R1,False
+mixing_unit,E1,KM4 -> X3:2: обратная связь заведена как сигнал датчика,error,R1,False
+mixing_unit,E1,KK3 -> X3:3: обратная связь заведена как сигнал датчика,error,R1,False
+mixing_unit,E1,DO1.5 -> YV1: выход соединён связью drives,error,R1,False
+mixing_unit,E1,DO1.6 -> YV2: выход соединён связью drives,error,R1,False
+mixing_unit,E1,DO1.7 -> YV3: выход соединён связью drives,error,R1,False
+mixing_unit,E1,TV1: аналоговое задание с дискретного выхода DO1.11,error,R1,False
+mixing_unit,E1,DO1.8 -> KM5: выход соединён связью drives,error,R1,False
+mixing_unit,E1,KM5 -> DI2.0: обратная связь заведена как сигнал датчика,error,R1,False
+mixing_unit,E1,DO1.9 -> HL1: выход соединён связью drives,error,R1,False
+mixing_unit,E1,DO1.10 -> HL2: выход соединён связью drives,error,R1,False
+mixing_unit,E2,SQ11: подключён к занятому каналу DI1.0,error,R2,False
+mixing_unit,E2,SQ12: подключён к занятому каналу DI1.0,error,R2,False
+mixing_unit,E2,SQ21: подключён к занятому каналу DI1.0,error,R2,False
+mixing_unit,E2,SQ22: подключён к занятому каналу DI1.0,error,R2,False
+mixing_unit,E2,SQ31: подключён к занятому каналу DI1.0,error,R2,False
+mixing_unit,E2,SQ32: подключён к занятому каналу DI1.0,error,R2,False
+mixing_unit,E2,LSH1: подключён к занятому каналу DI1.0,error,R2,False
+mixing_unit,E2,LSL1: подключён к занятому каналу DI1.0,error,R2,False
+mixing_unit,E2,LSHH1: подключён к занятому каналу DI1.0,error,R2,False
+mixing_unit,E2,SB1: подключён к занятому каналу DI1.0,error,R2,False
+mixing_unit,E2,SB2: подключён к занятому каналу DI1.0,error,R2,False
+mixing_unit,E2,SB3: подключён к занятому каналу DI1.0,error,R2,False
+mixing_unit,E2,LT1: подключён к занятому каналу AI1.1,error,R2,False
+mixing_unit,E2,TT1: подключён к занятому каналу AI1.0,error,R2,False
+mixing_unit,E2,WT1: подключён к занятому каналу AI1.0,error,R2,False
+mixing_unit,E2,модуль DI2: начальный адрес 0 пересекается с DI1,error,R3,False
+mixing_unit,E2,модуль DI2: начальный адрес 1 пересекается с DI1,error,R3,False
+mixing_unit,E2,модуль DI1: начальный адрес 2 пересекается с DI2,error,R3,False
+mixing_unit,E3,удалена связь DO1.0 -> KM1,unrecognized,,False
+mixing_unit,E3,удалена связь DO1.1 -> KM2,unrecognized,,False
+mixing_unit,E3,удалена связь DO1.2 -> KM3,unrecognized,,False
+mixing_unit,E3,удалена связь KM1 -> KK1,unrecognized,,False
+mixing_unit,E3,удалена связь KK1 -> M1,unrecognized,,False
+mixing_unit,E3,удалена связь KM2 -> M1,unrecognized,,False
+mixing_unit,E3,удалена связь KM3 -> M1,unrecognized,,False
+mixing_unit,E3,удалена связь KM1 -> DI1.0,unrecognized,,False
+mixing_unit,E3,удалена связь KM2 -> DI1.1,unrecognized,,False
+mixing_unit,E3,удалена связь KM3 -> DI1.2,unrecognized,,False
+mixing_unit,E3,удалена связь KK1 -> DI1.3,unrecognized,,False
+mixing_unit,E3,удалена связь DO1.3 -> U1,unrecognized,,False
+mixing_unit,E3,удалена связь AO1.0 -> U1,unrecognized,,False
+mixing_unit,E3,удалена связь U1 -> M2,error,R4,False
+mixing_unit,E3,удалена связь U1 -> DI1.4,unrecognized,,False
+mixing_unit,E3,удалена связь DO1.4 -> X3:1,unrecognized,,False
+mixing_unit,E3,удалена связь X3:1 -> K3,unrecognized,,False
+mixing_unit,E3,удалена связь K3 -> KM4,unrecognized,,False
+mixing_unit,E3,удалена связь KM4 -> KK3,unrecognized,,False
+mixing_unit,E3,удалена связь KK3 -> M3,error,R4,False
+mixing_unit,E3,удалена связь KM4 -> X3:2,unrecognized,,False
+mixing_unit,E3,удалена связь X3:2 -> DI1.5,unrecognized,,False
+mixing_unit,E3,удалена связь KK3 -> X3:3,unrecognized,,False
+mixing_unit,E3,удалена связь X3:3 -> DI1.6,unrecognized,,False
+mixing_unit,E3,удалена связь DO1.5 -> YV1,unrecognized,,False
+mixing_unit,E3,удалена связь YV1 -> XV1,unrecognized,,False
+mixing_unit,E3,удалена связь XV1 -> SQ11,unrecognized,,False
+mixing_unit,E3,удалена связь XV1 -> SQ12,unrecognized,,False
+mixing_unit,E3,удалена связь SQ11 -> DI1.7,unrecognized,,False
+mixing_unit,E3,удалена связь SQ12 -> DI1.8,unrecognized,,False
+mixing_unit,E3,удалена связь DO1.6 -> YV2,unrecognized,,False
+mixing_unit,E3,удалена связь YV2 -> XV2,unrecognized,,False
+mixing_unit,E3,удалена связь XV2 -> SQ21,unrecognized,,False
+mixing_unit,E3,удалена связь XV2 -> SQ22,unrecognized,,False
+mixing_unit,E3,удалена связь SQ21 -> DI1.9,unrecognized,,False
+mixing_unit,E3,удалена связь SQ22 -> DI1.10,unrecognized,,False
+mixing_unit,E3,удалена связь DO1.7 -> YV3,unrecognized,,False
+mixing_unit,E3,удалена связь YV3 -> XV3,unrecognized,,False
+mixing_unit,E3,удалена связь XV3 -> SQ31,unrecognized,,False
+mixing_unit,E3,удалена связь XV3 -> SQ32,unrecognized,,False
+mixing_unit,E3,удалена связь SQ31 -> DI1.11,unrecognized,,False
+mixing_unit,E3,удалена связь SQ32 -> DI1.12,unrecognized,,False
+mixing_unit,E3,удалена связь AO1.1 -> TV1,error,R4,False
+mixing_unit,E3,удалена связь DO1.8 -> KM5,silent,,True
+mixing_unit,E3,удалена связь KM5 -> M4,error,R4,True
+mixing_unit,E3,удалена связь KM5 -> DI2.0,silent,,True
+mixing_unit,E3,удалена связь DO1.9 -> HL1,error,R4,False
+mixing_unit,E3,удалена связь DO1.10 -> HL2,error,R4,False
+mixing_unit,E3,удалена связь LT1 -> AI1.0,error,R4,False
+mixing_unit,E3,удалена связь TT1 -> AI1.1,error,R4,False
+mixing_unit,E3,удалена связь WT1 -> AI1.2,error,R4,False
+mixing_unit,E3,удалена связь LSH1 -> DI1.13,error,R4,False
+mixing_unit,E3,удалена связь LSL1 -> DI1.14,error,R4,False
+mixing_unit,E3,удалена связь LSHH1 -> DI1.15,error,R4,False
+mixing_unit,E3,удалена связь SB1 -> DI2.1,error,R4,False
+mixing_unit,E3,удалена связь SB2 -> DI2.2,error,R4,False
+mixing_unit,E3,удалена связь SB3 -> DI2.3,error,R4,False
+mixing_unit,E4,LT1: не задан range_lo,error,R5,False
+mixing_unit,E4,LT1: не задан range_hi,error,R5,False
+mixing_unit,E4,TT1: не задан range_lo,error,R5,False
+mixing_unit,E4,TT1: не задан range_hi,error,R5,False
+mixing_unit,E4,WT1: не задан range_lo,error,R5,False
+mixing_unit,E4,WT1: не задан range_hi,error,R5,False
+mixing_unit,E5,KM1 -> DI1.0: контакт NO заменён,silent,,False
+mixing_unit,E5,KM2 -> DI1.1: контакт NO заменён,silent,,False
+mixing_unit,E5,KM3 -> DI1.2: контакт NO заменён,silent,,False
+mixing_unit,E5,KK1 -> DI1.3: контакт NC заменён,silent,,False
+mixing_unit,E5,U1 -> DI1.4: контакт NC заменён,silent,,False
+mixing_unit,E5,KM4 -> X3:2: контакт NO заменён,silent,,False
+mixing_unit,E5,KK3 -> X3:3: контакт NC заменён,silent,,False
+mixing_unit,E5,KM5 -> DI2.0: контакт NO заменён,silent,,False
+mixing_unit,E5,SQ11: контакт NO заменён,silent,,False
+mixing_unit,E5,SQ12: контакт NC заменён,silent,,False
+mixing_unit,E5,SQ21: контакт NO заменён,silent,,False
+mixing_unit,E5,SQ22: контакт NC заменён,silent,,False
+mixing_unit,E5,SQ31: контакт NO заменён,silent,,False
+mixing_unit,E5,SQ32: контакт NO заменён,silent,,False
+mixing_unit,E5,LSH1: контакт NO заменён,silent,,False
+mixing_unit,E5,LSL1: контакт NC заменён,silent,,False
+mixing_unit,E5,LSHH1: контакт NC заменён,silent,,False
+mixing_unit,E5,SB1: контакт NC заменён,silent,,False
+mixing_unit,E5,SB2: контакт NO заменён,silent,,False
+mixing_unit,E5,SB3: контакт NC заменён,silent,,False
+mixing_unit,E6,перепутаны каналы SQ11 и SQ12,silent,,False
+mixing_unit,E6,перепутаны каналы SQ12 и SQ21,silent,,False
+mixing_unit,E6,перепутаны каналы SQ21 и SQ22,silent,,False
+mixing_unit,E6,перепутаны каналы SQ22 и SQ31,silent,,False
+mixing_unit,E6,перепутаны каналы SQ31 и SQ32,silent,,False
+mixing_unit,E6,перепутаны каналы SQ32 и LSH1,silent,,False
+mixing_unit,E6,перепутаны каналы LSH1 и LSL1,silent,,False
+mixing_unit,E6,перепутаны каналы LSL1 и LSHH1,silent,,False
+mixing_unit,E6,перепутаны каналы LSHH1 и SB1,silent,,False
+mixing_unit,E6,перепутаны каналы SB1 и SB2,silent,,False
+mixing_unit,E6,перепутаны каналы SB2 и SB3,silent,,False
+mixing_unit,E6,перепутаны каналы LT1 и TT1,silent,,False
+mixing_unit,E6,перепутаны каналы TT1 и WT1,silent,,False
+mixing_unit,E7,DO1.0 заменён на DO1.16,fatal,S3,False
+mixing_unit,E7,DO1.1 заменён на DO1.16,fatal,S3,False
+mixing_unit,E7,DO1.2 заменён на DO1.16,fatal,S3,False
+mixing_unit,E7,DI1.0 заменён на DI1.16,fatal,S3,False
+mixing_unit,E7,DI1.1 заменён на DI1.16,fatal,S3,False
+mixing_unit,E7,DI1.2 заменён на DI1.16,fatal,S3,False
+mixing_unit,E7,DI1.3 заменён на DI1.16,fatal,S3,False
+mixing_unit,E7,DO1.3 заменён на DO1.16,fatal,S3,False
+mixing_unit,E7,AO1.0 заменён на AO1.2,fatal,S3,False
+mixing_unit,E7,DI1.4 заменён на DI1.16,fatal,S3,False
+mixing_unit,E7,DO1.4 заменён на DO1.16,fatal,S3,False
+mixing_unit,E7,DI1.5 заменён на DI1.16,fatal,S3,False
+mixing_unit,E7,DI1.6 заменён на DI1.16,fatal,S3,False
+mixing_unit,E7,DO1.5 заменён на DO1.16,fatal,S3,False
+mixing_unit,E7,DI1.7 заменён на DI1.16,fatal,S3,False
+mixing_unit,E7,DI1.8 заменён на DI1.16,fatal,S3,False
+mixing_unit,E7,DO1.6 заменён на DO1.16,fatal,S3,False
+mixing_unit,E7,DI1.9 заменён на DI1.16,fatal,S3,False
+mixing_unit,E7,DI1.10 заменён на DI1.16,fatal,S3,False
+mixing_unit,E7,DO1.7 заменён на DO1.16,fatal,S3,False
+mixing_unit,E7,DI1.11 заменён на DI1.16,fatal,S3,False
+mixing_unit,E7,DI1.12 заменён на DI1.16,fatal,S3,False
+mixing_unit,E7,AO1.1 заменён на AO1.2,fatal,S3,False
+mixing_unit,E7,DO1.8 заменён на DO1.16,fatal,S3,False
+mixing_unit,E7,DI2.0 заменён на DI2.8,fatal,S3,False
+mixing_unit,E7,DO1.9 заменён на DO1.16,fatal,S3,False
+mixing_unit,E7,DO1.10 заменён на DO1.16,fatal,S3,False
+mixing_unit,E7,AI1.0 заменён на AI1.4,fatal,S3,False
+mixing_unit,E7,AI1.1 заменён на AI1.4,fatal,S3,False
+mixing_unit,E7,AI1.2 заменён на AI1.4,fatal,S3,False
+mixing_unit,E7,DI1.13 заменён на DI1.16,fatal,S3,False
+mixing_unit,E7,DI1.14 заменён на DI1.16,fatal,S3,False
+mixing_unit,E7,DI1.15 заменён на DI1.16,fatal,S3,False
+mixing_unit,E7,DI2.1 заменён на DI2.8,fatal,S3,False
+mixing_unit,E7,DI2.2 заменён на DI2.8,fatal,S3,False
+mixing_unit,E7,DI2.3 заменён на DI2.8,fatal,S3,False
+mixing_unit,E8,KM1: класс Contactor с опечаткой,fatal,S4,False
+mixing_unit,E8,KM2: класс Contactor с опечаткой,fatal,S4,False
+mixing_unit,E8,KM3: класс Contactor с опечаткой,fatal,S4,False
+mixing_unit,E8,KK1: класс ThermalRelay с опечаткой,fatal,S4,False
+mixing_unit,E8,M1: класс Motor с опечаткой,fatal,S4,False
+mixing_unit,E8,U1: класс VFD с опечаткой,fatal,S4,False
+mixing_unit,E8,M2: класс Motor с опечаткой,fatal,S4,False
+mixing_unit,E8,K3: класс Relay с опечаткой,fatal,S4,False
+mixing_unit,E8,KM4: класс Contactor с опечаткой,fatal,S4,False
+mixing_unit,E8,KK3: класс ThermalRelay с опечаткой,fatal,S4,False
+mixing_unit,E8,M3: класс Motor с опечаткой,fatal,S4,False
+mixing_unit,E8,YV1: класс Solenoid с опечаткой,fatal,S4,False
+mixing_unit,E8,XV1: класс Valve с опечаткой,fatal,S4,False
+mixing_unit,E8,SQ11: класс LimitSwitch с опечаткой,fatal,S4,False
+mixing_unit,E8,SQ12: класс LimitSwitch с опечаткой,fatal,S4,False
+mixing_unit,E8,YV2: класс Solenoid с опечаткой,fatal,S4,False
+mixing_unit,E8,XV2: класс Valve с опечаткой,fatal,S4,False
+mixing_unit,E8,SQ21: класс LimitSwitch с опечаткой,fatal,S4,False
+mixing_unit,E8,SQ22: класс LimitSwitch с опечаткой,fatal,S4,False
+mixing_unit,E8,YV3: класс Solenoid с опечаткой,fatal,S4,False
+mixing_unit,E8,XV3: класс Valve с опечаткой,fatal,S4,False
+mixing_unit,E8,SQ31: класс LimitSwitch с опечаткой,fatal,S4,False
+mixing_unit,E8,SQ32: класс LimitSwitch с опечаткой,fatal,S4,False
+mixing_unit,E8,TV1: класс AnalogActuator с опечаткой,fatal,S4,False
+mixing_unit,E8,KM5: класс Contactor с опечаткой,fatal,S4,False
+mixing_unit,E8,M4: класс Motor с опечаткой,fatal,S4,False
+mixing_unit,E8,HL1: класс Lamp с опечаткой,fatal,S4,False
+mixing_unit,E8,HL2: класс Lamp с опечаткой,fatal,S4,False
+mixing_unit,E8,LT1: класс AnalogSensor с опечаткой,fatal,S4,False
+mixing_unit,E8,TT1: класс AnalogSensor с опечаткой,fatal,S4,False
+mixing_unit,E8,WT1: класс AnalogSensor с опечаткой,fatal,S4,False
+mixing_unit,E8,LSH1: класс LevelSwitch с опечаткой,fatal,S4,False
+mixing_unit,E8,LSL1: класс LevelSwitch с опечаткой,fatal,S4,False
+mixing_unit,E8,LSHH1: класс LevelSwitch с опечаткой,fatal,S4,False
+mixing_unit,E8,SB1: класс PushButton с опечаткой,fatal,S4,False
+mixing_unit,E8,SB2: класс PushButton с опечаткой,fatal,S4,False
+mixing_unit,E8,SB3: класс PushButton с опечаткой,fatal,S4,False
+mixing_unit,E8,X3:1: класс Terminal с опечаткой,fatal,S4,False
+mixing_unit,E8,X3:2: класс Terminal с опечаткой,fatal,S4,False
+mixing_unit,E8,X3:3: класс Terminal с опечаткой,fatal,S4,False
+mixing_unit,E9,KM1: устройство описано дважды,fatal,S2,False
+mixing_unit,E9,KM2: устройство описано дважды,fatal,S2,False
+mixing_unit,E9,KM3: устройство описано дважды,fatal,S2,False
+mixing_unit,E9,KK1: устройство описано дважды,fatal,S2,False
+mixing_unit,E9,M1: устройство описано дважды,fatal,S2,False
+mixing_unit,E9,U1: устройство описано дважды,fatal,S2,False
+mixing_unit,E9,M2: устройство описано дважды,fatal,S2,False
+mixing_unit,E9,K3: устройство описано дважды,fatal,S2,False
+mixing_unit,E9,KM4: устройство описано дважды,fatal,S2,False
+mixing_unit,E9,KK3: устройство описано дважды,fatal,S2,False
+mixing_unit,E9,M3: устройство описано дважды,fatal,S2,False
+mixing_unit,E9,YV1: устройство описано дважды,fatal,S2,False
+mixing_unit,E9,XV1: устройство описано дважды,fatal,S2,False
+mixing_unit,E9,SQ11: устройство описано дважды,fatal,S2,False
+mixing_unit,E9,SQ12: устройство описано дважды,fatal,S2,False
+mixing_unit,E9,YV2: устройство описано дважды,fatal,S2,False
+mixing_unit,E9,XV2: устройство описано дважды,fatal,S2,False
+mixing_unit,E9,SQ21: устройство описано дважды,fatal,S2,False
+mixing_unit,E9,SQ22: устройство описано дважды,fatal,S2,False
+mixing_unit,E9,YV3: устройство описано дважды,fatal,S2,False
+mixing_unit,E9,XV3: устройство описано дважды,fatal,S2,False
+mixing_unit,E9,SQ31: устройство описано дважды,fatal,S2,False
+mixing_unit,E9,SQ32: устройство описано дважды,fatal,S2,False
+mixing_unit,E9,TV1: устройство описано дважды,fatal,S2,False
+mixing_unit,E9,KM5: устройство описано дважды,fatal,S2,False
+mixing_unit,E9,M4: устройство описано дважды,fatal,S2,False
+mixing_unit,E9,HL1: устройство описано дважды,fatal,S2,False
+mixing_unit,E9,HL2: устройство описано дважды,fatal,S2,False
+mixing_unit,E9,LT1: устройство описано дважды,fatal,S2,False
+mixing_unit,E9,TT1: устройство описано дважды,fatal,S2,False
+mixing_unit,E9,WT1: устройство описано дважды,fatal,S2,False
+mixing_unit,E9,LSH1: устройство описано дважды,fatal,S2,False
+mixing_unit,E9,LSL1: устройство описано дважды,fatal,S2,False
+mixing_unit,E9,LSHH1: устройство описано дважды,fatal,S2,False
+mixing_unit,E9,SB1: устройство описано дважды,fatal,S2,False
+mixing_unit,E9,SB2: устройство описано дважды,fatal,S2,False
+mixing_unit,E9,SB3: устройство описано дважды,fatal,S2,False
+mixing_unit,E9,X3:1: устройство описано дважды,fatal,S2,False
+mixing_unit,E9,X3:2: устройство описано дважды,fatal,S2,False
+mixing_unit,E9,X3:3: устройство описано дважды,fatal,S2,False

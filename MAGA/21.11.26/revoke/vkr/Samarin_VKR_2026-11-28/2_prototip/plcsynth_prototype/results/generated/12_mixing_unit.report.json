@@ -1,0 +1,734 @@
+{
+  "ok": true,
+  "scheme": "mixing_unit",
+  "title": "Установка приготовления раствора: мешалка «звезда — треугольник», дозирующий насос с ЧП, клапаны",
+  "stats": {
+    "devices": 37,
+    "terminals_contracted": 3,
+    "channels_occupied": 36,
+    "groups": 19,
+    "groups_recognized": 15,
+    "groups_unrecognized": 4,
+    "devices_recognized": 28,
+    "channels_recognized": 25,
+    "channel_coverage": 0.6944,
+    "device_coverage": 0.7568,
+    "channels_lost": [],
+    "variables_io": 36,
+    "variables_cmd": 14,
+    "check_errors": 0
+  },
+  "instances": [
+    {
+      "name": "LT1",
+      "fb": "FB_AnalogInput",
+      "pattern": "analog_input",
+      "pattern_no": 4,
+      "variant": "датчик -> AI",
+      "group": 1,
+      "devices": [
+        "LT1"
+      ],
+      "channels": [
+        "AI1.0"
+      ],
+      "io": [
+        {
+          "address": "%IW0",
+          "port": "Raw",
+          "invert": false
+        }
+      ],
+      "params": {
+        "RawLo": {
+          "literal": "0",
+          "source": "AI-модуль.raw_lo, по умолчанию 0"
+        },
+        "RawHi": {
+          "literal": "27648",
+          "source": "AI-модуль.raw_hi, по умолчанию 27648"
+        },
+        "EngLo": {
+          "literal": "0.0",
+          "source": "датчик.range_lo (обязательно)"
+        },
+        "EngHi": {
+          "literal": "3.0",
+          "source": "датчик.range_hi (обязательно)"
+        },
+        "RawFaultLo": {
+          "literal": "-691",
+          "source": "уровень 3,6 мА по NAMUR NE 43"
+        },
+        "RawFaultHi": {
+          "literal": "29376",
+          "source": "уровень 21 мА по NAMUR NE 43"
+        }
+      }
+    },
+    {
+      "name": "TT1",
+      "fb": "FB_AnalogInput",
+      "pattern": "analog_input",
+      "pattern_no": 4,
+      "variant": "датчик -> AI",
+      "group": 2,
+      "devices": [
+        "TT1"
+      ],
+      "channels": [
+        "AI1.1"
+      ],
+      "io": [
+        {
+          "address": "%IW1",
+          "port": "Raw",
+          "invert": false
+        }
+      ],
+      "params": {
+        "RawLo": {
+          "literal": "0",
+          "source": "AI-модуль.raw_lo, по умолчанию 0"
+        },
+        "RawHi": {
+          "literal": "27648",
+          "source": "AI-модуль.raw_hi, по умолчанию 27648"
+        },
+        "EngLo": {
+          "literal": "0.0",
+          "source": "датчик.range_lo (обязательно)"
+        },
+        "EngHi": {
+          "literal": "120.0",
+          "source": "датчик.range_hi (обязательно)"
+        },
+        "RawFaultLo": {
+          "literal": "-691",
+          "source": "уровень 3,6 мА по NAMUR NE 43"
+        },
+        "RawFaultHi": {
+          "literal": "29376",
+          "source": "уровень 21 мА по NAMUR NE 43"
+        }
+      }
+    },
+    {
+      "name": "WT1",
+      "fb": "FB_AnalogInput",
+      "pattern": "analog_input",
+      "pattern_no": 4,
+      "variant": "датчик -> AI",
+      "group": 3,
+      "devices": [
+        "WT1"
+      ],
+      "channels": [
+        "AI1.2"
+      ],
+      "io": [
+        {
+          "address": "%IW2",
+          "port": "Raw",
+          "invert": false
+        }
+      ],
+      "params": {
+        "RawLo": {
+          "literal": "0",
+          "source": "AI-модуль.raw_lo, по умолчанию 0"
+        },
+        "RawHi": {
+          "literal": "27648",
+          "source": "AI-модуль.raw_hi, по умолчанию 27648"
+        },
+        "EngLo": {
+          "literal": "0.0",
+          "source": "датчик.range_lo (обязательно)"
+        },
+        "EngHi": {
+          "literal": "2000.0",
+          "source": "датчик.range_hi (обязательно)"
+        },
+        "RawFaultLo": {
+          "literal": "-691",
+          "source": "уровень 3,6 мА по NAMUR NE 43"
+        },
+        "RawFaultHi": {
+          "literal": "29376",
+          "source": "уровень 21 мА по NAMUR NE 43"
+        }
+      }
+    },
+    {
+      "name": "M2",
+      "fb": "FB_VFD",
+      "pattern": "vfd",
+      "pattern_no": 2,
+      "variant": "ПЧ с аварийным контактом",
+      "group": 4,
+      "devices": [
+        "M2",
+        "U1"
+      ],
+      "channels": [
+        "AO1.0",
+        "DI1.4",
+        "DO1.3"
+      ],
+      "io": [
+        {
+          "address": "%QX0.3",
+          "port": "QRun",
+          "invert": false
+        },
+        {
+          "address": "%QW0",
+          "port": "SpeedRaw",
+          "invert": false
+        },
+        {
+          "address": "%IX0.4",
+          "port": "Fault",
+          "invert": true
+        }
+      ],
+      "params": {
+        "FreqMin": {
+          "literal": "5.0",
+          "source": "ПЧ.freq_min, по умолчанию 0 Гц"
+        },
+        "FreqMax": {
+          "literal": "50.0",
+          "source": "ПЧ.freq_max, по умолчанию 50 Гц"
+        },
+        "RawLo": {
+          "literal": "0",
+          "source": "AO-модуль.raw_lo, по умолчанию 0"
+        },
+        "RawHi": {
+          "literal": "27648",
+          "source": "AO-модуль.raw_hi, по умолчанию 27648"
+        }
+      }
+    },
+    {
+      "name": "TV1",
+      "fb": "FB_AnalogOutput",
+      "pattern": "analog_output",
+      "pattern_no": 5,
+      "variant": "AO -> исполнитель",
+      "group": 5,
+      "devices": [
+        "TV1"
+      ],
+      "channels": [
+        "AO1.1"
+      ],
+      "io": [
+        {
+          "address": "%QW1",
+          "port": "Raw",
+          "invert": false
+        }
+      ],
+      "params": {
+        "EngLo": {
+          "literal": "0.0",
+          "source": "исполнитель.range_lo, по умолчанию 0"
+        },
+        "EngHi": {
+          "literal": "100.0",
+          "source": "исполнитель.range_hi, по умолчанию 100"
+        },
+        "RawLo": {
+          "literal": "0",
+          "source": "AO-модуль.raw_lo, по умолчанию 0"
+        },
+        "RawHi": {
+          "literal": "27648",
+          "source": "AO-модуль.raw_hi, по умолчанию 27648"
+        }
+      }
+    },
+    {
+      "name": "M3",
+      "fb": "FB_MotorDirect",
+      "pattern": "motor_direct",
+      "pattern_no": 1,
+      "variant": "с промежуточным реле",
+      "group": 7,
+      "devices": [
+        "K3",
+        "KK3",
+        "KM4",
+        "M3"
+      ],
+      "channels": [
+        "DI1.5",
+        "DI1.6",
+        "DO1.4"
+      ],
+      "io": [
+        {
+          "address": "%QX0.4",
+          "port": "QRun",
+          "invert": false
+        },
+        {
+          "address": "%IX0.5",
+          "port": "RunFb",
+          "invert": false
+        },
+        {
+          "address": "%IX0.6",
+          "port": "Overload",
+          "invert": true
+        }
+      ],
+      "params": {
+        "FbTime": {
+          "literal": "T#2000ms",
+          "source": "контактор.feedback_timeout_ms, по умолчанию 2000 мс"
+        }
+      }
+    },
+    {
+      "name": "XV1",
+      "fb": "FB_Valve",
+      "pattern": "valve",
+      "pattern_no": 3,
+      "variant": "соленоид и два концевика",
+      "group": 8,
+      "devices": [
+        "SQ11",
+        "SQ12",
+        "XV1",
+        "YV1"
+      ],
+      "channels": [
+        "DI1.7",
+        "DI1.8",
+        "DO1.5"
+      ],
+      "io": [
+        {
+          "address": "%QX0.5",
+          "port": "QOpen",
+          "invert": false
+        },
+        {
+          "address": "%IX0.7",
+          "port": "FbOpen",
+          "invert": false
+        },
+        {
+          "address": "%IX1.0",
+          "port": "FbClosed",
+          "invert": true
+        }
+      ],
+      "params": {
+        "TravelTime": {
+          "literal": "T#5000ms",
+          "source": "клапан.travel_time_ms, по умолчанию 10000 мс"
+        }
+      }
+    },
+    {
+      "name": "XV2",
+      "fb": "FB_Valve",
+      "pattern": "valve",
+      "pattern_no": 3,
+      "variant": "соленоид и два концевика",
+      "group": 9,
+      "devices": [
+        "SQ21",
+        "SQ22",
+        "XV2",
+        "YV2"
+      ],
+      "channels": [
+        "DI1.9",
+        "DI1.10",
+        "DO1.6"
+      ],
+      "io": [
+        {
+          "address": "%QX0.6",
+          "port": "QOpen",
+          "invert": false
+        },
+        {
+          "address": "%IX1.1",
+          "port": "FbOpen",
+          "invert": false
+        },
+        {
+          "address": "%IX1.2",
+          "port": "FbClosed",
+          "invert": true
+        }
+      ],
+      "params": {
+        "TravelTime": {
+          "literal": "T#5000ms",
+          "source": "клапан.travel_time_ms, по умолчанию 10000 мс"
+        }
+      }
+    },
+    {
+      "name": "XV3",
+      "fb": "FB_Valve",
+      "pattern": "valve",
+      "pattern_no": 3,
+      "variant": "соленоид и два концевика",
+      "group": 10,
+      "devices": [
+        "SQ31",
+        "SQ32",
+        "XV3",
+        "YV3"
+      ],
+      "channels": [
+        "DI1.11",
+        "DI1.12",
+        "DO1.7"
+      ],
+      "io": [
+        {
+          "address": "%QX0.7",
+          "port": "QOpen",
+          "invert": false
+        },
+        {
+          "address": "%IX1.3",
+          "port": "FbOpen",
+          "invert": false
+        },
+        {
+          "address": "%IX1.4",
+          "port": "FbClosed",
+          "invert": false
+        }
+      ],
+      "params": {
+        "TravelTime": {
+          "literal": "T#8000ms",
+          "source": "клапан.travel_time_ms, по умолчанию 10000 мс"
+        }
+      }
+    },
+    {
+      "name": "LSH1",
+      "fb": "FB_DigitalInput",
+      "pattern": "digital_input",
+      "pattern_no": 6,
+      "variant": "датчик -> DI",
+      "group": 11,
+      "devices": [
+        "LSH1"
+      ],
+      "channels": [
+        "DI1.13"
+      ],
+      "io": [
+        {
+          "address": "%IX1.5",
+          "port": "RawIn",
+          "invert": false
+        }
+      ],
+      "params": {
+        "Invert": {
+          "literal": "FALSE",
+          "source": "контакт NC -> инверсия"
+        },
+        "FilterTime": {
+          "literal": "T#20ms",
+          "source": "датчик.filter_ms, по умолчанию 20 мс"
+        }
+      }
+    },
+    {
+      "name": "LSL1",
+      "fb": "FB_DigitalInput",
+      "pattern": "digital_input",
+      "pattern_no": 6,
+      "variant": "датчик -> DI",
+      "group": 12,
+      "devices": [
+        "LSL1"
+      ],
+      "channels": [
+        "DI1.14"
+      ],
+      "io": [
+        {
+          "address": "%IX1.6",
+          "port": "RawIn",
+          "invert": false
+        }
+      ],
+      "params": {
+        "Invert": {
+          "literal": "TRUE",
+          "source": "контакт NC -> инверсия"
+        },
+        "FilterTime": {
+          "literal": "T#500ms",
+          "source": "датчик.filter_ms, по умолчанию 20 мс"
+        }
+      }
+    },
+    {
+      "name": "LSHH1",
+      "fb": "FB_DigitalInput",
+      "pattern": "digital_input",
+      "pattern_no": 6,
+      "variant": "датчик -> DI",
+      "group": 13,
+      "devices": [
+        "LSHH1"
+      ],
+      "channels": [
+        "DI1.15"
+      ],
+      "io": [
+        {
+          "address": "%IX1.7",
+          "port": "RawIn",
+          "invert": false
+        }
+      ],
+      "params": {
+        "Invert": {
+          "literal": "TRUE",
+          "source": "контакт NC -> инверсия"
+        },
+        "FilterTime": {
+          "literal": "T#200ms",
+          "source": "датчик.filter_ms, по умолчанию 20 мс"
+        }
+      }
+    },
+    {
+      "name": "SB1",
+      "fb": "FB_DigitalInput",
+      "pattern": "digital_input",
+      "pattern_no": 6,
+      "variant": "датчик -> DI",
+      "group": 15,
+      "devices": [
+        "SB1"
+      ],
+      "channels": [
+        "DI2.1"
+      ],
+      "io": [
+        {
+          "address": "%IX2.1",
+          "port": "RawIn",
+          "invert": false
+        }
+      ],
+      "params": {
+        "Invert": {
+          "literal": "TRUE",
+          "source": "контакт NC -> инверсия"
+        },
+        "FilterTime": {
+          "literal": "T#20ms",
+          "source": "датчик.filter_ms, по умолчанию 20 мс"
+        }
+      }
+    },
+    {
+      "name": "SB2",
+      "fb": "FB_DigitalInput",
+      "pattern": "digital_input",
+      "pattern_no": 6,
+      "variant": "датчик -> DI",
+      "group": 16,
+      "devices": [
+        "SB2"
+      ],
+      "channels": [
+        "DI2.2"
+      ],
+      "io": [
+        {
+          "address": "%IX2.2",
+          "port": "RawIn",
+          "invert": false
+        }
+      ],
+      "params": {
+        "Invert": {
+          "literal": "FALSE",
+          "source": "контакт NC -> инверсия"
+        },
+        "FilterTime": {
+          "literal": "T#20ms",
+          "source": "датчик.filter_ms, по умолчанию 20 мс"
+        }
+      }
+    },
+    {
+      "name": "SB3",
+      "fb": "FB_DigitalInput",
+      "pattern": "digital_input",
+      "pattern_no": 6,
+      "variant": "датчик -> DI",
+      "group": 17,
+      "devices": [
+        "SB3"
+      ],
+      "channels": [
+        "DI2.3"
+      ],
+      "io": [
+        {
+          "address": "%IX2.3",
+          "port": "RawIn",
+          "invert": false
+        }
+      ],
+      "params": {
+        "Invert": {
+          "literal": "TRUE",
+          "source": "контакт NC -> инверсия"
+        },
+        "FilterTime": {
+          "literal": "T#20ms",
+          "source": "датчик.filter_ms, по умолчанию 20 мс"
+        }
+      }
+    }
+  ],
+  "unrecognized": [
+    {
+      "group": 6,
+      "reason": "нет подходящего шаблона",
+      "devices": [
+        "KK1",
+        "KM1",
+        "KM2",
+        "KM3",
+        "M1"
+      ],
+      "channels": [
+        "DI1.0",
+        "DI1.1",
+        "DI1.2",
+        "DI1.3",
+        "DO1.0",
+        "DO1.1",
+        "DO1.2"
+      ],
+      "variables": [
+        "KM1_DI",
+        "KM2_DI",
+        "KM3_DI",
+        "KK1_DI",
+        "KM1_DO",
+        "KM2_DO",
+        "KM3_DO"
+      ]
+    },
+    {
+      "group": 14,
+      "reason": "нет подходящего шаблона",
+      "devices": [
+        "KM5",
+        "M4"
+      ],
+      "channels": [
+        "DI2.0",
+        "DO1.8"
+      ],
+      "variables": [
+        "KM5_DI",
+        "KM5_DO"
+      ]
+    },
+    {
+      "group": 18,
+      "reason": "нет подходящего шаблона",
+      "devices": [
+        "HL1"
+      ],
+      "channels": [
+        "DO1.9"
+      ],
+      "variables": [
+        "HL1_DO"
+      ]
+    },
+    {
+      "group": 19,
+      "reason": "нет подходящего шаблона",
+      "devices": [
+        "HL2"
+      ],
+      "channels": [
+        "DO1.10"
+      ],
+      "variables": [
+        "HL2_DO"
+      ]
+    }
+  ],
+  "diagnostics": [
+    {
+      "level": "warning",
+      "code": "M1",
+      "message": "группа 6 не распознана (нет подходящего шаблона); для её каналов созданы только переменные",
+      "elements": [
+        "KK1",
+        "KM1",
+        "KM2",
+        "KM3",
+        "M1"
+      ]
+    },
+    {
+      "level": "warning",
+      "code": "M1",
+      "message": "группа 14 не распознана (нет подходящего шаблона); для её каналов созданы только переменные",
+      "elements": [
+        "KM5",
+        "M4"
+      ]
+    },
+    {
+      "level": "warning",
+      "code": "M1",
+      "message": "группа 18 не распознана (нет подходящего шаблона); для её каналов созданы только переменные",
+      "elements": [
+        "HL1"
+      ]
+    },
+    {
+      "level": "warning",
+      "code": "M1",
+      "message": "группа 19 не распознана (нет подходящего шаблона); для её каналов созданы только переменные",
+      "elements": [
+        "HL2"
+      ]
+    }
+  ],
+  "timings_ms": {
+    "load_validate": 6.087,
+    "build_graph": 0.419,
+    "normalize": 0.384,
+    "rules": 1.025,
+    "groups": 0.169,
+    "match": 2.964,
+    "ir": 1.331,
+    "codegen_st": 2.522,
+    "codegen_plcopen": 7.112,
+    "check": 5.735,
+    "total": 27.844
+  }
+}

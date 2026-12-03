@@ -1,0 +1,106 @@
+{
+  "ok": true,
+  "scheme": "reversing_motor",
+  "title": "Реверсивный двигатель и кнопка местного поста",
+  "stats": {
+    "devices": 5,
+    "terminals_contracted": 0,
+    "channels_occupied": 6,
+    "groups": 2,
+    "groups_recognized": 1,
+    "groups_unrecognized": 1,
+    "devices_recognized": 1,
+    "channels_recognized": 1,
+    "channel_coverage": 0.1667,
+    "device_coverage": 0.2,
+    "channels_lost": [],
+    "variables_io": 6,
+    "variables_cmd": 0,
+    "check_errors": 0
+  },
+  "instances": [
+    {
+      "name": "SB1",
+      "fb": "FB_DigitalInput",
+      "pattern": "digital_input",
+      "pattern_no": 6,
+      "variant": "датчик -> DI",
+      "group": 2,
+      "devices": [
+        "SB1"
+      ],
+      "channels": [
+        "DI1.3"
+      ],
+      "io": [
+        {
+          "address": "%IX0.3",
+          "port": "RawIn",
+          "invert": false
+        }
+      ],
+      "params": {
+        "Invert": {
+          "literal": "TRUE",
+          "source": "контакт NC -> инверсия"
+        },
+        "FilterTime": {
+          "literal": "T#20ms",
+          "source": "датчик.filter_ms, по умолчанию 20 мс"
+        }
+      }
+    }
+  ],
+  "unrecognized": [
+    {
+      "group": 1,
+      "reason": "нет подходящего шаблона",
+      "devices": [
+        "KK1",
+        "KM1",
+        "KM2",
+        "M1"
+      ],
+      "channels": [
+        "DI1.0",
+        "DI1.1",
+        "DI1.2",
+        "DO1.0",
+        "DO1.1"
+      ],
+      "variables": [
+        "KM1_DI",
+        "KM2_DI",
+        "KK1_DI",
+        "KM1_DO",
+        "KM2_DO"
+      ]
+    }
+  ],
+  "diagnostics": [
+    {
+      "level": "warning",
+      "code": "M1",
+      "message": "группа 1 не распознана (нет подходящего шаблона); для её каналов созданы только переменные",
+      "elements": [
+        "KK1",
+        "KM1",
+        "KM2",
+        "M1"
+      ]
+    }
+  ],
+  "timings_ms": {
+    "load_validate": 11.11,
+    "build_graph": 0.107,
+    "normalize": 0.076,
+    "rules": 0.438,
+    "groups": 0.094,
+    "match": 0.314,
+    "ir": 0.726,
+    "codegen_st": 0.618,
+    "codegen_plcopen": 0.735,
+    "check": 0.744,
+    "total": 15.006
+  }
+}
